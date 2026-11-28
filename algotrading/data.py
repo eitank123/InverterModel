@@ -450,6 +450,21 @@ def etf_closes(tickers, rng: str = "2y", now: pd.Timestamp | None = None) -> pd.
     df = pd.DataFrame(cols).sort_index()
     ny = now.tz_convert("America/New_York")
     today = ny.normalize().tz_localize(None)
-    if ny.hour < 16 or (ny.hour == 16 and ny.minute < 30):        # before the close + 30 min (NY time)
+    close_hour = 13 if nyse_early_close(today) else 16             # 13:00 close on early-close days
+    if ny.hour < close_hour or (ny.hour == close_hour and ny.minute < 30):   # close + 30 min (NY time)
         df = df[df.index < today]
     return df.dropna(how="all").ffill()
+
+
+def nyse_early_close(day) -> bool:
+    """NYSE 13:00 early closes: the day after Thanksgiving (4th Thursday of November), 24 December and
+    3 July (when they fall on a weekday). Without this the 16:30 cutoff ignored a finished half-day
+    session and the S&P fell back to the Dow as a stand-in (27 Nov 2026: Dow +1.2%, S&P +1.6%)."""
+    d = pd.Timestamp(day).normalize()
+    if d.weekday() >= 5:
+        return False
+    if d.month == 11:
+        first = pd.Timestamp(d.year, 11, 1)
+        thanksgiving = first + pd.Timedelta(days=(3 - first.weekday()) % 7 + 21)
+        return d == thanksgiving + pd.Timedelta(days=1)
+    return (d.month, d.day) in {(12, 24), (7, 3)}

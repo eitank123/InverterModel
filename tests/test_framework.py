@@ -738,3 +738,13 @@ def test_macro_gated_trend_is_causal_and_defaults_to_plain_trend():
     weak.iloc[40] = True                                    # a warning seen in month 40 acts from month 41
     w = L.MacroGatedTrend(weak).weights(px)["stocks"]
     assert w.iloc[40] == 3.0 and w.iloc[41] == (3.0 if L.SMA10.positions(s).iloc[41] else 0.0)
+
+
+def test_nyse_early_close_days():
+    from algotrading.data import nyse_early_close
+    assert nyse_early_close("2026-11-27")            # day after Thanksgiving 2026
+    assert nyse_early_close("2025-11-28")
+    assert nyse_early_close("2026-12-24")
+    assert not nyse_early_close("2026-11-26")        # Thanksgiving itself (closed, not early)
+    assert not nyse_early_close("2026-11-30")
+    assert not nyse_early_close("2027-07-03")        # Saturday
