@@ -910,3 +910,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 59 (2026-11-22): splitting the trend sleeve 50/50 between the daily rule and the monthly rule
   lands between them (worst era 15.1% with the gated monthly half; 1991-2026 20.6% vs 21.2%). Not
   promoted. A pre-1930 daily test is blocked: no reachable daily index before Dec 1927.
+* Exp 60 (2026-11-28): waiting a week (5 trading days) to confirm the daily rule's re-entry - or its
+  exit too - lowers the ensemble's worst era from 15.6% to 14.8% / 14.2%. Whipsaw is the price of the
+  rule's fast crash exit; filtering it costs more than it saves. Rejected.

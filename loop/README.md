@@ -85,7 +85,7 @@ Fed-tightening leverage cut (Exp 55: rejected, -3.7 points 1930-56, -5.6 since 1
 daily 200-day trend sleeve / crash guard (Exp 58: daily CRSP 1930-2026 worst era 15.6% vs 14.2% for the ensemble, smaller drawdowns, but lower 1991-2026 and slightly worse in Japan; new account champion_daily_trend) ·
 50/50 daily + monthly trend sleeve (Exp 59: worst era 15.1%, fails 1991-2026 by 0.6; no new account) ·
 next: a pre-1930 daily index for the daily trend sleeve (Stooq Dow 1896+ blocked by the proxy here) ·
-next: whipsaw cost of the daily rule - a round re-entry delay after a cross (Zakamulin 2014 on false signals) ·
+one-week confirmation of daily-rule re-entries/exits (Exp 60: rejected, worst era 14.8%/14.2% vs 15.6%) ·
 presidential-cycle (midterm-year) leverage cut (Exp 56: rejected, worse in every era) ·
 trending Treasuries instead of cash in the valuation sleeve (Exp 57: tie in the worst era; watch list) · combining valuation and trend leverage ·
 sector momentum as the stock leg (Exp 27: worst era +3.6 points 1927-2026; needs a sector-ETF daily price feed for a live account, and a pre-1926 proxy) ·

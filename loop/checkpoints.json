@@ -508,5 +508,15 @@
    "Gayed & Bilello (2016)",
    "Ken French daily market factor"
   ]
+ },
+ {
+  "checkpoint": 52,
+  "date": "2026-11-28",
+  "iteration": null,
+  "finding": "Exp 60 (whipsaw filter on the daily 200-day rule, after the W48 V-shaped week; Zakamulin 2014 on false signals; 2 variants; daily CRSP 1930-2026, 3x, all costs). Sleeve 1930-56/1957-90/1991-2026: daily rule 20.1/19.8/20.6%; re-enter only after 5 trading days above the band 17.7/17.9/20.7%; also exit only after 5 days below 17.7/14.4/22.1%. Inside the ensemble (other sleeves monthly): 15.6/16.1/19.8% (worst 15.6%, DD since 1940 -58%) vs 14.8/15.4/19.9% (worst 14.8%, -60%) vs 14.7/14.2/20.3% (worst 14.2%, -65%). Switches a year 1.5 -> 1.2 -> 0.9.",
+  "decision": "Rejected: a one-week confirmation costs more in late re-entries (and late exits) than it saves in false signals. The daily rule's whipsaw - like W48, out on 19 Nov and flat through a +5.6% week - is the price of its crash protection, not a defect to filter. Variants counted: 2.",
+  "sources": [
+   "Zakamulin (2014) 'The real-life performance of market timing with moving average and time-series momentum rules', Journal of Asset Management 15(4)"
+  ]
  }
 ]

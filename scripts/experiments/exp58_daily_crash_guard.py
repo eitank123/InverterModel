@@ -161,3 +161,32 @@ for fin in (0.005, 0.015):
         w = (1 + x["1940":]).cumprod()
         print(f"  +{fin:.1%} {k:36s} " + " ".join(f"{q:6.1%}" for q in v) + f"  worst {min(v):6.1%}  DD1940+ "
               f"{float((w / w.cummax() - 1).min()):.0%}  2022 {float((1 + x['2022']).prod() - 1):.0%}")
+
+
+# --- Part 5 (Exp 60): whipsaw cost - confirm a re-entry (and exit) for one week ------------------
+# Zakamulin (2014): most exit-to-re-entry spells of timing rules lose to buy-and-hold (false signals).
+# Round rule: act only after the price has stayed past the band for 5 trading days (one week).
+def confirmed_guard(enter_days=5, exit_days=1, band=0.02):
+    st, cnt_up, cnt_dn, g = 1.0, 0, 0, []
+    for p, s in zip(lvl, sma200):
+        if not np.isnan(s):
+            cnt_up = cnt_up + 1 if p > s * (1 + band) else 0
+            cnt_dn = cnt_dn + 1 if p < s * (1 - band) else 0
+            if st and cnt_dn >= exit_days:
+                st = 0.0
+            elif not st and cnt_up >= enter_days:
+                st = 1.0
+        g.append(st)
+    return pd.Series(g, index=r.index).shift(1).fillna(1.0)
+
+
+print("\nExp 60 - whipsaw filter on the daily rule (3x sleeve, and inside the ensemble):")
+for k, gd in {"daily rule (as live)": guard, "re-entry after 5 days": confirmed_guard(5, 1),
+              "entry and exit after 5 days": confirmed_guard(5, 5)}.items():
+    xs = run(gd)
+    xe = run_exposure((3 * gd + val + rec) / 3)
+    vs = [at.metrics.cagr(xs[a:b], 252) for a, b in ERAS.values()]
+    ve = [at.metrics.cagr(xe[a:b], 252) for a, b in ERAS.values()]
+    w = (1 + xe["1940":]).cumprod()
+    print(f"  {k:30s} sleeve " + " ".join(f"{q:6.1%}" for q in vs) + f" | ensemble " + " ".join(f"{q:6.1%}" for q in ve)
+          + f"  worst {min(ve):6.1%}  DD1940+ {float((w / w.cummax() - 1).min()):.0%}  switches/yr {gd.diff().abs().sum() / (len(gd) / 252):.1f}")
