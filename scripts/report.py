@@ -52,10 +52,19 @@ def market_section(asof):
         f"(day {pct(sp.iloc[-1] / sp.iloc[-2] - 1)}, week {pct(sp.iloc[-1] / sp.asof(sp.index[-1] - pd.Timedelta(days=7)) - 1)}, "
         f"month to date {pct(sp.iloc[-1] / done.iloc[-1] - 1) if done.index[-1].month != sp.index[-1].month else 'n/a'})",
         f"* 10-year Treasury yield {y10.iloc[-1]:.2f}% · 3-month T-bill {tb.iloc[-1]:.2f}%",
-        f"* Trend signals (last completed month, {done.index[-1]:%b %Y}): S&P {pct(done.iloc[-1] / sma10 - 1, 1)} vs its "
+        f"* Trend signals (last completed month, {done.index[-1]:%b %Y}): S&P price index {pct(done.iloc[-1] / sma10 - 1, 1)} vs its "
         f"10-month average, {pct(mom12, 1)} over 12 months; today {pct(sp.iloc[-1] / sma10 - 1, 1)} vs that average "
         f"and {pct(sp.iloc[-1] / high - 1, 1)} from its 3-year high.",
     ]
+    try:                       # the strategies trade on the TOTAL-return month-end series (dividends in)
+        from algotrading.live import completed_month_ends, shiller_history, splice_monthly
+        hist, _ = shiller_history()
+        tr = splice_monthly(hist, completed_month_ends(at.data.fred_daily_proxies()))["stocks"]
+        tr_gap = tr.iloc[-1] / tr.iloc[-10:].mean() - 1
+        lines.append(f"* Signal the strategies trade on (total return incl. dividends, month-end {tr.index[-1]:%b %Y}): "
+                     f"{pct(tr_gap, 2)} vs its 10-month average -> {'in' if tr_gap > 0 else 'out'}.")
+    except Exception:
+        pass
     gap_today = sp.iloc[-1] / sma10 - 1
     if abs(gap_today) < 0.03:
         lines.append(f"* **Watch:** the S&P is within 3% of its 10-month average; the trend signal could flip at "
