@@ -4,7 +4,7 @@
  "description": "Equal thirds of three published effects: S&P 500 at 3x above its 10-month average; leverage 0.5-3x set by valuation; recovery+. Traded through SPY/UPRO and IEF/UST.",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -5.715434070370519,
+ "cash": -5.716493240097052,
  "holdings": {
   "UPRO": 499.14708427553484,
   "SPY": 65.60288650650904
@@ -21,14 +21,14 @@
   "stocks": 1.9958096116661048,
   "bonds": 0.0
  },
- "last_date": "2026-11-27",
+ "last_date": "2026-11-30",
  "last_signal_month": "2026-11",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 44.44919459744926,
   "regulatory": 0.13180785404114945
  },
- "fund_costs": 458.70326412594505,
+ "fund_costs": 476.46627390701553,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -129,6 +129,10 @@
   {
    "date": "2026-11-27",
    "equity": 89647.74
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 91449.51
   }
  ],
  "trades": [
@@ -190,10 +194,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.0668,
-  "SPY": 727.5167,
+  "IEF": 95.8658,
+  "SPY": 735.1637,
   "SSO": NaN,
-  "UPRO": 83.9958,
-  "UST": 45.7706
+  "UPRO": 86.6005,
+  "UST": 45.5667
  }
 }

@@ -449,7 +449,9 @@
    "price": 0.165,
    "shares": 606.0606,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-01T00:35:56.692376+00:00"
   },
   {
    "id": "5407575",
@@ -499,7 +501,9 @@
    "price": 0.245,
    "shares": 408.1633,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-01T00:35:56.692376+00:00"
   },
   {
    "id": "6910695",
@@ -509,7 +513,9 @@
    "price": 0.165,
    "shares": 606.0606,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-01T00:35:56.692376+00:00"
   },
   {
    "id": "4393420",
@@ -546,13 +552,13 @@
  ],
  "summary": {
   "bets": 48,
-  "open": 17,
-  "settled": 31,
+  "open": 14,
+  "settled": 34,
   "won": 5,
-  "staked_settled": 3100.0,
-  "pnl": -1131.16,
-  "return_per_bet": -0.3649,
-  "avg_price_settled": 0.2295,
-  "updated": "2026-11-30T20:36:29.022880+00:00"
+  "staked_settled": 3400.0,
+  "pnl": -1431.16,
+  "return_per_bet": -0.4209,
+  "avg_price_settled": 0.2261,
+  "updated": "2026-12-01T00:35:56.692376+00:00"
  }
 }

@@ -4,7 +4,7 @@
  "description": "Exp 54 (checkpoint 45): the champion's sleeves with the 3x trend sleeve split 50/50 between the old plain rule and the new unemployment-gated rule - a fixed equal weight against choosing the wrong one. US worst era 13.6% (old 13.1%, new 13.9%); in 11 other markets the most robust version (median 11.2%, beats the old mix in 8 of 11, 2022 -25% vs -30%). Added 2026-11-19.",
  "start": "2026-11-18",
  "start_equity": 100000.0,
- "cash": -42.00472503429823,
+ "cash": -42.01250924326292,
  "holdings": {
   "UPRO": 571.2609230503418,
   "SPY": 68.50411185982261
@@ -21,14 +21,14 @@
   "stocks": 1.9958096116661048,
   "bonds": 0.0
  },
- "last_date": "2026-11-27",
+ "last_date": "2026-11-30",
  "last_signal_month": "2026-11",
  "fees": {
   "commission": 2.0,
   "spread_slippage": 39.9581,
   "regulatory": 0.0
  },
- "fund_costs": 113.64119867851302,
+ "fund_costs": 133.95237272280275,
  "equity_history": [
   {
    "date": "2026-11-18",
@@ -57,6 +57,10 @@
   {
    "date": "2026-11-27",
    "equity": 97779.4
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 99791.18
   }
  ],
  "trades": [
@@ -90,10 +94,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.0668,
-  "SPY": 727.5167,
+  "IEF": 95.8658,
+  "SPY": 735.1637,
   "SSO": NaN,
-  "UPRO": 83.9958,
-  "UST": 45.7706
+  "UPRO": 86.6005,
+  "UST": 45.5667
  }
 }

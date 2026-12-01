@@ -4,31 +4,31 @@
  "description": "Exp 36: 95% the champion, 5% in the IBIT Bitcoin ETF while Bitcoin is above its 200-day average. Real ETF prices. Weak evidence: only 2015-2026 exists.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": 4448.890033301057,
+ "cash": 4654.657364788635,
  "holdings": {
-  "UPRO": 339.9523875771918,
-  "SPY": 63.4211229203128
+  "UPRO": 359.4755150372449,
+  "SPY": 59.825809474753356
  },
  "basis": {
-  "UPRO": 47325.6254875,
-  "SPY": 47714.33470749999
+  "UPRO": 49753.78231932205,
+  "SPY": 45009.431652797786
  },
  "targets": {
-  "UPRO": 0.47300974999999995,
-  "SPY": 0.47699024999999995
+  "UPRO": 0.47940515,
+  "SPY": 0.47059484999999995
  },
  "exposure": {
-  "stocks": 1.8960191310827994,
+  "stocks": 1.9088109693431914,
   "bonds": 0.0
  },
- "last_date": "2026-11-27",
+ "last_date": "2026-11-30",
  "last_signal_month": "2026-11",
  "fees": {
-  "commission": 4.0,
-  "spread_slippage": 44.60413963646506,
-  "regulatory": 0.14400599835866817
+  "commission": 6.0,
+  "spread_slippage": 46.60763468713393,
+  "regulatory": 0.21785796291094608
  },
- "fund_costs": 383.0466435782761,
+ "fund_costs": 403.7554943904679,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -105,6 +105,10 @@
   {
    "date": "2026-11-27",
    "equity": 92307.73
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 93170.62
   }
  ],
  "trades": [
@@ -163,28 +167,56 @@
    "realized_pl": -517.44,
    "reason": "champion 95% + Bitcoin out (BTC -3% vs 200-day)",
    "qty": 115.3403
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "SPY",
+   "side": "sell",
+   "shares": 3.5953,
+   "price": 732.92,
+   "amount": 2635.08,
+   "commission": 1.0,
+   "spread_slippage": 0.79,
+   "regulatory_fees": 0.07,
+   "realized_pl": -71.69,
+   "reason": "champion 95% + Bitcoin out (BTC -16% vs 200-day)",
+   "qty": 3.5953
+  },
+  {
+   "date": "2026-11-30",
+   "symbol": "UPRO",
+   "side": "buy",
+   "shares": 19.5231,
+   "price": 124.26,
+   "amount": 2425.94,
+   "commission": 1.0,
+   "spread_slippage": 1.21,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "champion 95% + Bitcoin out (BTC -16% vs 200-day)",
+   "qty": 19.5231
   }
  ],
  "prices": {
-  "XLB": 52.15,
-  "XLC": 107.48,
-  "XLE": 61.67,
-  "XLF": 57.16,
-  "XLI": 165.56,
-  "XLK": 160.15,
-  "XLP": 92.68,
-  "XLRE": 44.14,
-  "XLU": 43.73,
-  "XLV": 184.2,
-  "XLY": 119.97,
-  "MTUM": 63.38,
-  "VTV": 223.8,
-  "IEF": 91.66,
-  "SPY": 728.32,
-  "UPRO": 122.57,
-  "EFA": 100.52,
-  "LQD": 104.0,
-  "GLD": 334.4,
-  "IBIT": 33.86
+  "XLB": 51.84,
+  "XLC": 109.26,
+  "XLE": 62.22,
+  "XLF": 56.87,
+  "XLI": 166.95,
+  "XLK": 161.85,
+  "XLP": 91.21,
+  "XLRE": 43.69,
+  "XLU": 43.56,
+  "XLV": 183.3,
+  "XLY": 120.29,
+  "MTUM": 65.06,
+  "VTV": 223.3,
+  "IEF": 91.63,
+  "SPY": 732.92,
+  "UPRO": 124.26,
+  "EFA": 100.43,
+  "LQD": 103.97,
+  "GLD": 332.15,
+  "IBIT": 32.92
  }
 }
