@@ -574,17 +574,27 @@
    "shares": 327.8689,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7440759",
+   "question": "International League T20: Sharjah Warriors vs Gulf Giants",
+   "end": "2026-12-08T14:30:00Z",
+   "placed": "2026-12-01T16:36:29.215110+00:00",
+   "price": 0.305,
+   "shares": 327.8689,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 49,
-  "open": 7,
+  "bets": 50,
+  "open": 8,
   "settled": 42,
   "won": 5,
   "staked_settled": 4200.0,
   "pnl": -2231.16,
   "return_per_bet": -0.5312,
   "avg_price_settled": 0.2255,
-  "updated": "2026-12-01T12:36:33.540194+00:00"
+  "updated": "2026-12-01T16:36:29.215110+00:00"
  }
 }
