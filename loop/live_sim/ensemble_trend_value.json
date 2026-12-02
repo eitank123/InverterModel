@@ -4,31 +4,31 @@
  "description": "Loop strategy 'ensemble: trend + value' {}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -7.651334311208897,
+ "cash": -4.008601960287706,
  "holdings": {
-  "SPY": 98.55257873229269,
-  "UPRO": 247.84547508053222
+  "SPY": 95.27472789931544,
+  "UPRO": 275.1313348123036
  },
  "basis": {
-  "SPY": 75148.7095768418,
-  "UPRO": 24797.723297100318
+  "SPY": 72649.26954744657,
+  "UPRO": 27222.680817653494
  },
  "targets": {
-  "UPRO": 0.246857,
-  "SPY": 0.753143
+  "UPRO": 0.256956,
+  "SPY": 0.743044
  },
  "exposure": {
-  "stocks": 1.4937144174991572,
+  "stocks": 1.5139120568576712,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
-  "commission": 4.0,
-  "spread_slippage": 41.75102175028374,
-  "regulatory": 0.2002697160690017
+  "commission": 6.0,
+  "spread_slippage": 43.6915144975819,
+  "regulatory": 0.2683789290570246
  },
- "fund_costs": 252.27641877395814,
+ "fund_costs": 261.57136659257003,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -133,6 +133,10 @@
   {
    "date": "2026-11-30",
    "equity": 93908.16
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 95067.76
   }
  ],
  "trades": [
@@ -191,13 +195,41 @@
    "realized_pl": 0.0,
    "reason": "signal from month-ends to 2026-10: stocks 1.49x, bonds 0.00x",
    "qty": 8.8748
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "SPY",
+   "side": "sell",
+   "shares": 3.2779,
+   "price": 741.4611,
+   "amount": 2430.4,
+   "commission": 1.0,
+   "spread_slippage": 0.73,
+   "regulatory_fees": 0.07,
+   "realized_pl": -70.84,
+   "reason": "signal from month-ends to 2026-11: stocks 1.51x, bonds 0.00x",
+   "qty": 3.2779
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "UPRO",
+   "side": "buy",
+   "shares": 27.2859,
+   "price": 88.7913,
+   "amount": 2422.75,
+   "commission": 1.0,
+   "spread_slippage": 1.21,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "signal from month-ends to 2026-11: stocks 1.51x, bonds 0.00x",
+   "qty": 27.2859
   }
  ],
  "prices": {
-  "IEF": 95.8658,
-  "SPY": 735.1637,
+  "IEF": 95.9559,
+  "SPY": 741.4611,
   "SSO": NaN,
-  "UPRO": 86.6005,
-  "UST": 45.5667
+  "UPRO": 88.7913,
+  "UST": 45.6425
  }
 }

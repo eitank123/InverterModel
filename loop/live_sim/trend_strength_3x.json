@@ -4,28 +4,31 @@
  "description": "Loop strategy 'trend-strength leverage' {\"w\": 1.0, \"lev\": 3.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -51.23265913394024,
+ "cash": -57.24581604101695,
  "holdings": {
-  "UPRO": 1000.0
+  "UPRO": 249.85572276819937,
+  "SPY": 89.76198523604971
  },
  "basis": {
-  "UPRO": 100051.0
+  "UPRO": 24998.31491868112,
+  "SPY": 66575.98757360555
  },
  "targets": {
-  "UPRO": 1.0
+  "UPRO": 0.25,
+  "SPY": 0.75
  },
  "exposure": {
-  "stocks": 3.0,
+  "stocks": 1.5,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
-  "commission": 1.0,
-  "spread_slippage": 50.0,
-  "regulatory": 0.0
+  "commission": 3.0,
+  "spread_slippage": 103.26963797120925,
+  "regulatory": 1.9761780698173932
  },
- "fund_costs": 923.6692748293914,
+ "fund_costs": 960.0666487362103,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -130,6 +133,10 @@
   {
    "date": "2026-11-30",
    "equity": 86549.22
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 88682.78
   }
  ],
  "trades": [
@@ -146,13 +153,41 @@
    "realized_pl": 0.0,
    "reason": "signal from month-ends to 2026-09: stocks 3.00x, bonds 0.00x",
    "qty": 1000.0
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "UPRO",
+   "side": "sell",
+   "shares": 750.1443,
+   "price": 88.7913,
+   "amount": 66606.26,
+   "commission": 1.0,
+   "spread_slippage": 33.3,
+   "regulatory_fees": 1.98,
+   "realized_pl": -8482.7,
+   "reason": "signal from month-ends to 2026-11: stocks 1.50x, bonds 0.00x",
+   "qty": 750.1443
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "SPY",
+   "side": "buy",
+   "shares": 89.762,
+   "price": 741.4611,
+   "amount": 66555.02,
+   "commission": 1.0,
+   "spread_slippage": 19.97,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "signal from month-ends to 2026-11: stocks 1.50x, bonds 0.00x",
+   "qty": 89.762
   }
  ],
  "prices": {
-  "IEF": 95.8658,
-  "SPY": 735.1637,
+  "IEF": 95.9559,
+  "SPY": 741.4611,
   "SSO": NaN,
-  "UPRO": 86.6005,
-  "UST": 45.5667
+  "UPRO": 88.7913,
+  "UST": 45.6425
  }
 }

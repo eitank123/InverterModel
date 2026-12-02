@@ -4,34 +4,31 @@
  "description": "Exp 35: half the champion, half risk parity with trend filters over SPY, EFA, IEF, LQD and GLD at 15% volatility (max 3x). Real ETF prices; margin at T-bill + 1.5%.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": 19403.8413457191,
+ "cash": 34558.49196644375,
  "holdings": {
-  "EFA": 150.07435931252934,
   "UPRO": 178.9223092511536,
   "SPY": 53.4024729626189
  },
  "basis": {
-  "EFA": 15568.37941589951,
   "UPRO": 24908.697625,
   "SPY": 40177.047810997785
  },
  "targets": {
-  "UPRO": 0.2489525,
-  "SPY": 0.40163998611414364,
-  "EFA": 0.15562710602718693
+  "UPRO": 0.2523185,
+  "SPY": 0.39227309383954734
  },
  "exposure": {
-  "stocks": 1.304124397974383,
+  "stocks": 1.1492289461254375,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
-  "commission": 3.0,
-  "spread_slippage": 29.165637764239914,
-  "regulatory": 0.0
+  "commission": 4.0,
+  "spread_slippage": 33.712890851409554,
+  "regulatory": 0.4462911297235998
  },
- "fund_costs": 217.35206010982125,
+ "fund_costs": 228.90047335480128,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -112,6 +109,10 @@
   {
    "date": "2026-11-30",
    "equity": 95848.44
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 96895.44
   }
  ],
  "trades": [
@@ -156,28 +157,42 @@
    "realized_pl": 0.0,
    "reason": "50% champion + 50% risk parity: SPY 0.30, EFA 0.31, IEF 0.00, LQD 0.00, GLD 0.00",
    "qty": 53.4025
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "EFA",
+   "side": "sell",
+   "shares": 150.0744,
+   "price": 101.0,
+   "amount": 15157.51,
+   "commission": 1.0,
+   "spread_slippage": 4.55,
+   "regulatory_fees": 0.45,
+   "realized_pl": -416.86,
+   "reason": "50% champion + 50% risk parity: SPY 0.29, EFA 0.00, IEF 0.00, LQD 0.00, GLD 0.00",
+   "qty": 150.0744
   }
  ],
  "prices": {
-  "XLB": 51.84,
-  "XLC": 109.26,
-  "XLE": 62.22,
-  "XLF": 56.87,
-  "XLI": 166.95,
-  "XLK": 161.85,
-  "XLP": 91.21,
-  "XLRE": 43.69,
-  "XLU": 43.56,
-  "XLV": 183.3,
-  "XLY": 120.29,
-  "MTUM": 65.06,
-  "VTV": 223.3,
-  "IEF": 91.63,
-  "SPY": 732.92,
-  "UPRO": 124.26,
-  "EFA": 100.43,
-  "LQD": 103.97,
-  "GLD": 332.15,
-  "IBIT": 32.92
+  "XLB": 51.7,
+  "XLC": 110.89,
+  "XLE": 63.09,
+  "XLF": 56.84,
+  "XLI": 170.02,
+  "XLK": 165.54,
+  "XLP": 90.52,
+  "XLRE": 43.56,
+  "XLU": 43.89,
+  "XLV": 180.79,
+  "XLY": 121.41,
+  "MTUM": 66.3,
+  "VTV": 223.84,
+  "IEF": 90.52,
+  "SPY": 739.05,
+  "UPRO": 127.82,
+  "EFA": 101.0,
+  "LQD": 102.85,
+  "GLD": 330.62,
+  "IBIT": 34.19
  }
 }

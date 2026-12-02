@@ -4,14 +4,14 @@
  "description": "Exp 28 forward test: 2x the S&P, cut to 1x while the 5-day news tone (GDELT, 'stock market', English) is 1 standard deviation below its 250-day mean. Lost to plain 2x in the 2018-2026 backtest.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": -42.14620720966286,
+ "cash": -3.633132078379731,
  "holdings": {
-  "UPRO": 503.89345652449975,
-  "SPY": 65.67403796987983
+  "UPRO": 525.9184302402049,
+  "SPY": 62.97965594913067
  },
  "basis": {
-  "UPRO": 50026.0,
-  "SPY": 50015.99999999999
+  "UPRO": 51983.60320777819,
+  "SPY": 47964.01392885881
  },
  "targets": {
   "UPRO": 0.5,
@@ -21,14 +21,14 @@
   "stocks": 2.0,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
-  "commission": 2.0,
-  "spread_slippage": 40.0,
-  "regulatory": 0.0
+  "commission": 4.0,
+  "spread_slippage": 41.57714654142546,
+  "regulatory": 0.05598553694880053
  },
- "fund_costs": 346.63804354385104,
+ "fund_costs": 365.1610473838765,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -109,6 +109,10 @@
   {
    "date": "2026-11-30",
    "equity": 91876.42
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 93390.3
   }
  ],
  "trades": [
@@ -139,13 +143,41 @@
    "realized_pl": 0.0,
    "reason": "news tone z +0.2 (through 27 Oct): 2x",
    "qty": 65.674
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "SPY",
+   "side": "sell",
+   "shares": 2.6944,
+   "price": 741.4611,
+   "amount": 1997.78,
+   "commission": 1.0,
+   "spread_slippage": 0.6,
+   "regulatory_fees": 0.06,
+   "realized_pl": -55.86,
+   "reason": "news tone z +0.9 (through 30 Nov): 2x",
+   "qty": 2.6944
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "UPRO",
+   "side": "buy",
+   "shares": 22.025,
+   "price": 88.7913,
+   "amount": 1955.63,
+   "commission": 1.0,
+   "spread_slippage": 0.98,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "news tone z +0.9 (through 30 Nov): 2x",
+   "qty": 22.025
   }
  ],
  "prices": {
-  "IEF": 95.8658,
-  "SPY": 735.1637,
+  "IEF": 95.9559,
+  "SPY": 741.4611,
   "SSO": NaN,
-  "UPRO": 86.6005,
-  "UST": 45.5667
+  "UPRO": 88.7913,
+  "UST": 45.6425
  }
 }

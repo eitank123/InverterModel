@@ -4,7 +4,7 @@
  "description": "Exp 19: same three sleeves as the champion at lower leverage, after the Japan test (champion-like mix -87% there, this one about -61%). Added 2026-10-28.",
  "start": "2026-10-27",
  "start_equity": 100000.0,
- "cash": -5.354790066091307,
+ "cash": -5.35579090185366,
  "holdings": {
   "SPY": 107.42639350021052,
   "UPRO": 162.36774393357922
@@ -14,21 +14,21 @@
   "UPRO": 16873.701738672084
  },
  "targets": {
-  "UPRO": 0.164571,
-  "SPY": 0.835429
+  "UPRO": 0.171304,
+  "SPY": 0.828696
  },
  "exposure": {
-  "stocks": 1.329142944999438,
+  "stocks": 1.342608037905114,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 37.43494496315007,
   "regulatory": 0.11892907995089977
  },
- "fund_costs": 150.0767632668989,
+ "fund_costs": 156.2852196012502,
  "equity_history": [
   {
    "date": "2026-10-27",
@@ -125,6 +125,10 @@
   {
    "date": "2026-11-30",
    "equity": 93031.75
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 94063.98
   }
  ],
  "trades": [
@@ -186,10 +190,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.8658,
-  "SPY": 735.1637,
+  "IEF": 95.9559,
+  "SPY": 741.4611,
   "SSO": NaN,
-  "UPRO": 86.6005,
-  "UST": 45.5667
+  "UPRO": 88.7913,
+  "UST": 45.6425
  }
 }

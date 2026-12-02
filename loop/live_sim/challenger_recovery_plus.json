@@ -4,14 +4,14 @@
  "description": "2x S&P while above its 10-month average or up over 12 months, 3x after >15% falls; 2x Treasuries otherwise.",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -42.19160163971551,
+ "cash": -3.7489599720374827,
  "holdings": {
-  "UPRO": 500.0,
-  "SPY": 65.58512424445937
+  "UPRO": 523.6002044643053,
+  "SPY": 62.70204433983248
  },
  "basis": {
-  "UPRO": 50026.0,
-  "SPY": 50016.0
+  "UPRO": 52123.53988037018,
+  "SPY": 47817.328789553976
  },
  "targets": {
   "UPRO": 0.5,
@@ -21,14 +21,14 @@
   "stocks": 2.0,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
-  "commission": 2.0,
-  "spread_slippage": 40.0,
-  "regulatory": 0.0
+  "commission": 4.0,
+  "spread_slippage": 41.68905355367772,
+  "regulatory": 0.05990641834892912
  },
- "fund_costs": 466.4192332915553,
+ "fund_costs": 484.8002783159083,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -133,6 +133,10 @@
   {
    "date": "2026-11-30",
    "equity": 91473.84
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 92978.51
   }
  ],
  "trades": [
@@ -163,13 +167,41 @@
    "realized_pl": 0.0,
    "reason": "signal from month-ends to 2026-09: stocks 2.00x, bonds 0.00x",
    "qty": 65.5851
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "SPY",
+   "side": "sell",
+   "shares": 2.8831,
+   "price": 741.4611,
+   "amount": 2137.69,
+   "commission": 1.0,
+   "spread_slippage": 0.64,
+   "regulatory_fees": 0.06,
+   "realized_pl": -62.68,
+   "reason": "signal from month-ends to 2026-11: stocks 2.00x, bonds 0.00x",
+   "qty": 2.8831
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "UPRO",
+   "side": "buy",
+   "shares": 23.6002,
+   "price": 88.7913,
+   "amount": 2095.49,
+   "commission": 1.0,
+   "spread_slippage": 1.05,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "signal from month-ends to 2026-11: stocks 2.00x, bonds 0.00x",
+   "qty": 23.6002
   }
  ],
  "prices": {
-  "IEF": 95.8658,
-  "SPY": 735.1637,
+  "IEF": 95.9559,
+  "SPY": 741.4611,
   "SSO": NaN,
-  "UPRO": 86.6005,
-  "UST": 45.5667
+  "UPRO": 88.7913,
+  "UST": 45.6425
  }
 }

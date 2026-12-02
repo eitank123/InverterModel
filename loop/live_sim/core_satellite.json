@@ -4,34 +4,34 @@
  "description": "Exp 37 round 4, chosen on 1972-1999 only: the banded champion plus a satellite of risk parity, time-series momentum and gold trend at 2x. Real ETF prices; margin at T-bill + 1.5%.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": 17484.875932339168,
+ "cash": 20219.55760332839,
  "holdings": {
-  "UPRO": 238.5630790015381,
+  "UPRO": 253.7107995809724,
   "SPY": 54.88061797515632,
-  "EFA": 77.7587381024099
+  "EFA": 31.495898539154005
  },
  "basis": {
-  "UPRO": 33211.2635,
+  "UPRO": 35149.413230660495,
   "SPY": 41289.094152688005,
-  "EFA": 8066.999978190244
+  "EFA": 3267.5094661877383
  },
  "targets": {
-  "UPRO": 0.33193666666666666,
-  "SPY": 0.4127571143925623,
-  "EFA": 0.0806358090391907
+  "UPRO": 0.33642466666666665,
+  "SPY": 0.4050718908199795,
+  "EFA": 0.03300087393713837
  },
  "exposure": {
-  "stocks": 1.4892026645424896,
+  "stocks": 1.4473472344716383,
   "bonds": 0.0
  },
- "last_date": "2026-11-30",
- "last_signal_month": "2026-11",
+ "last_date": "2026-12-01",
+ "last_signal_month": "2026-12",
  "fees": {
-  "commission": 3.0,
-  "spread_slippage": 31.39862103628592,
-  "regulatory": 0.0
+  "commission": 5.0,
+  "spread_slippage": 33.76847589497286,
+  "regulatory": 0.13757643229321037
  },
- "fund_costs": 285.66274554893465,
+ "fund_costs": 300.84377618561393,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -112,6 +112,10 @@
   {
    "date": "2026-11-30",
    "equity": 95161.14
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 96389.48
   }
  ],
  "trades": [
@@ -156,28 +160,56 @@
    "realized_pl": 0.0,
    "reason": "2/3 champion (2% band) + 1/3 satellite: SPY 0.23, EFA 0.24, IEF 0.00, LQD 0.00, GLD 0.00",
    "qty": 77.7587
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "EFA",
+   "side": "sell",
+   "shares": 46.2628,
+   "price": 101.0,
+   "amount": 4672.55,
+   "commission": 1.0,
+   "spread_slippage": 1.4,
+   "regulatory_fees": 0.14,
+   "realized_pl": -129.48,
+   "reason": "2/3 champion (2% band) + 1/3 satellite: SPY 0.22, EFA 0.10, IEF 0.00, LQD 0.00, GLD 0.00",
+   "qty": 46.2628
+  },
+  {
+   "date": "2026-12-01",
+   "symbol": "UPRO",
+   "side": "buy",
+   "shares": 15.1477,
+   "price": 127.82,
+   "amount": 1936.18,
+   "commission": 1.0,
+   "spread_slippage": 0.97,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "2/3 champion (2% band) + 1/3 satellite: SPY 0.22, EFA 0.10, IEF 0.00, LQD 0.00, GLD 0.00",
+   "qty": 15.1477
   }
  ],
  "prices": {
-  "XLB": 51.84,
-  "XLC": 109.26,
-  "XLE": 62.22,
-  "XLF": 56.87,
-  "XLI": 166.95,
-  "XLK": 161.85,
-  "XLP": 91.21,
-  "XLRE": 43.69,
-  "XLU": 43.56,
-  "XLV": 183.3,
-  "XLY": 120.29,
-  "MTUM": 65.06,
-  "VTV": 223.3,
-  "IEF": 91.63,
-  "SPY": 732.92,
-  "UPRO": 124.26,
-  "EFA": 100.43,
-  "LQD": 103.97,
-  "GLD": 332.15,
-  "IBIT": 32.92
+  "XLB": 51.7,
+  "XLC": 110.89,
+  "XLE": 63.09,
+  "XLF": 56.84,
+  "XLI": 170.02,
+  "XLK": 165.54,
+  "XLP": 90.52,
+  "XLRE": 43.56,
+  "XLU": 43.89,
+  "XLV": 180.79,
+  "XLY": 121.41,
+  "MTUM": 66.3,
+  "VTV": 223.84,
+  "IEF": 90.52,
+  "SPY": 739.05,
+  "UPRO": 127.82,
+  "EFA": 101.0,
+  "LQD": 102.85,
+  "GLD": 330.62,
+  "IBIT": 34.19
  }
 }
