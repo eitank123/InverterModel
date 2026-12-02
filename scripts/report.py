@@ -69,7 +69,10 @@ def market_section(asof):
     if abs(gap_today) < 0.03:
         lines.append(f"* **Watch:** the S&P is within 3% of its 10-month average; the trend signal could flip at "
                      "the next month-end.")
-    nxt = (sp.index[-1] + pd.offsets.BMonthBegin(1)).strftime("%a %d %b")
+    nxt_day = sp.index[-1] + pd.offsets.BMonthBegin(1)
+    if (nxt_day.month, nxt_day.day) == (1, 1):          # New Year's Day: markets closed
+        nxt_day += pd.offsets.BDay(1)
+    nxt = nxt_day.strftime("%a %d %b")
     lines.append(f"* Next scheduled rebalance: first trading day of next month ({nxt}).")
     return lines, sp
 
