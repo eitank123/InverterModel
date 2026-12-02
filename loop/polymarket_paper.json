@@ -596,17 +596,37 @@
    "shares": 327.8689,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7468300",
+   "question": "International League T20: Dubai Capitals vs Mi Emirates",
+   "end": "2026-12-09T14:30:00Z",
+   "placed": "2026-12-02T16:37:03.311734+00:00",
+   "price": 0.245,
+   "shares": 408.1633,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7502771",
+   "question": "Angers: Sonay Kartal vs Greet Minnen",
+   "end": "2026-12-09T09:00:00Z",
+   "placed": "2026-12-02T16:37:03.311734+00:00",
+   "price": 0.285,
+   "shares": 350.8772,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 51,
-  "open": 8,
+  "bets": 53,
+  "open": 10,
   "settled": 43,
   "won": 5,
   "staked_settled": 4300.0,
   "pnl": -2331.16,
   "return_per_bet": -0.5421,
   "avg_price_settled": 0.2273,
-  "updated": "2026-12-02T12:38:24.181815+00:00"
+  "updated": "2026-12-02T16:37:03.311734+00:00"
  }
 }
