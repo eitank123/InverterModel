@@ -913,3 +913,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 60 (2026-11-28): waiting a week (5 trading days) to confirm the daily rule's re-entry - or its
   exit too - lowers the ensemble's worst era from 15.6% to 14.8% / 14.2%. Whipsaw is the price of the
   rule's fast crash exit; filtering it costs more than it saves. Rejected.
+* Exp 61 (2026-12-03): housing starts (Leamer 2007) instead of, or 50/50 with, unemployment as the
+  trend sleeve's growth gate. Worst era 13.8% / 13.9% (tie), 1991-2026 21.4% / 21.9% vs 22.4%. Housing
+  flags too many false slowdowns (46% of months). Rejected.

@@ -65,10 +65,10 @@ year,strategy,return
 2020,S&P 500,0.1849873239442401
 2021,S&P 500,0.2826065741300492
 2022,S&P 500,-0.1498509425789465
-2023,S&P 500,0.21705905132091585
-2024,S&P 500,0.3034327702303423
-2025,S&P 500,0.15825730492093038
-2026,S&P 500,0.13246894808267706
+2023,S&P 500,0.21692225080139393
+2024,S&P 500,0.3002650359822434
+2025,S&P 500,0.1544248295629964
+2026,S&P 500,0.1231497617468007
 1957,60/40,-0.030872319683412863
 1958,60/40,0.20350439197505565
 1959,60/40,0.07207405643654807
@@ -135,80 +135,80 @@ year,strategy,return
 2020,60/40,0.16254630167021467
 2021,60/40,0.1455948179936093
 2022,60/40,-0.1480799414492634
-2023,60/40,0.12853225510567112
-2024,60/40,0.17929144780209905
-2025,60/40,0.12255114489383923
-2026,60/40,0.06395710645084662
-1957,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.3223925710271529
-1958,"ensemble: trend + value + recovery {""trend"": 3.0}",0.7104020428591651
-1959,"ensemble: trend + value + recovery {""trend"": 3.0}",0.27800074322537216
-1960,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.1069319226472556
-1961,"ensemble: trend + value + recovery {""trend"": 3.0}",0.7031753712266495
-1962,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.2803089661821797
-1963,"ensemble: trend + value + recovery {""trend"": 3.0}",0.3604283453053565
-1964,"ensemble: trend + value + recovery {""trend"": 3.0}",0.32202960941443437
-1965,"ensemble: trend + value + recovery {""trend"": 3.0}",0.16830835536330557
-1966,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.14211284712575367
-1967,"ensemble: trend + value + recovery {""trend"": 3.0}",0.23157774359398098
-1968,"ensemble: trend + value + recovery {""trend"": 3.0}",0.11799158900894535
-1969,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.25483679328151954
-1970,"ensemble: trend + value + recovery {""trend"": 3.0}",0.24736953222745695
-1971,"ensemble: trend + value + recovery {""trend"": 3.0}",0.1340076011564113
-1972,"ensemble: trend + value + recovery {""trend"": 3.0}",0.35579356320443245
-1973,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.3013748347584677
-1974,"ensemble: trend + value + recovery {""trend"": 3.0}",0.037692733951937285
-1975,"ensemble: trend + value + recovery {""trend"": 3.0}",0.16718104202167883
-1976,"ensemble: trend + value + recovery {""trend"": 3.0}",0.5543418879898203
-1977,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.14270107041730562
-1978,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.05493296192738806
-1979,"ensemble: trend + value + recovery {""trend"": 3.0}",0.24482917940487514
-1980,"ensemble: trend + value + recovery {""trend"": 3.0}",0.4339809266152652
-1981,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.09620486553210283
-1982,"ensemble: trend + value + recovery {""trend"": 3.0}",0.3952469509039287
-1983,"ensemble: trend + value + recovery {""trend"": 3.0}",0.4527795387476463
-1984,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.1065233630974014
-1985,"ensemble: trend + value + recovery {""trend"": 3.0}",0.6928722012829931
-1986,"ensemble: trend + value + recovery {""trend"": 3.0}",0.5513501876890996
-1987,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.0776553245495556
-1988,"ensemble: trend + value + recovery {""trend"": 3.0}",0.10795426445177059
-1989,"ensemble: trend + value + recovery {""trend"": 3.0}",0.6381112550466759
-1990,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.1688859444456412
-1991,"ensemble: trend + value + recovery {""trend"": 3.0}",0.1020536400568135
-1992,"ensemble: trend + value + recovery {""trend"": 3.0}",0.255747640302169
-1993,"ensemble: trend + value + recovery {""trend"": 3.0}",0.1580720232001227
-1994,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.09067840204283462
-1995,"ensemble: trend + value + recovery {""trend"": 3.0}",0.8095225555832519
-1996,"ensemble: trend + value + recovery {""trend"": 3.0}",0.4326860992090207
-1997,"ensemble: trend + value + recovery {""trend"": 3.0}",0.6020152040057745
-1998,"ensemble: trend + value + recovery {""trend"": 3.0}",0.23045547248550258
-1999,"ensemble: trend + value + recovery {""trend"": 3.0}",0.3429784919070651
-2000,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.10791769506363813
-2001,"ensemble: trend + value + recovery {""trend"": 3.0}",0.048289036806933305
-2002,"ensemble: trend + value + recovery {""trend"": 3.0}",0.012556058662949177
-2003,"ensemble: trend + value + recovery {""trend"": 3.0}",0.47784709916473744
-2004,"ensemble: trend + value + recovery {""trend"": 3.0}",0.2551242803533562
-2005,"ensemble: trend + value + recovery {""trend"": 3.0}",0.10833068969997228
-2006,"ensemble: trend + value + recovery {""trend"": 3.0}",0.26052510177428356
-2007,"ensemble: trend + value + recovery {""trend"": 3.0}",0.07975684855595766
-2008,"ensemble: trend + value + recovery {""trend"": 3.0}",0.014895612628020194
-2009,"ensemble: trend + value + recovery {""trend"": 3.0}",0.5494898258913261
-2010,"ensemble: trend + value + recovery {""trend"": 3.0}",0.16164300082800254
-2011,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.10189302145516055
-2012,"ensemble: trend + value + recovery {""trend"": 3.0}",0.23522037641281313
-2013,"ensemble: trend + value + recovery {""trend"": 3.0}",0.851937626900195
-2014,"ensemble: trend + value + recovery {""trend"": 3.0}",0.37086458943817635
-2015,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.0971677081193687
-2016,"ensemble: trend + value + recovery {""trend"": 3.0}",0.027853874404639267
-2017,"ensemble: trend + value + recovery {""trend"": 3.0}",0.5003942481141102
-2018,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.06558676566448396
-2019,"ensemble: trend + value + recovery {""trend"": 3.0}",0.36972711078054266
-2020,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.04651519506271773
-2021,"ensemble: trend + value + recovery {""trend"": 3.0}",0.7434795066874111
-2022,"ensemble: trend + value + recovery {""trend"": 3.0}",-0.20558191040364027
-2023,"ensemble: trend + value + recovery {""trend"": 3.0}",0.3200639008506172
-2024,"ensemble: trend + value + recovery {""trend"": 3.0}",0.6752138355748336
-2025,"ensemble: trend + value + recovery {""trend"": 3.0}",0.10335105163032976
-2026,"ensemble: trend + value + recovery {""trend"": 3.0}",0.24854845873363773
+2023,60/40,0.12873697884210467
+2024,60/40,0.17754130906168286
+2025,60/40,0.12031178441953827
+2026,60/40,0.06597483000055493
+1957,"ensemble, trend sleeve gated by unemployment",-0.2963782121922748
+1958,"ensemble, trend sleeve gated by unemployment",0.7104020428591651
+1959,"ensemble, trend sleeve gated by unemployment",0.27800074322537216
+1960,"ensemble, trend sleeve gated by unemployment",-0.12356182583748065
+1961,"ensemble, trend sleeve gated by unemployment",0.7031753712266495
+1962,"ensemble, trend sleeve gated by unemployment",-0.28820869741195987
+1963,"ensemble, trend sleeve gated by unemployment",0.41511096150970905
+1964,"ensemble, trend sleeve gated by unemployment",0.32202960941443437
+1965,"ensemble, trend sleeve gated by unemployment",0.208712555093719
+1966,"ensemble, trend sleeve gated by unemployment",-0.19250400662635136
+1967,"ensemble, trend sleeve gated by unemployment",0.3235203285285908
+1968,"ensemble, trend sleeve gated by unemployment",0.22336272453279693
+1969,"ensemble, trend sleeve gated by unemployment",-0.23657302377939737
+1970,"ensemble, trend sleeve gated by unemployment",0.24736953222745695
+1971,"ensemble, trend sleeve gated by unemployment",0.1329265477692716
+1972,"ensemble, trend sleeve gated by unemployment",0.4101223256840283
+1973,"ensemble, trend sleeve gated by unemployment",-0.3429519732976958
+1974,"ensemble, trend sleeve gated by unemployment",0.01854102662784962
+1975,"ensemble, trend sleeve gated by unemployment",0.16718104202167883
+1976,"ensemble, trend sleeve gated by unemployment",0.5543418879898203
+1977,"ensemble, trend sleeve gated by unemployment",-0.1952757112611342
+1978,"ensemble, trend sleeve gated by unemployment",-0.023589661664136008
+1979,"ensemble, trend sleeve gated by unemployment",0.2887592920963349
+1980,"ensemble, trend sleeve gated by unemployment",0.4339809266152652
+1981,"ensemble, trend sleeve gated by unemployment",-0.09302142028086513
+1982,"ensemble, trend sleeve gated by unemployment",0.3952469509039287
+1983,"ensemble, trend sleeve gated by unemployment",0.4527795387476463
+1984,"ensemble, trend sleeve gated by unemployment",-0.09079554588219974
+1985,"ensemble, trend sleeve gated by unemployment",0.6928722012829931
+1986,"ensemble, trend sleeve gated by unemployment",0.5513501876890996
+1987,"ensemble, trend sleeve gated by unemployment",-0.09484408889212215
+1988,"ensemble, trend sleeve gated by unemployment",0.20589440994260966
+1989,"ensemble, trend sleeve gated by unemployment",0.6381112550466759
+1990,"ensemble, trend sleeve gated by unemployment",-0.1688859444456412
+1991,"ensemble, trend sleeve gated by unemployment",0.1020536400568135
+1992,"ensemble, trend sleeve gated by unemployment",0.255747640302169
+1993,"ensemble, trend sleeve gated by unemployment",0.1580720232001227
+1994,"ensemble, trend sleeve gated by unemployment",-0.06720437304761029
+1995,"ensemble, trend sleeve gated by unemployment",0.8095225555832519
+1996,"ensemble, trend sleeve gated by unemployment",0.4326860992090207
+1997,"ensemble, trend sleeve gated by unemployment",0.6020152040057745
+1998,"ensemble, trend sleeve gated by unemployment",0.3528582232761923
+1999,"ensemble, trend sleeve gated by unemployment",0.37692500293961384
+2000,"ensemble, trend sleeve gated by unemployment",-0.1403936031039068
+2001,"ensemble, trend sleeve gated by unemployment",-0.07190108540955398
+2002,"ensemble, trend sleeve gated by unemployment",0.01154755200266444
+2003,"ensemble, trend sleeve gated by unemployment",0.4695520260184076
+2004,"ensemble, trend sleeve gated by unemployment",0.2557985409037109
+2005,"ensemble, trend sleeve gated by unemployment",0.10833068969997228
+2006,"ensemble, trend sleeve gated by unemployment",0.26052510177428356
+2007,"ensemble, trend sleeve gated by unemployment",0.07975684855595766
+2008,"ensemble, trend sleeve gated by unemployment",0.014895612628020194
+2009,"ensemble, trend sleeve gated by unemployment",0.5494898258913261
+2010,"ensemble, trend sleeve gated by unemployment",0.26043156512445353
+2011,"ensemble, trend sleeve gated by unemployment",-0.04567021750341138
+2012,"ensemble, trend sleeve gated by unemployment",0.3445293073982951
+2013,"ensemble, trend sleeve gated by unemployment",0.851937626900195
+2014,"ensemble, trend sleeve gated by unemployment",0.37086458943817635
+2015,"ensemble, trend sleeve gated by unemployment",-0.042439965246963696
+2016,"ensemble, trend sleeve gated by unemployment",0.1255130695760407
+2017,"ensemble, trend sleeve gated by unemployment",0.5003942481141102
+2018,"ensemble, trend sleeve gated by unemployment",-0.0645281955414595
+2019,"ensemble, trend sleeve gated by unemployment",0.46923150006086134
+2020,"ensemble, trend sleeve gated by unemployment",0.009335889251407492
+2021,"ensemble, trend sleeve gated by unemployment",0.7434795066874111
+2022,"ensemble, trend sleeve gated by unemployment",-0.3009449806404739
+2023,"ensemble, trend sleeve gated by unemployment",0.37662330068802286
+2024,"ensemble, trend sleeve gated by unemployment",0.6693456301992671
+2025,"ensemble, trend sleeve gated by unemployment",0.0974214999447165
+2026,"ensemble, trend sleeve gated by unemployment",0.21990379097229873
 1957,"growth-trend timing xL {""lev"": 2.0}",-0.3296263909228919
 1958,"growth-trend timing xL {""lev"": 2.0}",0.5457689234469059
 1959,"growth-trend timing xL {""lev"": 2.0}",0.2463748717529064
@@ -275,10 +275,10 @@ year,strategy,return
 2020,"growth-trend timing xL {""lev"": 2.0}",0.07084824449799831
 2021,"growth-trend timing xL {""lev"": 2.0}",0.6227716012039708
 2022,"growth-trend timing xL {""lev"": 2.0}",-0.30802414533236544
-2023,"growth-trend timing xL {""lev"": 2.0}",0.4182796711587575
-2024,"growth-trend timing xL {""lev"": 2.0}",0.633410138089876
-2025,"growth-trend timing xL {""lev"": 2.0}",0.2751803733223086
-2026,"growth-trend timing xL {""lev"": 2.0}",0.23967237658836482
+2023,"growth-trend timing xL {""lev"": 2.0}",0.4209676332906154
+2024,"growth-trend timing xL {""lev"": 2.0}",0.6257250445186644
+2025,"growth-trend timing xL {""lev"": 2.0}",0.2668511230535975
+2026,"growth-trend timing xL {""lev"": 2.0}",0.21131493817984115
 1957,trend 3x on 'either' signal,-0.4044179496400043
 1958,trend 3x on 'either' signal,0.8650047167797239
 1959,trend 3x on 'either' signal,0.3543109209364519
@@ -345,10 +345,10 @@ year,strategy,return
 2020,trend 3x on 'either' signal,-0.10064524994194268
 2021,trend 3x on 'either' signal,1.037665534263954
 2022,trend 3x on 'either' signal,-0.43081431449912255
-2023,trend 3x on 'either' signal,0.44282740880529925
-2024,trend 3x on 'either' signal,1.0328295275347998
-2025,trend 3x on 'either' signal,0.3789901536933682
-2026,trend 3x on 'either' signal,0.34672560587794177
+2023,trend 3x on 'either' signal,0.4524260887107814
+2024,trend 3x on 'either' signal,1.0189181035587915
+2025,trend 3x on 'either' signal,0.3656249146425703
+2026,trend 3x on 'either' signal,0.2965683173648992
 1957,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",-0.43516335952780527
 1958,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",0.8650047167797239
 1959,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",0.3543109209364519
@@ -415,10 +415,10 @@ year,strategy,return
 2020,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",-0.18495175038388967
 2021,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",1.037665534263954
 2022,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",-0.16192102259355068
-2023,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",0.44282740880529925
-2024,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",1.0328295275347998
-2025,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",-0.005466962530397912
-2026,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",0.34672560587794177
+2023,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",0.4524260887107814
+2024,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",1.0189181035587915
+2025,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",-0.013873158024675036
+2026,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",0.2965683173648992
 1957,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",-0.3737228844237901
 1958,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.9370369510265473
 1959,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.2903674169448214
@@ -485,10 +485,80 @@ year,strategy,return
 2020,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",-0.18495175038388967
 2021,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",1.037665534263954
 2022,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",-0.2330201950994888
-2023,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.45210017317889095
-2024,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",1.0328295275347998
-2025,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.05516348661407644
-2026,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.23522623263421605
+2023,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.5141385848230926
+2024,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",1.0189181035587915
+2025,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.04607464583304788
+2026,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.18981629606508998
+1957,"ensemble, trend and valuation sleeves gated by unemployment",-0.2803623876749437
+1958,"ensemble, trend and valuation sleeves gated by unemployment",0.7104020428591651
+1959,"ensemble, trend and valuation sleeves gated by unemployment",0.27800074322537216
+1960,"ensemble, trend and valuation sleeves gated by unemployment",-0.13407847915493032
+1961,"ensemble, trend and valuation sleeves gated by unemployment",0.7031753712266495
+1962,"ensemble, trend and valuation sleeves gated by unemployment",-0.2999811883757002
+1963,"ensemble, trend and valuation sleeves gated by unemployment",0.4404360225368509
+1964,"ensemble, trend and valuation sleeves gated by unemployment",0.32202960941443437
+1965,"ensemble, trend and valuation sleeves gated by unemployment",0.22392730302189157
+1966,"ensemble, trend and valuation sleeves gated by unemployment",-0.20986733536904634
+1967,"ensemble, trend and valuation sleeves gated by unemployment",0.35595514987405674
+1968,"ensemble, trend and valuation sleeves gated by unemployment",0.2520257727542208
+1969,"ensemble, trend and valuation sleeves gated by unemployment",-0.23227636818074027
+1970,"ensemble, trend and valuation sleeves gated by unemployment",0.24736953222745695
+1971,"ensemble, trend and valuation sleeves gated by unemployment",0.13231034958407628
+1972,"ensemble, trend and valuation sleeves gated by unemployment",0.4409853134374764
+1973,"ensemble, trend and valuation sleeves gated by unemployment",-0.36678007484132413
+1974,"ensemble, trend and valuation sleeves gated by unemployment",0.005006536656499305
+1975,"ensemble, trend and valuation sleeves gated by unemployment",0.16718104202167883
+1976,"ensemble, trend and valuation sleeves gated by unemployment",0.5543418879898203
+1977,"ensemble, trend and valuation sleeves gated by unemployment",-0.24692790160912437
+1978,"ensemble, trend and valuation sleeves gated by unemployment",0.0021344043937070456
+1979,"ensemble, trend and valuation sleeves gated by unemployment",0.3325212272442202
+1980,"ensemble, trend and valuation sleeves gated by unemployment",0.4339809266152652
+1981,"ensemble, trend and valuation sleeves gated by unemployment",-0.0907390382977099
+1982,"ensemble, trend and valuation sleeves gated by unemployment",0.3952469509039287
+1983,"ensemble, trend and valuation sleeves gated by unemployment",0.4527795387476463
+1984,"ensemble, trend and valuation sleeves gated by unemployment",-0.09000678613563395
+1985,"ensemble, trend and valuation sleeves gated by unemployment",0.6928722012829931
+1986,"ensemble, trend and valuation sleeves gated by unemployment",0.5513501876890996
+1987,"ensemble, trend and valuation sleeves gated by unemployment",-0.10384883095899544
+1988,"ensemble, trend and valuation sleeves gated by unemployment",0.2630091671896768
+1989,"ensemble, trend and valuation sleeves gated by unemployment",0.6381112550466759
+1990,"ensemble, trend and valuation sleeves gated by unemployment",-0.1688859444456412
+1991,"ensemble, trend and valuation sleeves gated by unemployment",0.1020536400568135
+1992,"ensemble, trend and valuation sleeves gated by unemployment",0.255747640302169
+1993,"ensemble, trend and valuation sleeves gated by unemployment",0.1580720232001227
+1994,"ensemble, trend and valuation sleeves gated by unemployment",-0.05966544788891759
+1995,"ensemble, trend and valuation sleeves gated by unemployment",0.8095225555832519
+1996,"ensemble, trend and valuation sleeves gated by unemployment",0.4326860992090207
+1997,"ensemble, trend and valuation sleeves gated by unemployment",0.6020152040057745
+1998,"ensemble, trend and valuation sleeves gated by unemployment",0.3940300273110682
+1999,"ensemble, trend and valuation sleeves gated by unemployment",0.3825578648966257
+2000,"ensemble, trend and valuation sleeves gated by unemployment",-0.14583398247847346
+2001,"ensemble, trend and valuation sleeves gated by unemployment",-0.09192166788318545
+2002,"ensemble, trend and valuation sleeves gated by unemployment",0.011094151471032765
+2003,"ensemble, trend and valuation sleeves gated by unemployment",0.46573065086673515
+2004,"ensemble, trend and valuation sleeves gated by unemployment",0.2559473803353143
+2005,"ensemble, trend and valuation sleeves gated by unemployment",0.10833068969997228
+2006,"ensemble, trend and valuation sleeves gated by unemployment",0.26052510177428356
+2007,"ensemble, trend and valuation sleeves gated by unemployment",0.07975684855595766
+2008,"ensemble, trend and valuation sleeves gated by unemployment",0.014895612628020194
+2009,"ensemble, trend and valuation sleeves gated by unemployment",0.5494898258913261
+2010,"ensemble, trend and valuation sleeves gated by unemployment",0.3429708980669146
+2011,"ensemble, trend and valuation sleeves gated by unemployment",0.0004658338233176629
+2012,"ensemble, trend and valuation sleeves gated by unemployment",0.4399778232051774
+2013,"ensemble, trend and valuation sleeves gated by unemployment",0.851937626900195
+2014,"ensemble, trend and valuation sleeves gated by unemployment",0.37086458943817635
+2015,"ensemble, trend and valuation sleeves gated by unemployment",-0.006739364668145509
+2016,"ensemble, trend and valuation sleeves gated by unemployment",0.1924412741117234
+2017,"ensemble, trend and valuation sleeves gated by unemployment",0.5003942481141102
+2018,"ensemble, trend and valuation sleeves gated by unemployment",-0.06412079975672558
+2019,"ensemble, trend and valuation sleeves gated by unemployment",0.5126637707034842
+2020,"ensemble, trend and valuation sleeves gated by unemployment",0.04721867323125095
+2021,"ensemble, trend and valuation sleeves gated by unemployment",0.7434795066874111
+2022,"ensemble, trend and valuation sleeves gated by unemployment",-0.35748808743922855
+2023,"ensemble, trend and valuation sleeves gated by unemployment",0.4047324355348447
+2024,"ensemble, trend and valuation sleeves gated by unemployment",0.6693456301992671
+2025,"ensemble, trend and valuation sleeves gated by unemployment",0.0974214999447165
+2026,"ensemble, trend and valuation sleeves gated by unemployment",0.21990379097229873
 1957,"60/40+SMA10 xL {""lev"": 4.0}",-0.39043272436072396
 1958,"60/40+SMA10 xL {""lev"": 4.0}",0.5716403662821417
 1959,"60/40+SMA10 xL {""lev"": 4.0}",0.28762317376935975
@@ -555,10 +625,10 @@ year,strategy,return
 2020,"60/40+SMA10 xL {""lev"": 4.0}",0.1265395510191858
 2021,"60/40+SMA10 xL {""lev"": 4.0}",0.7281612605269641
 2022,"60/40+SMA10 xL {""lev"": 4.0}",-0.15281992855316606
-2023,"60/40+SMA10 xL {""lev"": 4.0}",0.2612172307941465
-2024,"60/40+SMA10 xL {""lev"": 4.0}",0.6899173232602984
-2025,"60/40+SMA10 xL {""lev"": 4.0}",0.027847235923060598
-2026,"60/40+SMA10 xL {""lev"": 4.0}",0.23886822475318215
+2023,"60/40+SMA10 xL {""lev"": 4.0}",0.2655543076158191
+2024,"60/40+SMA10 xL {""lev"": 4.0}",0.6803109448349907
+2025,"60/40+SMA10 xL {""lev"": 4.0}",0.020898906086316282
+2026,"60/40+SMA10 xL {""lev"": 4.0}",0.20363820203707972
 1957,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",-0.4083281052550295
 1958,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.8650047167797239
 1959,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.3519531397204687
@@ -625,77 +695,7 @@ year,strategy,return
 2020,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",-0.18495175038388967
 2021,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",1.037665534263954
 2022,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",-0.16192102259355068
-2023,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.441141972546395
-2024,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.8371143081900876
-2025,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",-0.1239753142046971
-2026,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.33453233174453256
-1957,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.3349927535243532
-1958,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.670804271443667
-1959,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.2463748717529064
-1960,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.004078607077724561
-1961,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.629313700521539
-1962,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.38392902031537457
-1963,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.34230961479638045
-1964,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.31108566387700143
-1965,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.21906244925848073
-1966,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.21543894731896396
-1967,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.2730941911826119
-1968,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.2535857279038978
-1969,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.20741772749380938
-1970,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.11129480451726348
-1971,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.25159227351478064
-1972,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.40137842221601994
-1973,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.31841930785985584
-1974,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.05869707602561802
-1975,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.19333300833553513
-1976,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.5432789943333773
-1977,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.18926124084933804
-1978,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.06321123686557839
-1979,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.2733141027043875
-1980,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.4927829471052452
-1981,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.21497938937359928
-1982,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.8959492829814053
-1983,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.3628862133579971
-1984,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.14730522692246528
-1985,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.5509010473129854
-1986,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.4283159672147472
-1987,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.12562922431472512
-1988,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.10201165929032396
-1989,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.5621927576030008
-1990,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.04318546611595242
-1991,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.09611938247315122
-1992,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.24805316562126678
-1993,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.15033972644135862
-1994,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.053442740034303604
-1995,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.7995349432680776
-1996,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.4332750126370368
-1997,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.6201002187333104
-1998,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.46787272377908407
-1999,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.3932964291121379
-2000,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.16315318900053355
-2001,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.06973354548931532
-2002,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.13080648654404614
-2003,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.7110879915984054
-2004,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.2833672960185736
-2005,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.10477189554412414
-2006,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.25229290359212
-2007,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.07937915611787094
-2008,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.1780890604223082
-2009,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.187677701479654
-2010,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.35161043924568913
-2011,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.0038141522235208836
-2012,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.3405426429105338
-2013,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.6470915998046314
-2014,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.3141591334682432
-2015,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.08786964241562434
-2016,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.015741081274189606
-2017,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.4377427945377941
-2018,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.06457092029281108
-2019,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.39248064683686845
-2020,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.00014241210552379258
-2021,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.6227716012039708
-2022,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",-0.3011487315018837
-2023,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.30603008240236207
-2024,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.633410138089876
-2025,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.2751803733223086
-2026,"recovery+ bond-gated {""signal"": ""either"", ""off"": 3.0}",0.23967237658836482
+2023,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.45209298334814707
+2024,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.9345393319435074
+2025,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",-0.13026926573930775
+2026,"variance-managed stocks {""lev"": 2.0, ""cap"": 3.0, ""win"": 3}",0.28722630935605786

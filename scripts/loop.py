@@ -798,9 +798,31 @@ def iteration_24():
                                         at.RecoveryLeverage(2.0, 3.0, 0.15, signal="either", off_lev=2.0): 1 / 3}))]
 
 
+def housing_falling():
+    """Leamer (2007, 'Housing IS the Business Cycle', NBER w13428): residential investment is the
+    earliest-warning component of GDP. Weak = housing starts (FRED HOUST, 1959+) below their
+    12-month average - the same test the champion applies to unemployment. Before 1959: UNRATE gate."""
+    h = _monthly("HOUST")
+    w = h < h.rolling(12).mean()
+    w = w[h.rolling(12).count() == 12]
+    return pd.concat([unemployment_rising()[:w.index[0] - pd.Timedelta(days=1)], w])
+
+
+def iteration_25():
+    """Checkpoint 53 (Exp 61): housing starts as the growth gate on the trend sleeve, alone and as a
+    fixed 50/50 with the unemployment gate (two independent macro signals). 2 variants."""
+    return [
+        Candidate("ensemble, trend sleeve gated by housing starts", "ensemble",
+                  lambda: ensemble_trend_sleeve(MacroGatedTrend(housing_falling()))),
+        Candidate("ensemble, trend sleeve half unemployment-, half housing-gated", "ensemble",
+                  lambda: ensemble_trend_sleeve(at.Blend({MacroGatedTrend(unemployment_rising()): 0.5,
+                                                          MacroGatedTrend(housing_falling()): 0.5}))),
+    ]
+
+
 ITERATIONS = {1: iteration_1, 2: iteration_2, 3: iteration_3, 4: iteration_4, 5: iteration_5,
               6: iteration_6, 7: iteration_7, 8: iteration_8, 9: iteration_9, 10: iteration_10,
-              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24}
+              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25}
 
 
 def run(iters, financings=(0.005, 0.015)):

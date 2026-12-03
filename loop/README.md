@@ -78,6 +78,7 @@ real-time (Philadelphia Fed vintage) check of the unemployment gate (Exp 47: hol
 unemployment gate on NBER data 1930-1947 (Exp 48: helps, 3.1% vs 1.9%/yr; 1880-1929 still untested) ·
 unemployment gate on the valuation sleeve too (Exp 49: +0.2 worst era, tie at margin rates, deeper bad years; watch list) ·
 Sahm rule and jobless-claims gates instead of the 12-month average (Exp 50: rejected, 11.9% / 13.6%) ·
+housing starts as the growth gate, alone or 50/50 with unemployment (Exp 61: rejected, worst era 13.8% / 13.9% tie, -0.5 to -1.0 points 1991-2026) ·
 unemployment gate on Japan and 11 other markets (Exp 51-52: growth about neutral, deeper drawdowns in most; champion kept, evidence downgraded) ·
 bear-market override (-20%) on the gate (Exp 53: rejected, fires too late; Japan -83%) ·
 50/50 plain and gated trend sleeve (Exp 54: US 13.6%, most robust abroad; new account champion_half_half) ·

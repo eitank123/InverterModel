@@ -518,5 +518,16 @@
   "sources": [
    "Zakamulin (2014) 'The real-life performance of market timing with moving average and time-series momentum rules', Journal of Asset Management 15(4)"
   ]
+ },
+ {
+  "checkpoint": 53,
+  "date": "2026-12-03",
+  "iteration": 25,
+  "finding": "Exp 61 (housing starts as the trend sleeve's growth gate; Leamer 2007 'Housing IS the Business Cycle'; HOUST below its 12-month average, unemployment gate before 1959; 2 variants; all costs, +0.5% financing). Eras 1880-1929/1930-56/1957-90/1991-2026: champion 15.4/15.0/13.9/22.4%; housing gate 15.4/15.0/13.8/21.4%; fixed 50/50 unemployment + housing 15.4/15.0/13.9/21.9%. At +1.5%: 12.8 vs 12.7 vs 12.8% worst era. Housing flags 46% of months as weak vs 37% for unemployment, agreeing 56% of the time; drawdown since 1959 about the same (-53/-54%). Walk-forward over these 4 strategies 1957+: 17.7%.",
+  "decision": "Rejected: both tie or trail the champion in the worst era and fail beats_everywhere in 1991-2026 (-0.5 to -1.0 points). Housing leads recessions but also flags many false slowdowns (46% of months), keeping the trend exit live too often. Champion unchanged. Variants counted: 2.",
+  "sources": [
+   "Leamer (2007) 'Housing IS the Business Cycle', NBER Working Paper 13428 / Jackson Hole symposium",
+   "Green (2021) 'Is Housing Still the Business Cycle?', CityU GRU working paper 2021-024"
+  ]
  }
 ]
