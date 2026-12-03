@@ -4,7 +4,7 @@
  "description": "Exp 28 forward test: 2x the S&P, cut to 1x while the 5-day news tone (GDELT, 'stock market', English) is 1 standard deviation below its 250-day mean. Lost to plain 2x in the 2018-2026 backtest.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": -3.633132078379731,
+ "cash": -3.6338125697848875,
  "holdings": {
   "UPRO": 525.9184302402049,
   "SPY": 62.97965594913067
@@ -21,14 +21,14 @@
   "stocks": 2.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-01",
+ "last_date": "2026-12-02",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 41.57714654142546,
   "regulatory": 0.05598553694880053
  },
- "fund_costs": 365.1610473838765,
+ "fund_costs": 384.4802760440257,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -113,6 +113,10 @@
   {
    "date": "2026-12-01",
    "equity": 93390.3
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 93282.98
   }
  ],
  "trades": [
@@ -174,10 +178,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.9559,
-  "SPY": 741.4611,
+  "IEF": 95.039,
+  "SPY": 741.1068,
   "SSO": NaN,
-  "UPRO": 88.7913,
-  "UST": 45.6425
+  "UPRO": 88.6296,
+  "UST": 44.7605
  }
 }

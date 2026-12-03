@@ -4,7 +4,7 @@
  "description": "Loop strategy 'mix+SMA10 x2 (deployable)' {\"w\": 1.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -3.7489599720374827,
+ "cash": -3.7496621581909753,
  "holdings": {
   "SPY": 62.70204433983248,
   "UPRO": 523.6002044643053
@@ -21,14 +21,14 @@
   "stocks": 2.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-01",
+ "last_date": "2026-12-02",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 41.68905355367772,
   "regulatory": 0.05990641834892912
  },
- "fund_costs": 484.8002783159084,
+ "fund_costs": 504.03434864869104,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -137,6 +137,10 @@
   {
    "date": "2026-12-01",
    "equity": 92978.51
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 92871.66
   }
  ],
  "trades": [
@@ -198,10 +202,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.9559,
-  "SPY": 741.4611,
+  "IEF": 95.039,
+  "SPY": 741.1068,
   "SSO": NaN,
-  "UPRO": 88.7913,
-  "UST": 45.6425
+  "UPRO": 88.6296,
+  "UST": 44.7605
  }
 }
