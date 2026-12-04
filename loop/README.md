@@ -86,6 +86,7 @@ bear-market override (-20%) on the gate (Exp 53: rejected, fires too late; Japan
 Fed-tightening leverage cut (Exp 55: rejected, -3.7 points 1930-56, -5.6 since 1991) ·
 daily 200-day trend sleeve / crash guard (Exp 58: daily CRSP 1930-2026 worst era 15.6% vs 14.2% for the ensemble, smaller drawdowns, but lower 1991-2026 and slightly worse in Japan; new account champion_daily_trend) ·
 50/50 daily + monthly trend sleeve (Exp 59: worst era 15.1%, fails 1991-2026 by 0.6; no new account) ·
+golden cross 50/200 and daily-checked 12-month momentum instead of the 200-day band (Exp 63: rejected, ensemble worst era 12.5% / 13.9% vs 15.6%) ·
 next: a pre-1930 daily index for the daily trend sleeve (Stooq Dow 1896+ blocked by the proxy here) ·
 one-week confirmation of daily-rule re-entries/exits (Exp 60: rejected, worst era 14.8%/14.2% vs 15.6%) ·
 presidential-cycle (midterm-year) leverage cut (Exp 56: rejected, worse in every era) ·

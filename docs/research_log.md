@@ -919,3 +919,5 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 62 (2026-12-04): world trend breadth (fewer than half of 12 OECD markets above their 10-month
   average) combined with the unemployment gate, AND / OR. Worst era 13.3% / 13.1% vs 13.9%; 1991-2026
   21.9% vs 22.4%. Rejected.
+* Exp 63 (2026-12-04): golden cross (50/200) and 12-month momentum checked daily as the daily trend
+  sleeve's rule. Ensemble worst era 12.5% / 13.9% vs 15.6% for the 200-day band. Rejected.

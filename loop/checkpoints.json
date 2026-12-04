@@ -540,5 +540,16 @@
    "Moskowitz, Ooi & Pedersen (2012) 'Time series momentum', JFE 104(2)",
    "Faber (2007) 'A Quantitative Approach to Tactical Asset Allocation', Journal of Wealth Management"
   ]
+ },
+ {
+  "checkpoint": 55,
+  "date": "2026-12-04",
+  "iteration": null,
+  "finding": "Exp 63 (two other published daily trend rules for the 3x sleeve vs the live 200-day rule with a +-2% band; daily CRSP 1930-2026, all costs; 2 variants). Sleeve alone 1930-56/1957-90/1991-2026: 200-day band 20.1/19.8/20.6% (DD since 1940 -68%); golden cross 50/200 10.9/10.6/21.2% (-77%); 12-month momentum checked daily 22.3/13.3/16.9% (-77%, 3.6 switches a year). Inside the ensemble at +0.5%: 15.6/16.1/19.8% (worst 15.6%) vs 12.5/12.9/19.9% (12.5%) vs 16.6/13.9/18.7% (13.9%); at +1.5% worst 14.5 vs 11.3 vs 12.9%. Walk-forward over the 3 ensembles 1957+: 17.5%.",
+  "decision": "Rejected: the golden cross reacts too slowly (both averages lag) and 12-month momentum whipsaws more and lags in 1957-90. The 200-day rule with a band stays the daily candidate (live account champion_daily_trend). Champion unchanged. Variants counted: 2.",
+  "sources": [
+   "Brock, Lakonishok & LeBaron (1992) 'Simple technical trading rules and the stochastic properties of stock returns', Journal of Finance 47(5)",
+   "Moskowitz, Ooi & Pedersen (2012) 'Time series momentum', JFE 104(2)"
+  ]
  }
 ]
