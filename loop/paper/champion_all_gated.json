@@ -1,0 +1,33 @@
+{
+ "name": "Champion: ensemble, all three sleeves gated by unemployment",
+ "description": "Each sleeve (3x trend, valuation, recovery+) obeys its trend exit only while US unemployment is above its 12-month average (Exp 66). Added 2026-12-04.",
+ "symbols": {
+  "stocks": "SPY",
+  "bonds": "IEF"
+ },
+ "start": "2026-11-01",
+ "cash": -100967.6559512695,
+ "holdings": {
+  "SPY": 309.11918531873545
+ },
+ "last_month": "2026-11",
+ "equity_history": [
+  {
+   "date": "2026-11-01",
+   "equity": 99959.81
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-11-01",
+   "symbol": "SPY",
+   "side": "buy",
+   "qty": 309.1192,
+   "price": 650.0
+  }
+ ],
+ "targets": {
+  "SPY": 2.0092747045717805,
+  "IEF": 0.0
+ }
+}

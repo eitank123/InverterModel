@@ -77,6 +77,7 @@ growth-trend gate on the trend sleeve with unemployment (Exp 46: PROMOTED, worst
 real-time (Philadelphia Fed vintage) check of the unemployment gate (Exp 47: holds, worst era 14.2%) ·
 unemployment gate on NBER data 1930-1947 (Exp 48: helps, 3.1% vs 1.9%/yr; 1880-1929 still untested) ·
 unemployment gate on the valuation sleeve too (Exp 49: +0.2 worst era, tie at margin rates, deeper bad years; watch list) ·
+unemployment gate on the recovery+ sleeve too / on all three sleeves (Exp 66: PROMOTED all three, worst era 14.9%, real-time 15.2%; deeper drawdowns abroad) ·
 Sahm rule and jobless-claims gates instead of the 12-month average (Exp 50: rejected, 11.9% / 13.6%) ·
 housing starts as the growth gate, alone or 50/50 with unemployment (Exp 61: rejected, worst era 13.8% / 13.9% tie, -0.5 to -1.0 points 1991-2026) ·
 world trend breadth (12 OECD markets) AND/OR the unemployment gate (Exp 62: rejected, worst era 13.3% / 13.1%) ·

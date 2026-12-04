@@ -573,5 +573,17 @@
    "Hurst, Ooi & Pedersen (2017) 'A Century of Evidence on Trend-Following Investing', Journal of Portfolio Management 44(1)",
    "Moskowitz, Ooi & Pedersen (2012) 'Time series momentum', JFE 104(2)"
   ]
+ },
+ {
+  "checkpoint": 58,
+  "date": "2026-12-04",
+  "iteration": 29,
+  "finding": "Exp 66 (the champion's unemployment gate on the recovery+ sleeve too, alone and with the gated valuation sleeve of Exp 49 - one rule on every sleeve; 2 variants; all costs). Eras 1880-1929/1930-56/1957-90/1991-2026 at +0.5% financing: champion 15.4/15.0/13.9/22.4% (worst 13.9%); trend+recovery gated 15.4/15.6/14.8/22.8% (14.8%); all three gated 15.4/15.9/14.9/23.7% (14.9%). At +1.5%: 12.8 vs 13.6 vs 13.6%. Both pass beats_everywhere at both financing levels. Real-time unemployment vintages (Philadelphia Fed RUC, as Exp 47): champion 15.4/15.0/14.2/23.2%, trend+recovery 15.4/15.6/15.0/23.9%, all three 15.4/15.9/15.2/25.2%, both pass. Costs: worst year -39.5% vs -34.3%; max drawdown -54% (same); last 5 years on real ETFs $207.2k vs $212.9k (DD -43% vs -36%). 11 other markets (Exp 52 setup): median growth 11.2% / 11.0% vs 11.0%, beats the champion-like mix in 5 / 6 of 11, deeper drawdowns in 10 of 11 (worst -89% Germany vs -77%). Walk-forward over all 20 ensemble variants of iterations 17-29 (1957+): 18.8%, 1957-90 13.8%, 1991+ 23.7% (was 17.3% / 11.1% over 18).",
+  "decision": "PROMOTED: 'ensemble, all three sleeves gated by unemployment' is the new champion - best worst era on revised and real-time data, passes beats_everywhere, the same rule with no new parameter on every sleeve (chosen over trend+recovery for uniformity; the two tie at +1.5%). Caveats stated: no gate before 1948 in the US test (1880-1929 unchanged), growth-neutral with deeper drawdowns abroad, worse worst year and a weaker last 5 years. New play-money account champion_all_gated; existing accounts untouched. Variants counted: 2.",
+  "sources": [
+   "Philosophical Economics (2016) 'Growth and Trend: A Simple, Powerful Technique for Timing the Stock Market'",
+   "Philadelphia Fed Real-Time Data Set, RUC vintages",
+   "Bouchaud et al. / Hurst, Ooi & Pedersen (2017) on trend exits in non-recession bear markets (whipsaw cost)"
+  ]
  }
 ]

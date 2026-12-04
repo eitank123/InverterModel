@@ -1,0 +1,75 @@
+{
+ "key": "champion_all_gated",
+ "name": "Champion: ensemble, all three sleeves gated by unemployment",
+ "description": "Exp 66 (checkpoint 58): the same unemployment gate on every sleeve - the 3x trend, valuation and recovery+ sleeves obey their trend exits only while US unemployment is above its 12-month average. Worst era 14.9% vs 13.9% (real-time vintages 15.2% vs 14.2%), passes beats_everywhere; abroad growth about neutral but deeper drawdowns in 10 of 11 markets. Added 2026-12-04.",
+ "start": "2026-12-03",
+ "start_equity": 100000.0,
+ "cash": -42.09274000000005,
+ "holdings": {
+  "UPRO": 568.6809788950848,
+  "SPY": 66.80479524252827
+ },
+ "basis": {
+  "UPRO": 50489.93184999999,
+  "SPY": 49552.16089000001
+ },
+ "targets": {
+  "UPRO": 0.504637,
+  "SPY": 0.495363
+ },
+ "exposure": {
+  "stocks": 2.0092747045717805,
+  "bonds": 0.0
+ },
+ "last_date": "2026-12-03",
+ "last_signal_month": "2026-12",
+ "fees": {
+  "commission": 2.0,
+  "spread_slippage": 40.092740000000006,
+  "regulatory": 0.0
+ },
+ "fund_costs": 0.0,
+ "equity_history": [
+  {
+   "date": "2026-12-03",
+   "equity": 99957.91
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-12-03",
+   "symbol": "UPRO",
+   "side": "buy",
+   "shares": 568.681,
+   "price": 88.7382,
+   "amount": 50463.7,
+   "commission": 1.0,
+   "spread_slippage": 25.23,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "signal from month-ends to 2026-11: stocks 2.01x, bonds 0.00x",
+   "qty": 568.681
+  },
+  {
+   "date": "2026-12-03",
+   "symbol": "SPY",
+   "side": "buy",
+   "shares": 66.8048,
+   "price": 741.5081,
+   "amount": 49536.3,
+   "commission": 1.0,
+   "spread_slippage": 14.86,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "signal from month-ends to 2026-11: stocks 2.01x, bonds 0.00x",
+   "qty": 66.8048
+  }
+ ],
+ "prices": {
+  "IEF": 94.9863,
+  "SPY": 741.5081,
+  "SSO": NaN,
+  "UPRO": 88.7382,
+  "UST": 44.7013
+ }
+}

@@ -10,7 +10,15 @@ _Last updated: 2026-11-03 (Exp 26-31: sectors, news, neural nets, combinations)_
 > Rejected the same day: neural-net industry picking (daily -9.5%/yr after costs and tax), news timing at
 > any horizon, shorting in downtrends, volatility timing, short-term reversal.
 
-> **Champion (checkpoint 38, 2026-11-18):** the same three sleeves, but the 3× trend sleeve obeys its
+> **Champion (checkpoint 58, 2026-12-04):** the same unemployment gate on all three sleeves (3× trend,
+> valuation, recovery+): each obeys its trend exit only while US unemployment is above its 12-month average.
+> Eras 15.4% / 15.9% / 14.9% / 23.7% (worst 14.9% vs 13.9%); real-time vintages 15.2% vs 14.2%; passes
+> beats_everywhere at both financing levels. Caveats: no gate before 1948 (1880–1929 unchanged); worst year
+> −39.5% vs −34.3%; last 5 years on real ETFs $207.2k vs $212.9k; abroad growth about neutral with deeper
+> drawdowns in 10 of 11 markets (Germany −89%). Walk-forward over the 20 ensemble variants of iterations
+> 17–29: 18.8%/yr 1957–2026, 13.8% in 1957–1990. New play-money account `champion_all_gated`.
+>
+> **Previous champion (checkpoint 38, 2026-11-18):** the same three sleeves, but the 3× trend sleeve obeys its
 > 10-month exit only while US unemployment is above its 12-month average (growth-trend timing,
 > Philosophical Economics 2016). Eras 15.4% / 15.0% / 13.9% / 22.6% (worst 13.9% vs 13.1%); passes
 > beats_everywhere at both financing levels; same max drawdown since 1948 (−53%). Caveats: no

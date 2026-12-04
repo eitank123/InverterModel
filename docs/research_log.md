@@ -927,3 +927,7 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 65 (2026-12-04): a 4th equal sleeve of trend-following Treasuries at 2x / 3x. Uncorrelated
   (0.03) and the drawdown falls (-42% vs -53%), but growth drops 2-4 points in every era (worst era
   12.0% / 11.7% vs 13.9%). Rejected.
+* Exp 66 (2026-12-04): the unemployment gate on the recovery+ sleeve too, and on all three sleeves.
+  Worst era 14.8% / 14.9% vs 13.9% (real-time vintages 15.0% / 15.2% vs 14.2%); both pass
+  beats_everywhere at both financing levels. Abroad: growth about neutral, deeper drawdowns in 10 of
+  11 markets; US worst year -39.5% vs -34.3%. PROMOTED (all three gated); new account champion_all_gated.

@@ -740,6 +740,22 @@ def test_macro_gated_trend_is_causal_and_defaults_to_plain_trend():
     assert w.iloc[40] == 3.0 and w.iloc[41] == (3.0 if L.SMA10.positions(s).iloc[41] else 0.0)
 
 
+def test_gated_recovery_obeys_the_one_month_lag():
+    """Exp 66: the recovery+ sleeve's exit counts only after a published unemployment warning."""
+    import loop as L
+    idx = pd.date_range("2000-01-01", periods=60, freq="MS")
+    s = pd.Series(np.r_[np.linspace(100, 150, 30), np.linspace(150, 90, 30)], index=idx)
+    px = pd.DataFrame({"stocks": s, "bonds": 100.0})
+    base = at.RecoveryLeverage(2.0, 3.0, 0.15, signal="either", off_lev=2.0).weights(px)
+    assert L.GatedRecovery(pd.Series(True, index=idx)).weights(px).equals(base)   # always weak = plain rule
+    healthy = L.GatedRecovery(pd.Series(False, index=idx)).weights(px)
+    assert (healthy["stocks"].iloc[1:] >= 2.0).all() and (healthy["bonds"].iloc[1:] == 0.0).all()
+    weak = pd.Series(False, index=idx)
+    weak.iloc[55] = True                                    # seen in month 55, acts from month 56
+    w = L.GatedRecovery(weak).weights(px)
+    assert w["stocks"].iloc[55] >= 2.0 and w.iloc[56].equals(base.iloc[56])
+
+
 def test_nyse_early_close_days():
     from algotrading.data import nyse_early_close
     assert nyse_early_close("2026-11-27")            # day after Thanksgiving 2026

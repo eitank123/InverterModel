@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import algotrading as at  # noqa: E402
 from algotrading.execution import CostModel, etf_prices, etf_weights, simulate  # noqa: E402
 sys.path.insert(0, os.path.dirname(__file__))
-from loop import ensemble, ensemble_unemployment  # noqa: E402
+from loop import ensemble, ensemble_all_gated, ensemble_unemployment  # noqa: E402
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "loop", "dashboard")
 START, START_CASH = "2021-10-01", 100_000.0
@@ -42,6 +42,12 @@ mom12 = idx["stocks"] / idx["stocks"].shift(12) - 1
 # The ensemble's exposure comes straight from the library (causal: tests check no look-ahead).
 ENSEMBLE_W = ensemble(3.0).weights(idx)
 UNEMP_W = ensemble_unemployment().weights(idx)
+ALLG_W = ensemble_all_gated().weights(idx)
+
+
+def all_gated_champion(d):
+    st, bd = ALLG_W.loc[d, "stocks"], ALLG_W.loc[d, "bonds"]
+    return etf_weights(st, bd), f"ensemble (all sleeves unemployment-gated) exposure: stocks {st:.2f}x, bonds {bd:.2f}x"
 
 
 def unemployment_champion(d):
@@ -93,7 +99,8 @@ def margin_champion(d):
 
 
 STRATS = {
-    "Champion: ensemble, trend sleeve gated by unemployment": unemployment_champion,
+    "Champion: ensemble, all three sleeves gated by unemployment": all_gated_champion,
+    "Previous champion: ensemble, trend sleeve gated by unemployment": unemployment_champion,
     "Previous champion: ensemble 3x trend + value + recovery+": ensemble_champion,
     "Challenger: recovery+ (SSO/UPRO, UST when out)": champion,
     "Previous champion: recovery leverage (SSO/UPRO/cash)": previous_champion,

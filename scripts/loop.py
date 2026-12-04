@@ -27,8 +27,8 @@ LOOP = os.path.join(os.path.dirname(__file__), "..", "loop")
 # The current champion (changed only by a checkpoint decision; see loop/checkpoints.json).
 # Since checkpoint 7 the champion is chosen by its WORST era (1880-1929, 1930-1956, 1957-1990,
 # 1991-2026), not by the 1991-2026 test alone (see loop/README.md).
-CHAMPION = {"name": "ensemble, trend sleeve gated by unemployment", "params": "{}"}
-PREVIOUS_CHAMPION = {"name": "ensemble: trend + value + recovery", "params": '{"trend": 3.0}'}
+CHAMPION = {"name": "ensemble, all three sleeves gated by unemployment", "params": "{}"}   # checkpoint 58
+PREVIOUS_CHAMPION = {"name": "ensemble, trend sleeve gated by unemployment", "params": "{}"}
 SMA10 = at.PriceAboveSMA(10)
 
 
@@ -886,9 +886,43 @@ def iteration_28():
             Candidate("champion + 4th sleeve: trending Treasuries 3x", "ensemble", lambda: four(3.0))]
 
 
+class GatedRecovery(at.RecoveryLeverage):
+    """Exp 66: the recovery+ sleeve with the champion's unemployment gate - its trend exit (to 2x
+    Treasuries) counts only while unemployment is rising (``weak`` lagged one month; before the data
+    the exit is always obeyed)."""
+
+    def __init__(self, weak, off_lev=2.0):
+        super().__init__(2.0, 3.0, 0.15, signal="either", off_lev=off_lev)
+        self.weak = weak.shift(1)
+
+    def trend(self, s):
+        weak = self.weak.reindex(s.index, method="ffill").fillna(True).astype(bool)
+        return super().trend(s) | ~weak
+
+
+def ensemble_all_gated():
+    """Champion since checkpoint 58 (Exp 66): the three sleeves, each obeying its trend exit only
+    while US unemployment is above its 12-month average (one rule, applied to every sleeve)."""
+    w = unemployment_rising()
+    return at.Blend({MacroGatedTrend(w): 1 / 3, GatedValuationLeverage(w): 1 / 3, GatedRecovery(w): 1 / 3})
+
+
+def iteration_29():
+    """Checkpoint 58 (Exp 66): the unemployment gate on the recovery+ sleeve as well; alone and
+    together with the gated valuation sleeve (Exp 49) - the same rule on every sleeve. 2 variants."""
+    w = unemployment_rising()
+    return [
+        Candidate("ensemble, trend and recovery sleeves gated by unemployment", "ensemble",
+                  lambda: at.Blend({MacroGatedTrend(w): 1 / 3, CappedValuationLeverage(1.0, 2.0, 0.5, 3.0): 1 / 3,
+                                    GatedRecovery(w): 1 / 3})),
+        Candidate("ensemble, all three sleeves gated by unemployment", "ensemble",
+                  lambda: at.Blend({MacroGatedTrend(w): 1 / 3, GatedValuationLeverage(w): 1 / 3, GatedRecovery(w): 1 / 3})),
+    ]
+
+
 ITERATIONS = {1: iteration_1, 2: iteration_2, 3: iteration_3, 4: iteration_4, 5: iteration_5,
               6: iteration_6, 7: iteration_7, 8: iteration_8, 9: iteration_9, 10: iteration_10,
-              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27, 28: iteration_28}
+              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27, 28: iteration_28, 29: iteration_29}
 
 
 def run(iters, financings=(0.005, 0.015)):

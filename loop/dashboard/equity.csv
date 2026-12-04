@@ -5033,6 +5033,845 @@ date,strategy,growth_of_1
 2026-09-01,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",94384.39783588442
 2026-10-01,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",96103.56369650405
 2026-11-01,"mix+SMA10 xL {""w"": 1.0, ""lev"": 3.0}",91731.1506005648
+1957-01-01,"ensemble, all three sleeves gated by unemployment",0.9533890739306359
+1957-02-01,"ensemble, all three sleeves gated by unemployment",0.8603199834323356
+1957-03-01,"ensemble, all three sleeves gated by unemployment",0.8700672622803857
+1957-04-01,"ensemble, all three sleeves gated by unemployment",0.8844321525080885
+1957-05-01,"ensemble, all three sleeves gated by unemployment",0.9677242574481245
+1957-06-01,"ensemble, all three sleeves gated by unemployment",1.0090050444413505
+1957-07-01,"ensemble, all three sleeves gated by unemployment",1.0602591680722993
+1957-08-01,"ensemble, all three sleeves gated by unemployment",0.9296239857762442
+1957-09-01,"ensemble, all three sleeves gated by unemployment",0.8461773529596659
+1957-10-01,"ensemble, all three sleeves gated by unemployment",0.7236401726275878
+1957-11-01,"ensemble, all three sleeves gated by unemployment",0.7355962154039573
+1957-12-01,"ensemble, all three sleeves gated by unemployment",0.7585542395818068
+1958-01-01,"ensemble, all three sleeves gated by unemployment",0.7653827194398923
+1958-02-01,"ensemble, all three sleeves gated by unemployment",0.768753174208112
+1958-03-01,"ensemble, all three sleeves gated by unemployment",0.7734243840362454
+1958-04-01,"ensemble, all three sleeves gated by unemployment",0.7794141101083979
+1958-05-01,"ensemble, all three sleeves gated by unemployment",0.7767239392130982
+1958-06-01,"ensemble, all three sleeves gated by unemployment",0.8276108269070566
+1958-07-01,"ensemble, all three sleeves gated by unemployment",0.8892931243287537
+1958-08-01,"ensemble, all three sleeves gated by unemployment",0.9766099524626634
+1958-09-01,"ensemble, all three sleeves gated by unemployment",1.0441155187986377
+1958-10-01,"ensemble, all three sleeves gated by unemployment",1.1507412196637143
+1958-11-01,"ensemble, all three sleeves gated by unemployment",1.2381343647118483
+1958-12-01,"ensemble, all three sleeves gated by unemployment",1.297432721000203
+1959-01-01,"ensemble, all three sleeves gated by unemployment",1.42265373887741
+1959-02-01,"ensemble, all three sleeves gated by unemployment",1.3761739465837235
+1959-03-01,"ensemble, all three sleeves gated by unemployment",1.4607477782896443
+1959-04-01,"ensemble, all three sleeves gated by unemployment",1.5205546950541093
+1959-05-01,"ensemble, all three sleeves gated by unemployment",1.5762588129731068
+1959-06-01,"ensemble, all three sleeves gated by unemployment",1.5493664996843883
+1959-07-01,"ensemble, all three sleeves gated by unemployment",1.6885590536280513
+1959-08-01,"ensemble, all three sleeves gated by unemployment",1.671048366063161
+1959-09-01,"ensemble, all three sleeves gated by unemployment",1.5310962653245002
+1959-10-01,"ensemble, all three sleeves gated by unemployment",1.5316898351369828
+1959-11-01,"ensemble, all three sleeves gated by unemployment",1.5485129508516293
+1959-12-01,"ensemble, all three sleeves gated by unemployment",1.6581199817231769
+1960-01-01,"ensemble, all three sleeves gated by unemployment",1.599810175563382
+1960-02-01,"ensemble, all three sleeves gated by unemployment",1.471029784936749
+1960-03-01,"ensemble, all three sleeves gated by unemployment",1.433177271583163
+1960-04-01,"ensemble, all three sleeves gated by unemployment",1.4774735427809893
+1960-05-01,"ensemble, all three sleeves gated by unemployment",1.4498832010894547
+1960-06-01,"ensemble, all three sleeves gated by unemployment",1.4872835177393353
+1960-07-01,"ensemble, all three sleeves gated by unemployment",1.4111742819551756
+1960-08-01,"ensemble, all three sleeves gated by unemployment",1.449556153086707
+1960-09-01,"ensemble, all three sleeves gated by unemployment",1.449255729564657
+1960-10-01,"ensemble, all three sleeves gated by unemployment",1.3853781507315863
+1960-11-01,"ensemble, all three sleeves gated by unemployment",1.3862730908639034
+1960-12-01,"ensemble, all three sleeves gated by unemployment",1.3929442962744711
+1961-01-01,"ensemble, all three sleeves gated by unemployment",1.5586409778627068
+1961-02-01,"ensemble, all three sleeves gated by unemployment",1.7066402799906726
+1961-03-01,"ensemble, all three sleeves gated by unemployment",1.8321607439142096
+1961-04-01,"ensemble, all three sleeves gated by unemployment",1.9465050740008256
+1961-05-01,"ensemble, all three sleeves gated by unemployment",1.9962043431120013
+1961-06-01,"ensemble, all three sleeves gated by unemployment",1.9418434505227062
+1961-07-01,"ensemble, all three sleeves gated by unemployment",1.934813976460865
+1961-08-01,"ensemble, all three sleeves gated by unemployment",2.0917885302327073
+1961-09-01,"ensemble, all three sleeves gated by unemployment",2.061360838246115
+1961-10-01,"ensemble, all three sleeves gated by unemployment",2.1144676787181895
+1961-11-01,"ensemble, all three sleeves gated by unemployment",2.3220921329331667
+1961-12-01,"ensemble, all three sleeves gated by unemployment",2.3724284189053164
+1962-01-01,"ensemble, all three sleeves gated by unemployment",2.1929135812189533
+1962-02-01,"ensemble, all three sleeves gated by unemployment",2.274042408701815
+1962-03-01,"ensemble, all three sleeves gated by unemployment",2.28415455582468
+1962-04-01,"ensemble, all three sleeves gated by unemployment",2.140244287979528
+1962-05-01,"ensemble, all three sleeves gated by unemployment",1.8159820160701676
+1962-06-01,"ensemble, all three sleeves gated by unemployment",1.378005653525805
+1962-07-01,"ensemble, all three sleeves gated by unemployment",1.4511932906884204
+1962-08-01,"ensemble, all three sleeves gated by unemployment",1.5509960617361043
+1962-09-01,"ensemble, all three sleeves gated by unemployment",1.52356988638669
+1962-10-01,"ensemble, all three sleeves gated by unemployment",1.4143759918828807
+1962-11-01,"ensemble, all three sleeves gated by unemployment",1.6529215931588541
+1962-12-01,"ensemble, all three sleeves gated by unemployment",1.8315095829673063
+1963-01-01,"ensemble, all three sleeves gated by unemployment",1.9883730350475457
+1963-02-01,"ensemble, all three sleeves gated by unemployment",2.0528662786873864
+1963-03-01,"ensemble, all three sleeves gated by unemployment",2.041874779920911
+1963-04-01,"ensemble, all three sleeves gated by unemployment",2.257931669244299
+1963-05-01,"ensemble, all three sleeves gated by unemployment",2.3639405481565814
+1963-06-01,"ensemble, all three sleeves gated by unemployment",2.3681389069794556
+1963-07-01,"ensemble, all three sleeves gated by unemployment",2.297902650300357
+1963-08-01,"ensemble, all three sleeves gated by unemployment",2.4409969153701954
+1963-09-01,"ensemble, all three sleeves gated by unemployment",2.5837971869269705
+1963-10-01,"ensemble, all three sleeves gated by unemployment",2.6038034759816853
+1963-11-01,"ensemble, all three sleeves gated by unemployment",2.579404705102813
+1963-12-01,"ensemble, all three sleeves gated by unemployment",2.7009134991297596
+1964-01-01,"ensemble, all three sleeves gated by unemployment",2.8798849309290193
+1964-02-01,"ensemble, all three sleeves gated by unemployment",2.9603091680252005
+1964-03-01,"ensemble, all three sleeves gated by unemployment",3.079755741748406
+1964-04-01,"ensemble, all three sleeves gated by unemployment",3.179330470264582
+1964-05-01,"ensemble, all three sleeves gated by unemployment",3.2503795900511556
+1964-06-01,"ensemble, all three sleeves gated by unemployment",3.2178564886644367
+1964-07-01,"ensemble, all three sleeves gated by unemployment",3.4727001875449264
+1964-08-01,"ensemble, all three sleeves gated by unemployment",3.374791071197158
+1964-09-01,"ensemble, all three sleeves gated by unemployment",3.5013861750533533
+1964-10-01,"ensemble, all three sleeves gated by unemployment",3.6330182407472678
+1964-11-01,"ensemble, all three sleeves gated by unemployment",3.692716585180037
+1964-12-01,"ensemble, all three sleeves gated by unemployment",3.5706876183166893
+1965-01-01,"ensemble, all three sleeves gated by unemployment",3.7669361398748538
+1965-02-01,"ensemble, all three sleeves gated by unemployment",3.831709050824637
+1965-03-01,"ensemble, all three sleeves gated by unemployment",3.8473581345336556
+1965-04-01,"ensemble, all three sleeves gated by unemployment",3.959430163281978
+1965-05-01,"ensemble, all three sleeves gated by unemployment",4.088639158723303
+1965-06-01,"ensemble, all three sleeves gated by unemployment",3.7020093928659126
+1965-07-01,"ensemble, all three sleeves gated by unemployment",3.699583352022311
+1965-08-01,"ensemble, all three sleeves gated by unemployment",3.850126997703036
+1965-09-01,"ensemble, all three sleeves gated by unemployment",4.122264649587
+1965-10-01,"ensemble, all three sleeves gated by unemployment",4.320769637024729
+1965-11-01,"ensemble, all three sleeves gated by unemployment",4.4027327245521635
+1965-12-01,"ensemble, all three sleeves gated by unemployment",4.370262066620007
+1966-01-01,"ensemble, all three sleeves gated by unemployment",4.530717068977675
+1966-02-01,"ensemble, all three sleeves gated by unemployment",4.476743530756922
+1966-03-01,"ensemble, all three sleeves gated by unemployment",4.1121484292846135
+1966-04-01,"ensemble, all three sleeves gated by unemployment",4.372252331076428
+1966-05-01,"ensemble, all three sleeves gated by unemployment",3.9255766960384255
+1966-06-01,"ensemble, all three sleeves gated by unemployment",3.869567529141212
+1966-07-01,"ensemble, all three sleeves gated by unemployment",3.858287543537251
+1966-08-01,"ensemble, all three sleeves gated by unemployment",3.4008836000693985
+1966-09-01,"ensemble, all three sleeves gated by unemployment",3.1749448881516327
+1966-10-01,"ensemble, all three sleeves gated by unemployment",3.130203031887831
+1966-11-01,"ensemble, all three sleeves gated by unemployment",3.444767136105015
+1966-12-01,"ensemble, all three sleeves gated by unemployment",3.486173292511057
+1967-01-01,"ensemble, all three sleeves gated by unemployment",3.76223567399513
+1967-02-01,"ensemble, all three sleeves gated by unemployment",4.036390900433956
+1967-03-01,"ensemble, all three sleeves gated by unemployment",4.244066738497227
+1967-04-01,"ensemble, all three sleeves gated by unemployment",4.4079366119601895
+1967-05-01,"ensemble, all three sleeves gated by unemployment",4.585941569338453
+1967-06-01,"ensemble, all three sleeves gated by unemployment",4.470738732883289
+1967-07-01,"ensemble, all three sleeves gated by unemployment",4.63932762078994
+1967-08-01,"ensemble, all three sleeves gated by unemployment",4.798636668549588
+1967-09-01,"ensemble, all three sleeves gated by unemployment",4.94148201248441
+1967-10-01,"ensemble, all three sleeves gated by unemployment",4.932715699901679
+1967-11-01,"ensemble, all three sleeves gated by unemployment",4.633197023786497
+1967-12-01,"ensemble, all three sleeves gated by unemployment",4.8967061434248365
+1968-01-01,"ensemble, all three sleeves gated by unemployment",4.878179540885642
+1968-02-01,"ensemble, all three sleeves gated by unemployment",4.459556847289745
+1968-03-01,"ensemble, all three sleeves gated by unemployment",4.307623987587503
+1968-04-01,"ensemble, all three sleeves gated by unemployment",4.93246434515003
+1968-05-01,"ensemble, all three sleeves gated by unemployment",5.155565915028045
+1968-06-01,"ensemble, all three sleeves gated by unemployment",5.429784518241034
+1968-07-01,"ensemble, all three sleeves gated by unemployment",5.41621219376813
+1968-08-01,"ensemble, all three sleeves gated by unemployment",5.195872860115954
+1968-09-01,"ensemble, all three sleeves gated by unemployment",5.534901155098078
+1968-10-01,"ensemble, all three sleeves gated by unemployment",5.81599311056974
+1968-11-01,"ensemble, all three sleeves gated by unemployment",6.002745381094835
+1968-12-01,"ensemble, all three sleeves gated by unemployment",6.130802293171823
+1969-01-01,"ensemble, all three sleeves gated by unemployment",5.627313502943178
+1969-02-01,"ensemble, all three sleeves gated by unemployment",5.579340968717389
+1969-03-01,"ensemble, all three sleeves gated by unemployment",5.351546334982028
+1969-04-01,"ensemble, all three sleeves gated by unemployment",5.564725786292481
+1969-05-01,"ensemble, all three sleeves gated by unemployment",5.9139424371318405
+1969-06-01,"ensemble, all three sleeves gated by unemployment",5.324471716252647
+1969-07-01,"ensemble, all three sleeves gated by unemployment",4.874513710842876
+1969-08-01,"ensemble, all three sleeves gated by unemployment",4.815960483207794
+1969-09-01,"ensemble, all three sleeves gated by unemployment",4.735322908876892
+1969-10-01,"ensemble, all three sleeves gated by unemployment",4.774574252363967
+1969-11-01,"ensemble, all three sleeves gated by unemployment",4.791674406110079
+1969-12-01,"ensemble, all three sleeves gated by unemployment",4.706761802479717
+1970-01-01,"ensemble, all three sleeves gated by unemployment",4.70470948030785
+1970-02-01,"ensemble, all three sleeves gated by unemployment",4.852841639492073
+1970-03-01,"ensemble, all three sleeves gated by unemployment",4.9183221641430235
+1970-04-01,"ensemble, all three sleeves gated by unemployment",4.87255047537939
+1970-05-01,"ensemble, all three sleeves gated by unemployment",4.7863072379000435
+1970-06-01,"ensemble, all three sleeves gated by unemployment",4.830635026088711
+1970-07-01,"ensemble, all three sleeves gated by unemployment",4.944050541104248
+1970-08-01,"ensemble, all three sleeves gated by unemployment",4.956589010414987
+1970-09-01,"ensemble, all three sleeves gated by unemployment",5.017239403597649
+1970-10-01,"ensemble, all three sleeves gated by unemployment",5.044381237935524
+1970-11-01,"ensemble, all three sleeves gated by unemployment",5.035046673540486
+1970-12-01,"ensemble, all three sleeves gated by unemployment",5.871071267865186
+1971-01-01,"ensemble, all three sleeves gated by unemployment",6.452955851989402
+1971-02-01,"ensemble, all three sleeves gated by unemployment",7.037822583981159
+1971-03-01,"ensemble, all three sleeves gated by unemployment",7.468753653878896
+1971-04-01,"ensemble, all three sleeves gated by unemployment",8.072484472804284
+1971-05-01,"ensemble, all three sleeves gated by unemployment",7.812447145851487
+1971-06-01,"ensemble, all three sleeves gated by unemployment",7.47364108424628
+1971-07-01,"ensemble, all three sleeves gated by unemployment",7.349340075818422
+1971-08-01,"ensemble, all three sleeves gated by unemployment",7.061547157172316
+1971-09-01,"ensemble, all three sleeves gated by unemployment",7.40555478022973
+1971-10-01,"ensemble, all three sleeves gated by unemployment",7.071288342297644
+1971-11-01,"ensemble, all three sleeves gated by unemployment",6.346941480265554
+1971-12-01,"ensemble, all three sleeves gated by unemployment",6.647874759749453
+1972-01-01,"ensemble, all three sleeves gated by unemployment",7.271496225048849
+1972-02-01,"ensemble, all three sleeves gated by unemployment",7.573835487196933
+1972-03-01,"ensemble, all three sleeves gated by unemployment",7.980402044760203
+1972-04-01,"ensemble, all three sleeves gated by unemployment",8.163720027123132
+1972-05-01,"ensemble, all three sleeves gated by unemployment",7.978112914096846
+1972-06-01,"ensemble, all three sleeves gated by unemployment",8.02789197763121
+1972-07-01,"ensemble, all three sleeves gated by unemployment",7.889870752577269
+1972-08-01,"ensemble, all three sleeves gated by unemployment",8.520588896245336
+1972-09-01,"ensemble, all three sleeves gated by unemployment",8.241779464162718
+1972-10-01,"ensemble, all three sleeves gated by unemployment",8.272123933927752
+1972-11-01,"ensemble, all three sleeves gated by unemployment",9.168205895742208
+1972-12-01,"ensemble, all three sleeves gated by unemployment",9.579489894370653
+1973-01-01,"ensemble, all three sleeves gated by unemployment",9.735810859040065
+1973-02-01,"ensemble, all three sleeves gated by unemployment",8.969478102180128
+1973-03-01,"ensemble, all three sleeves gated by unemployment",8.65268937041842
+1973-04-01,"ensemble, all three sleeves gated by unemployment",8.300685625216223
+1973-05-01,"ensemble, all three sleeves gated by unemployment",7.791845934699451
+1973-06-01,"ensemble, all three sleeves gated by unemployment",7.407994475979124
+1973-07-01,"ensemble, all three sleeves gated by unemployment",7.556626488997454
+1973-08-01,"ensemble, all three sleeves gated by unemployment",7.248380395041629
+1973-09-01,"ensemble, all three sleeves gated by unemployment",7.51235259508683
+1973-10-01,"ensemble, all three sleeves gated by unemployment",8.142705850110133
+1973-11-01,"ensemble, all three sleeves gated by unemployment",6.888303266059044
+1973-12-01,"ensemble, all three sleeves gated by unemployment",5.792906309208309
+1974-01-01,"ensemble, all three sleeves gated by unemployment",5.979255040759705
+1974-02-01,"ensemble, all three sleeves gated by unemployment",5.518129234821334
+1974-03-01,"ensemble, all three sleeves gated by unemployment",5.483538341009431
+1974-04-01,"ensemble, all three sleeves gated by unemployment",5.438585733673283
+1974-05-01,"ensemble, all three sleeves gated by unemployment",5.452639242596129
+1974-06-01,"ensemble, all three sleeves gated by unemployment",5.494424453494514
+1974-07-01,"ensemble, all three sleeves gated by unemployment",5.459308885234933
+1974-08-01,"ensemble, all three sleeves gated by unemployment",5.4360573369596565
+1974-09-01,"ensemble, all three sleeves gated by unemployment",5.469816904976506
+1974-10-01,"ensemble, all three sleeves gated by unemployment",5.538231831513348
+1974-11-01,"ensemble, all three sleeves gated by unemployment",5.627337849415472
+1974-12-01,"ensemble, all three sleeves gated by unemployment",5.7252529106706
+1975-01-01,"ensemble, all three sleeves gated by unemployment",5.739607718446713
+1975-02-01,"ensemble, all three sleeves gated by unemployment",5.80177547257409
+1975-03-01,"ensemble, all three sleeves gated by unemployment",5.724053662836212
+1975-04-01,"ensemble, all three sleeves gated by unemployment",5.9106616041398565
+1975-05-01,"ensemble, all three sleeves gated by unemployment",7.031628867999854
+1975-06-01,"ensemble, all three sleeves gated by unemployment",7.562111546839195
+1975-07-01,"ensemble, all three sleeves gated by unemployment",7.568614635405341
+1975-08-01,"ensemble, all three sleeves gated by unemployment",6.078774519495995
+1975-09-01,"ensemble, all three sleeves gated by unemployment",5.875798452977392
+1975-10-01,"ensemble, all three sleeves gated by unemployment",6.682006786438805
+1975-11-01,"ensemble, all three sleeves gated by unemployment",7.01258411557773
+1975-12-01,"ensemble, all three sleeves gated by unemployment",6.682406658114161
+1976-01-01,"ensemble, all three sleeves gated by unemployment",8.520967700957302
+1976-02-01,"ensemble, all three sleeves gated by unemployment",9.489825173093543
+1976-03-01,"ensemble, all three sleeves gated by unemployment",9.60425046430217
+1976-04-01,"ensemble, all three sleeves gated by unemployment",9.797796957838447
+1976-05-01,"ensemble, all three sleeves gated by unemployment",9.604260447411436
+1976-06-01,"ensemble, all three sleeves gated by unemployment",9.74389656650527
+1976-07-01,"ensemble, all three sleeves gated by unemployment",10.344661975764621
+1976-08-01,"ensemble, all three sleeves gated by unemployment",10.093403781443527
+1976-09-01,"ensemble, all three sleeves gated by unemployment",10.65784688080596
+1976-10-01,"ensemble, all three sleeves gated by unemployment",9.681075727308238
+1976-11-01,"ensemble, all three sleeves gated by unemployment",9.503254417667819
+1976-12-01,"ensemble, all three sleeves gated by unemployment",10.386744581288909
+1977-01-01,"ensemble, all three sleeves gated by unemployment",10.149380544520774
+1977-02-01,"ensemble, all three sleeves gated by unemployment",9.419255651951868
+1977-03-01,"ensemble, all three sleeves gated by unemployment",9.32210209179918
+1977-04-01,"ensemble, all three sleeves gated by unemployment",8.944060323997151
+1977-05-01,"ensemble, all three sleeves gated by unemployment",8.880333430155032
+1977-06-01,"ensemble, all three sleeves gated by unemployment",9.017082612203435
+1977-07-01,"ensemble, all three sleeves gated by unemployment",9.24711875927061
+1977-08-01,"ensemble, all three sleeves gated by unemployment",8.653312433864775
+1977-09-01,"ensemble, all three sleeves gated by unemployment",8.306819074447192
+1977-10-01,"ensemble, all three sleeves gated by unemployment",7.745824114331878
+1977-11-01,"ensemble, all three sleeves gated by unemployment",7.878736391022982
+1977-12-01,"ensemble, all three sleeves gated by unemployment",7.789744841544989
+1978-01-01,"ensemble, all three sleeves gated by unemployment",7.010976268360508
+1978-02-01,"ensemble, all three sleeves gated by unemployment",6.761547106607262
+1978-03-01,"ensemble, all three sleeves gated by unemployment",6.7440674916101555
+1978-04-01,"ensemble, all three sleeves gated by unemployment",7.546348574672294
+1978-05-01,"ensemble, all three sleeves gated by unemployment",8.577643345635478
+1978-06-01,"ensemble, all three sleeves gated by unemployment",8.643554265694599
+1978-07-01,"ensemble, all three sleeves gated by unemployment",8.538200044560396
+1978-08-01,"ensemble, all three sleeves gated by unemployment",10.119554190287246
+1978-09-01,"ensemble, all three sleeves gated by unemployment",10.123918390069184
+1978-10-01,"ensemble, all three sleeves gated by unemployment",9.268088277303063
+1978-11-01,"ensemble, all three sleeves gated by unemployment",7.823986077293249
+1978-12-01,"ensemble, all three sleeves gated by unemployment",8.1384284718164
+1979-01-01,"ensemble, all three sleeves gated by unemployment",8.956002078895512
+1979-02-01,"ensemble, all three sleeves gated by unemployment",8.603683187666745
+1979-03-01,"ensemble, all three sleeves gated by unemployment",9.044632339840756
+1979-04-01,"ensemble, all three sleeves gated by unemployment",9.529122191754126
+1979-05-01,"ensemble, all three sleeves gated by unemployment",8.939865888944754
+1979-06-01,"ensemble, all three sleeves gated by unemployment",9.418937564514385
+1979-07-01,"ensemble, all three sleeves gated by unemployment",9.672979292154231
+1979-08-01,"ensemble, all three sleeves gated by unemployment",10.859712963620364
+1979-09-01,"ensemble, all three sleeves gated by unemployment",11.181448250860555
+1979-10-01,"ensemble, all three sleeves gated by unemployment",10.038462512590131
+1979-11-01,"ensemble, all three sleeves gated by unemployment",9.81860201186592
+1979-12-01,"ensemble, all three sleeves gated by unemployment",10.844628695104092
+1980-01-01,"ensemble, all three sleeves gated by unemployment",11.656070045141954
+1980-02-01,"ensemble, all three sleeves gated by unemployment",12.838877810971264
+1980-03-01,"ensemble, all three sleeves gated by unemployment",9.624056321375686
+1980-04-01,"ensemble, all three sleeves gated by unemployment",9.205940301838394
+1980-05-01,"ensemble, all three sleeves gated by unemployment",10.260214610727457
+1980-06-01,"ensemble, all three sleeves gated by unemployment",10.732957095081764
+1980-07-01,"ensemble, all three sleeves gated by unemployment",12.018289947718586
+1980-08-01,"ensemble, all three sleeves gated by unemployment",12.97387430259624
+1980-09-01,"ensemble, all three sleeves gated by unemployment",13.766607641203755
+1980-10-01,"ensemble, all three sleeves gated by unemployment",14.782344621603887
+1980-11-01,"ensemble, all three sleeves gated by unemployment",16.362392829260127
+1980-12-01,"ensemble, all three sleeves gated by unemployment",15.550990705003862
+1981-01-01,"ensemble, all three sleeves gated by unemployment",15.306272115891971
+1981-02-01,"ensemble, all three sleeves gated by unemployment",13.794835292495133
+1981-03-01,"ensemble, all three sleeves gated by unemployment",15.081553332903528
+1981-04-01,"ensemble, all three sleeves gated by unemployment",15.333249749893998
+1981-05-01,"ensemble, all three sleeves gated by unemployment",14.438192892838343
+1981-06-01,"ensemble, all three sleeves gated by unemployment",14.522932592104834
+1981-07-01,"ensemble, all three sleeves gated by unemployment",13.598846060963883
+1981-08-01,"ensemble, all three sleeves gated by unemployment",13.610423131751055
+1981-09-01,"ensemble, all three sleeves gated by unemployment",12.88578338984455
+1981-10-01,"ensemble, all three sleeves gated by unemployment",13.169347805992125
+1981-11-01,"ensemble, all three sleeves gated by unemployment",14.155547746194856
+1981-12-01,"ensemble, all three sleeves gated by unemployment",14.139908763855187
+1982-01-01,"ensemble, all three sleeves gated by unemployment",13.872955776269999
+1982-02-01,"ensemble, all three sleeves gated by unemployment",14.108786092425895
+1982-03-01,"ensemble, all three sleeves gated by unemployment",14.551602424935346
+1982-04-01,"ensemble, all three sleeves gated by unemployment",14.705399634277704
+1982-05-01,"ensemble, all three sleeves gated by unemployment",14.99636528878321
+1982-06-01,"ensemble, all three sleeves gated by unemployment",14.805352395839728
+1982-07-01,"ensemble, all three sleeves gated by unemployment",15.153514050913383
+1982-08-01,"ensemble, all three sleeves gated by unemployment",15.808644329496147
+1982-09-01,"ensemble, all three sleeves gated by unemployment",16.395476752826898
+1982-10-01,"ensemble, all three sleeves gated by unemployment",17.42664550942202
+1982-11-01,"ensemble, all three sleeves gated by unemployment",19.286853426351907
+1982-12-01,"ensemble, all three sleeves gated by unemployment",19.72866458882869
+1983-01-01,"ensemble, all three sleeves gated by unemployment",21.535200918957177
+1983-02-01,"ensemble, all three sleeves gated by unemployment",22.468125820804698
+1983-03-01,"ensemble, all three sleeves gated by unemployment",24.487895882740816
+1983-04-01,"ensemble, all three sleeves gated by unemployment",26.90949013203165
+1983-05-01,"ensemble, all three sleeves gated by unemployment",29.733909211426035
+1983-06-01,"ensemble, all three sleeves gated by unemployment",30.7178962029735
+1983-07-01,"ensemble, all three sleeves gated by unemployment",30.85592982629584
+1983-08-01,"ensemble, all three sleeves gated by unemployment",28.41107726604473
+1983-09-01,"ensemble, all three sleeves gated by unemployment",30.502263567234998
+1983-10-01,"ensemble, all three sleeves gated by unemployment",30.58397995834676
+1983-11-01,"ensemble, all three sleeves gated by unemployment",29.200194937954983
+1983-12-01,"ensemble, all three sleeves gated by unemployment",28.661400241465568
+1984-01-01,"ensemble, all three sleeves gated by unemployment",29.434509552054557
+1984-02-01,"ensemble, all three sleeves gated by unemployment",25.110234990370465
+1984-03-01,"ensemble, all three sleeves gated by unemployment",25.020514855836304
+1984-04-01,"ensemble, all three sleeves gated by unemployment",24.96073849597883
+1984-05-01,"ensemble, all three sleeves gated by unemployment",24.41047622536046
+1984-06-01,"ensemble, all three sleeves gated by unemployment",22.920957725356928
+1984-07-01,"ensemble, all three sleeves gated by unemployment",22.099383383170053
+1984-08-01,"ensemble, all three sleeves gated by unemployment",26.61865706394574
+1984-09-01,"ensemble, all three sleeves gated by unemployment",27.152789634768535
+1984-10-01,"ensemble, all three sleeves gated by unemployment",26.493858285497886
+1984-11-01,"ensemble, all three sleeves gated by unemployment",26.998519963882025
+1984-12-01,"ensemble, all three sleeves gated by unemployment",26.143737945610567
+1985-01-01,"ensemble, all three sleeves gated by unemployment",28.99755210713012
+1985-02-01,"ensemble, all three sleeves gated by unemployment",33.0262048099577
+1985-03-01,"ensemble, all three sleeves gated by unemployment",32.104580122812735
+1985-04-01,"ensemble, all three sleeves gated by unemployment",32.510112071533165
+1985-05-01,"ensemble, all three sleeves gated by unemployment",34.32876209278367
+1985-06-01,"ensemble, all three sleeves gated by unemployment",36.12007706552527
+1985-07-01,"ensemble, all three sleeves gated by unemployment",37.78406496353433
+1985-08-01,"ensemble, all three sleeves gated by unemployment",35.43517838427517
+1985-09-01,"ensemble, all three sleeves gated by unemployment",33.22784692081889
+1985-10-01,"ensemble, all three sleeves gated by unemployment",34.1031721608725
+1985-11-01,"ensemble, all three sleeves gated by unemployment",39.32504863936044
+1985-12-01,"ensemble, all three sleeves gated by unemployment",44.25800720575147
+1986-01-01,"ensemble, all three sleeves gated by unemployment",44.63998320357478
+1986-02-01,"ensemble, all three sleeves gated by unemployment",50.88009039727367
+1986-03-01,"ensemble, all three sleeves gated by unemployment",58.66065902755993
+1986-04-01,"ensemble, all three sleeves gated by unemployment",62.43724485375295
+1986-05-01,"ensemble, all three sleeves gated by unemployment",62.675812552704166
+1986-06-01,"ensemble, all three sleeves gated by unemployment",67.3221882163335
+1986-07-01,"ensemble, all three sleeves gated by unemployment",63.497270789446084
+1986-08-01,"ensemble, all three sleeves gated by unemployment",66.81776022923573
+1986-09-01,"ensemble, all three sleeves gated by unemployment",61.845272663922366
+1986-10-01,"ensemble, all three sleeves gated by unemployment",61.142220503340546
+1986-11-01,"ensemble, all three sleeves gated by unemployment",66.2674823410113
+1986-12-01,"ensemble, all three sleeves gated by unemployment",68.65966778538805
+1987-01-01,"ensemble, all three sleeves gated by unemployment",80.03749852287125
+1987-02-01,"ensemble, all three sleeves gated by unemployment",92.79270808612884
+1987-03-01,"ensemble, all three sleeves gated by unemployment",102.61932595516599
+1987-04-01,"ensemble, all three sleeves gated by unemployment",99.41827532245958
+1987-05-01,"ensemble, all three sleeves gated by unemployment",98.85373137110425
+1987-06-01,"ensemble, all three sleeves gated by unemployment",109.06152534931213
+1987-07-01,"ensemble, all three sleeves gated by unemployment",116.30677247382465
+1987-08-01,"ensemble, all three sleeves gated by unemployment",133.35983249410356
+1987-09-01,"ensemble, all three sleeves gated by unemployment",122.53153495280637
+1987-10-01,"ensemble, all three sleeves gated by unemployment",88.26511793656599
+1987-11-01,"ensemble, all three sleeves gated by unemployment",63.916657853238306
+1987-12-01,"ensemble, all three sleeves gated by unemployment",61.5294415518425
+1988-01-01,"ensemble, all three sleeves gated by unemployment",67.67783416120842
+1988-02-01,"ensemble, all three sleeves gated by unemployment",72.79666931092929
+1988-03-01,"ensemble, all three sleeves gated by unemployment",78.135678291734
+1988-04-01,"ensemble, all three sleeves gated by unemployment",75.56320977516735
+1988-05-01,"ensemble, all three sleeves gated by unemployment",70.49695090275497
+1988-06-01,"ensemble, all three sleeves gated by unemployment",80.8377868117537
+1988-07-01,"ensemble, all three sleeves gated by unemployment",79.26300778238881
+1988-08-01,"ensemble, all three sleeves gated by unemployment",74.64298706652743
+1988-09-01,"ensemble, all three sleeves gated by unemployment",77.64181525885579
+1988-10-01,"ensemble, all three sleeves gated by unemployment",84.52046482225612
+1988-11-01,"ensemble, all three sleeves gated by unemployment",79.13952928900541
+1988-12-01,"ensemble, all three sleeves gated by unemployment",82.69780132346212
+1989-01-01,"ensemble, all three sleeves gated by unemployment",88.68611364274089
+1989-02-01,"ensemble, all three sleeves gated by unemployment",94.52211717325618
+1989-03-01,"ensemble, all three sleeves gated by unemployment",93.35501485043181
+1989-04-01,"ensemble, all three sleeves gated by unemployment",100.09062549748283
+1989-05-01,"ensemble, all three sleeves gated by unemployment",108.48265382018819
+1989-06-01,"ensemble, all three sleeves gated by unemployment",115.85739203706449
+1989-07-01,"ensemble, all three sleeves gated by unemployment",122.36145906971173
+1989-08-01,"ensemble, all three sleeves gated by unemployment",134.71752264092072
+1989-09-01,"ensemble, all three sleeves gated by unemployment",135.08451352348126
+1989-10-01,"ensemble, all three sleeves gated by unemployment",134.95944838364784
+1989-11-01,"ensemble, all three sleeves gated by unemployment",128.4329471599663
+1989-12-01,"ensemble, all three sleeves gated by unemployment",135.4681991155772
+1990-01-01,"ensemble, all three sleeves gated by unemployment",127.72460412682082
+1990-02-01,"ensemble, all three sleeves gated by unemployment",119.55506648085513
+1990-03-01,"ensemble, all three sleeves gated by unemployment",125.50268745890371
+1990-04-01,"ensemble, all three sleeves gated by unemployment",125.74611256274638
+1990-05-01,"ensemble, all three sleeves gated by unemployment",134.93479994107184
+1990-06-01,"ensemble, all three sleeves gated by unemployment",142.81564883295914
+1990-07-01,"ensemble, all three sleeves gated by unemployment",142.37999529527576
+1990-08-01,"ensemble, all three sleeves gated by unemployment",118.34841618812528
+1990-09-01,"ensemble, all three sleeves gated by unemployment",106.52478947112103
+1990-10-01,"ensemble, all three sleeves gated by unemployment",108.04584971673393
+1990-11-01,"ensemble, all three sleeves gated by unemployment",110.34625984153504
+1990-12-01,"ensemble, all three sleeves gated by unemployment",112.58952436559274
+1991-01-01,"ensemble, all three sleeves gated by unemployment",113.24219090533735
+1991-02-01,"ensemble, all three sleeves gated by unemployment",115.17530535095587
+1991-03-01,"ensemble, all three sleeves gated by unemployment",114.21216765746485
+1991-04-01,"ensemble, all three sleeves gated by unemployment",119.01509512047225
+1991-05-01,"ensemble, all three sleeves gated by unemployment",117.72704350435332
+1991-06-01,"ensemble, all three sleeves gated by unemployment",117.76705158198801
+1991-07-01,"ensemble, all three sleeves gated by unemployment",118.92157991071272
+1991-08-01,"ensemble, all three sleeves gated by unemployment",124.87576929670196
+1991-09-01,"ensemble, all three sleeves gated by unemployment",123.30410645165354
+1991-10-01,"ensemble, all three sleeves gated by unemployment",123.04653402713205
+1991-11-01,"ensemble, all three sleeves gated by unemployment",122.37782994616953
+1991-12-01,"ensemble, all three sleeves gated by unemployment",124.07969515936684
+1992-01-01,"ensemble, all three sleeves gated by unemployment",142.4066369603329
+1992-02-01,"ensemble, all three sleeves gated by unemployment",139.7519506378048
+1992-03-01,"ensemble, all three sleeves gated by unemployment",135.88607694806117
+1992-04-01,"ensemble, all three sleeves gated by unemployment",135.84130282292472
+1992-05-01,"ensemble, all three sleeves gated by unemployment",140.84293328911969
+1992-06-01,"ensemble, all three sleeves gated by unemployment",136.20727832843264
+1992-07-01,"ensemble, all three sleeves gated by unemployment",140.90759650754967
+1992-08-01,"ensemble, all three sleeves gated by unemployment",142.96362595382143
+1992-09-01,"ensemble, all three sleeves gated by unemployment",143.38907196539463
+1992-10-01,"ensemble, all three sleeves gated by unemployment",139.074111493881
+1992-11-01,"ensemble, all three sleeves gated by unemployment",146.47716752608235
+1992-12-01,"ensemble, all three sleeves gated by unemployment",155.8127844057873
+1993-01-01,"ensemble, all three sleeves gated by unemployment",155.4932516656117
+1993-02-01,"ensemble, all three sleeves gated by unemployment",160.36033975113475
+1993-03-01,"ensemble, all three sleeves gated by unemployment",166.88783864132546
+1993-04-01,"ensemble, all three sleeves gated by unemployment",161.27448227699938
+1993-05-01,"ensemble, all three sleeves gated by unemployment",163.02476084906274
+1993-06-01,"ensemble, all three sleeves gated by unemployment",165.31920497237138
+1993-07-01,"ensemble, all three sleeves gated by unemployment",164.75172687669334
+1993-08-01,"ensemble, all three sleeves gated by unemployment",170.30427988755073
+1993-09-01,"ensemble, all three sleeves gated by unemployment",174.6187601546846
+1993-10-01,"ensemble, all three sleeves gated by unemployment",178.62572007413996
+1993-11-01,"ensemble, all three sleeves gated by unemployment",177.79577356320135
+1993-12-01,"ensemble, all three sleeves gated by unemployment",180.4424264772547
+1994-01-01,"ensemble, all three sleeves gated by unemployment",186.4439273874457
+1994-02-01,"ensemble, all three sleeves gated by unemployment",185.22844058657765
+1994-03-01,"ensemble, all three sleeves gated by unemployment",178.4716712896892
+1994-04-01,"ensemble, all three sleeves gated by unemployment",164.6169064438385
+1994-05-01,"ensemble, all three sleeves gated by unemployment",167.31575215519226
+1994-06-01,"ensemble, all three sleeves gated by unemployment",170.18830758245892
+1994-07-01,"ensemble, all three sleeves gated by unemployment",167.53889944138922
+1994-08-01,"ensemble, all three sleeves gated by unemployment",176.97988521233194
+1994-09-01,"ensemble, all three sleeves gated by unemployment",178.90210770368992
+1994-10-01,"ensemble, all three sleeves gated by unemployment",176.35433213418725
+1994-11-01,"ensemble, all three sleeves gated by unemployment",174.0964391152139
+1994-12-01,"ensemble, all three sleeves gated by unemployment",169.67624828332626
+1995-01-01,"ensemble, all three sleeves gated by unemployment",176.76641632184092
+1995-02-01,"ensemble, all three sleeves gated by unemployment",188.9045489151285
+1995-03-01,"ensemble, all three sleeves gated by unemployment",197.36437476809954
+1995-04-01,"ensemble, all three sleeves gated by unemployment",208.8742828952163
+1995-05-01,"ensemble, all three sleeves gated by unemployment",221.8773515977154
+1995-06-01,"ensemble, all three sleeves gated by unemployment",235.1447851980497
+1995-07-01,"ensemble, all three sleeves gated by unemployment",251.35515021837628
+1995-08-01,"ensemble, all three sleeves gated by unemployment",252.80387741307914
+1995-09-01,"ensemble, all three sleeves gated by unemployment",271.46585381132917
+1995-10-01,"ensemble, all three sleeves gated by unemployment",275.37777056617125
+1995-11-01,"ensemble, all three sleeves gated by unemployment",287.75661371064706
+1995-12-01,"ensemble, all three sleeves gated by unemployment",307.0329984154229
+1996-01-01,"ensemble, all three sleeves gated by unemployment",306.7757847532823
+1996-02-01,"ensemble, all three sleeves gated by unemployment",343.7419962144895
+1996-03-01,"ensemble, all three sleeves gated by unemployment",340.6243094889668
+1996-04-01,"ensemble, all three sleeves gated by unemployment",340.3101159599449
+1996-05-01,"ensemble, all three sleeves gated by unemployment",354.82491349130845
+1996-06-01,"ensemble, all three sleeves gated by unemployment",362.139363507944
+1996-07-01,"ensemble, all three sleeves gated by unemployment",335.582056208017
+1996-08-01,"ensemble, all three sleeves gated by unemployment",354.1818855324564
+1996-09-01,"ensemble, all three sleeves gated by unemployment",366.5627639441085
+1996-10-01,"ensemble, all three sleeves gated by unemployment",394.4627799944069
+1996-11-01,"ensemble, all three sleeves gated by unemployment",431.5132226320862
+1996-12-01,"ensemble, all three sleeves gated by unemployment",439.88190882824154
+1997-01-01,"ensemble, all three sleeves gated by unemployment",466.66034683870004
+1997-02-01,"ensemble, all three sleeves gated by unemployment",505.28436542543875
+1997-03-01,"ensemble, all three sleeves gated by unemployment",496.6431838398484
+1997-04-01,"ensemble, all three sleeves gated by unemployment",460.406987464989
+1997-05-01,"ensemble, all three sleeves gated by unemployment",541.2909883191303
+1997-06-01,"ensemble, all three sleeves gated by unemployment",594.3773211770186
+1997-07-01,"ensemble, all three sleeves gated by unemployment",657.3643823675529
+1997-08-01,"ensemble, all three sleeves gated by unemployment",659.066611784352
+1997-09-01,"ensemble, all three sleeves gated by unemployment",671.685048819498
+1997-10-01,"ensemble, all three sleeves gated by unemployment",690.3846807853143
+1997-11-01,"ensemble, all three sleeves gated by unemployment",672.2378984280756
+1997-12-01,"ensemble, all three sleeves gated by unemployment",704.6975059099249
+1998-01-01,"ensemble, all three sleeves gated by unemployment",705.409428754284
+1998-02-01,"ensemble, all three sleeves gated by unemployment",791.0987834194129
+1998-03-01,"ensemble, all three sleeves gated by unemployment",870.8416707588848
+1998-04-01,"ensemble, all three sleeves gated by unemployment",925.8893202081637
+1998-05-01,"ensemble, all three sleeves gated by unemployment",918.4606362562718
+1998-06-01,"ensemble, all three sleeves gated by unemployment",917.2802397678774
+1998-07-01,"ensemble, all three sleeves gated by unemployment",994.1294925840901
+1998-08-01,"ensemble, all three sleeves gated by unemployment",854.7763707399257
+1998-09-01,"ensemble, all three sleeves gated by unemployment",769.8352716611996
+1998-10-01,"ensemble, all three sleeves gated by unemployment",787.0840226221957
+1998-11-01,"ensemble, all three sleeves gated by unemployment",956.618581819786
+1998-12-01,"ensemble, all three sleeves gated by unemployment",982.3694834096538
+1999-01-01,"ensemble, all three sleeves gated by unemployment",1077.765525580043
+1999-02-01,"ensemble, all three sleeves gated by unemployment",1072.689848012321
+1999-03-01,"ensemble, all three sleeves gated by unemployment",1131.216767358532
+1999-04-01,"ensemble, all three sleeves gated by unemployment",1222.246175468987
+1999-05-01,"ensemble, all three sleeves gated by unemployment",1215.4306729608486
+1999-06-01,"ensemble, all three sleeves gated by unemployment",1195.9711571324872
+1999-07-01,"ensemble, all three sleeves gated by unemployment",1293.2679637725423
+1999-08-01,"ensemble, all three sleeves gated by unemployment",1199.3500424735214
+1999-09-01,"ensemble, all three sleeves gated by unemployment",1182.111764881375
+1999-10-01,"ensemble, all three sleeves gated by unemployment",1150.3421356517647
+1999-11-01,"ensemble, all three sleeves gated by unemployment",1296.1878561130418
+1999-12-01,"ensemble, all three sleeves gated by unemployment",1358.1826555224525
+2000-01-01,"ensemble, all three sleeves gated by unemployment",1349.8862077938693
+2000-02-01,"ensemble, all three sleeves gated by unemployment",1283.3877760028113
+2000-03-01,"ensemble, all three sleeves gated by unemployment",1371.4289537170919
+2000-04-01,"ensemble, all three sleeves gated by unemployment",1402.49383411269
+2000-05-01,"ensemble, all three sleeves gated by unemployment",1324.2004217733922
+2000-06-01,"ensemble, all three sleeves gated by unemployment",1396.307525049321
+2000-07-01,"ensemble, all three sleeves gated by unemployment",1413.1616207758468
+2000-08-01,"ensemble, all three sleeves gated by unemployment",1432.7505415257767
+2000-09-01,"ensemble, all three sleeves gated by unemployment",1399.598231819829
+2000-10-01,"ensemble, all three sleeves gated by unemployment",1261.1938463887993
+2000-11-01,"ensemble, all three sleeves gated by unemployment",1239.1930976854005
+2000-12-01,"ensemble, all three sleeves gated by unemployment",1160.1134699344243
+2001-01-01,"ensemble, all three sleeves gated by unemployment",1166.426156645683
+2001-02-01,"ensemble, all three sleeves gated by unemployment",1117.4046018410475
+2001-03-01,"ensemble, all three sleeves gated by unemployment",925.1723131784083
+2001-04-01,"ensemble, all three sleeves gated by unemployment",916.731396991004
+2001-05-01,"ensemble, all three sleeves gated by unemployment",908.6920437244141
+2001-06-01,"ensemble, all three sleeves gated by unemployment",917.431194215038
+2001-07-01,"ensemble, all three sleeves gated by unemployment",922.9199873015048
+2001-08-01,"ensemble, all three sleeves gated by unemployment",939.352191388777
+2001-09-01,"ensemble, all three sleeves gated by unemployment",954.5515047844136
+2001-10-01,"ensemble, all three sleeves gated by unemployment",965.8967658930551
+2001-11-01,"ensemble, all three sleeves gated by unemployment",965.1151347011449
+2001-12-01,"ensemble, all three sleeves gated by unemployment",946.7129901362953
+2002-01-01,"ensemble, all three sleeves gated by unemployment",952.7326166115779
+2002-02-01,"ensemble, all three sleeves gated by unemployment",962.6973374939035
+2002-03-01,"ensemble, all three sleeves gated by unemployment",948.1550222202442
+2002-04-01,"ensemble, all three sleeves gated by unemployment",952.4637007865953
+2002-05-01,"ensemble, all three sleeves gated by unemployment",883.5697855513521
+2002-06-01,"ensemble, all three sleeves gated by unemployment",897.4453818651916
+2002-07-01,"ensemble, all three sleeves gated by unemployment",913.8540549484583
+2002-08-01,"ensemble, all three sleeves gated by unemployment",935.9501802717915
+2002-09-01,"ensemble, all three sleeves gated by unemployment",958.6473866702506
+2002-10-01,"ensemble, all three sleeves gated by unemployment",957.6983719237564
+2002-11-01,"ensemble, all three sleeves gated by unemployment",954.7663559303118
+2002-12-01,"ensemble, all three sleeves gated by unemployment",955.6246901885778
+2003-01-01,"ensemble, all three sleeves gated by unemployment",943.9278744867551
+2003-02-01,"ensemble, all three sleeves gated by unemployment",954.3655690668845
+2003-03-01,"ensemble, all three sleeves gated by unemployment",961.7218390031156
+2003-04-01,"ensemble, all three sleeves gated by unemployment",956.5738093345179
+2003-05-01,"ensemble, all three sleeves gated by unemployment",976.7155068233434
+2003-06-01,"ensemble, all three sleeves gated by unemployment",1117.9587094360584
+2003-07-01,"ensemble, all three sleeves gated by unemployment",1130.8703557241024
+2003-08-01,"ensemble, all three sleeves gated by unemployment",1120.5216295449547
+2003-09-01,"ensemble, all three sleeves gated by unemployment",1206.3237364357442
+2003-10-01,"ensemble, all three sleeves gated by unemployment",1263.4078479877746
+2003-11-01,"ensemble, all three sleeves gated by unemployment",1297.197247512878
+2003-12-01,"ensemble, all three sleeves gated by unemployment",1392.4072470553808
+2004-01-01,"ensemble, all three sleeves gated by unemployment",1558.929043914312
+2004-02-01,"ensemble, all three sleeves gated by unemployment",1594.4935297223037
+2004-03-01,"ensemble, all three sleeves gated by unemployment",1536.5073499231016
+2004-04-01,"ensemble, all three sleeves gated by unemployment",1563.7253266222403
+2004-05-01,"ensemble, all three sleeves gated by unemployment",1470.1265236999325
+2004-06-01,"ensemble, all three sleeves gated by unemployment",1553.8668618721495
+2004-07-01,"ensemble, all three sleeves gated by unemployment",1477.1930897703498
+2004-08-01,"ensemble, all three sleeves gated by unemployment",1430.813450550668
+2004-09-01,"ensemble, all three sleeves gated by unemployment",1509.438843071022
+2004-10-01,"ensemble, all three sleeves gated by unemployment",1508.3697376166522
+2004-11-01,"ensemble, all three sleeves gated by unemployment",1657.4406472017233
+2004-12-01,"ensemble, all three sleeves gated by unemployment",1748.7902342991117
+2005-01-01,"ensemble, all three sleeves gated by unemployment",1693.0402375731123
+2005-02-01,"ensemble, all three sleeves gated by unemployment",1748.6607221870129
+2005-03-01,"ensemble, all three sleeves gated by unemployment",1733.2887501153205
+2005-04-01,"ensemble, all three sleeves gated by unemployment",1637.6175744633792
+2005-05-01,"ensemble, all three sleeves gated by unemployment",1678.8703000578266
+2005-06-01,"ensemble, all three sleeves gated by unemployment",1752.1807813577925
+2005-07-01,"ensemble, all three sleeves gated by unemployment",1814.8141498566245
+2005-08-01,"ensemble, all three sleeves gated by unemployment",1821.2605943216256
+2005-09-01,"ensemble, all three sleeves gated by unemployment",1826.6442178262723
+2005-10-01,"ensemble, all three sleeves gated by unemployment",1719.0214126191318
+2005-11-01,"ensemble, all three sleeves gated by unemployment",1859.2815942580971
+2005-12-01,"ensemble, all three sleeves gated by unemployment",1938.2378865213102
+2006-01-01,"ensemble, all three sleeves gated by unemployment",1992.5997784923652
+2006-02-01,"ensemble, all three sleeves gated by unemployment",1985.2355483150714
+2006-03-01,"ensemble, all three sleeves gated by unemployment",2040.942730177425
+2006-04-01,"ensemble, all three sleeves gated by unemployment",2067.7572079560437
+2006-05-01,"ensemble, all three sleeves gated by unemployment",2025.988742895381
+2006-06-01,"ensemble, all three sleeves gated by unemployment",1904.866174968013
+2006-07-01,"ensemble, all three sleeves gated by unemployment",1926.1178807167362
+2006-08-01,"ensemble, all three sleeves gated by unemployment",2009.4667701476515
+2006-09-01,"ensemble, all three sleeves gated by unemployment",2106.710383773302
+2006-10-01,"ensemble, all three sleeves gated by unemployment",2257.7037507964387
+2006-11-01,"ensemble, all three sleeves gated by unemployment",2345.074878686901
+2006-12-01,"ensemble, all three sleeves gated by unemployment",2443.1975091700465
+2007-01-01,"ensemble, all three sleeves gated by unemployment",2470.4944604097373
+2007-02-01,"ensemble, all three sleeves gated by unemployment",2545.780125891199
+2007-03-01,"ensemble, all three sleeves gated by unemployment",2405.3251094045236
+2007-04-01,"ensemble, all three sleeves gated by unemployment",2608.326003071534
+2007-05-01,"ensemble, all three sleeves gated by unemployment",2785.82283640544
+2007-06-01,"ensemble, all three sleeves gated by unemployment",2795.583930043059
+2007-07-01,"ensemble, all three sleeves gated by unemployment",2818.8279864964297
+2007-08-01,"ensemble, all three sleeves gated by unemployment",2570.234912288146
+2007-09-01,"ensemble, all three sleeves gated by unemployment",2724.244665886748
+2007-10-01,"ensemble, all three sleeves gated by unemployment",2886.0802739573355
+2007-11-01,"ensemble, all three sleeves gated by unemployment",2581.6049893630493
+2007-12-01,"ensemble, all three sleeves gated by unemployment",2638.059242901215
+2008-01-01,"ensemble, all three sleeves gated by unemployment",2519.0773226109795
+2008-02-01,"ensemble, all three sleeves gated by unemployment",2420.08448585564
+2008-03-01,"ensemble, all three sleeves gated by unemployment",2457.279048683027
+2008-04-01,"ensemble, all three sleeves gated by unemployment",2440.5581798685007
+2008-05-01,"ensemble, all three sleeves gated by unemployment",2420.5454561780375
+2008-06-01,"ensemble, all three sleeves gated by unemployment",2398.7773998573275
+2008-07-01,"ensemble, all three sleeves gated by unemployment",2417.550055940012
+2008-08-01,"ensemble, all three sleeves gated by unemployment",2440.2853195148527
+2008-09-01,"ensemble, all three sleeves gated by unemployment",2473.820459842588
+2008-10-01,"ensemble, all three sleeves gated by unemployment",2464.2220303627328
+2008-11-01,"ensemble, all three sleeves gated by unemployment",2508.995703318816
+2008-12-01,"ensemble, all three sleeves gated by unemployment",2677.3547514732395
+2009-01-01,"ensemble, all three sleeves gated by unemployment",2666.11842389522
+2009-02-01,"ensemble, all three sleeves gated by unemployment",2617.484712905849
+2009-03-01,"ensemble, all three sleeves gated by unemployment",2630.095600118349
+2009-04-01,"ensemble, all three sleeves gated by unemployment",2618.7411622992445
+2009-05-01,"ensemble, all three sleeves gated by unemployment",2571.4635156371296
+2009-06-01,"ensemble, all three sleeves gated by unemployment",2517.0451963234473
+2009-07-01,"ensemble, all three sleeves gated by unemployment",2536.876143937841
+2009-08-01,"ensemble, all three sleeves gated by unemployment",3128.492335872465
+2009-09-01,"ensemble, all three sleeves gated by unemployment",3454.0221850903736
+2009-10-01,"ensemble, all three sleeves gated by unemployment",3688.86475115333
+2009-11-01,"ensemble, all three sleeves gated by unemployment",3905.4443069747267
+2009-12-01,"ensemble, all three sleeves gated by unemployment",4148.533947709583
+2010-01-01,"ensemble, all three sleeves gated by unemployment",4295.024368451888
+2010-02-01,"ensemble, all three sleeves gated by unemployment",3917.4052590549286
+2010-03-01,"ensemble, all three sleeves gated by unemployment",4564.067388276047
+2010-04-01,"ensemble, all three sleeves gated by unemployment",5065.140454876141
+2010-05-01,"ensemble, all three sleeves gated by unemployment",4225.885844259907
+2010-06-01,"ensemble, all three sleeves gated by unemployment",3806.3551324840428
+2010-07-01,"ensemble, all three sleeves gated by unemployment",3778.5996617581804
+2010-08-01,"ensemble, all three sleeves gated by unemployment",3859.2958950428165
+2010-09-01,"ensemble, all three sleeves gated by unemployment",4211.139659309783
+2010-10-01,"ensemble, all three sleeves gated by unemployment",4746.785037901839
+2010-11-01,"ensemble, all three sleeves gated by unemployment",5065.263366900266
+2010-12-01,"ensemble, all three sleeves gated by unemployment",5571.36036141662
+2011-01-01,"ensemble, all three sleeves gated by unemployment",6029.603307755291
+2011-02-01,"ensemble, all three sleeves gated by unemployment",6469.772587907931
+2011-03-01,"ensemble, all three sleeves gated by unemployment",6278.833357065837
+2011-04-01,"ensemble, all three sleeves gated by unemployment",6592.619430090399
+2011-05-01,"ensemble, all three sleeves gated by unemployment",6679.523246641675
+2011-06-01,"ensemble, all three sleeves gated by unemployment",6091.886435099835
+2011-07-01,"ensemble, all three sleeves gated by unemployment",6526.8451404289035
+2011-08-01,"ensemble, all three sleeves gated by unemployment",4900.788491246894
+2011-09-01,"ensemble, all three sleeves gated by unemployment",4803.644713157609
+2011-10-01,"ensemble, all three sleeves gated by unemployment",5151.297446803703
+2011-11-01,"ensemble, all three sleeves gated by unemployment",5373.012533761794
+2011-12-01,"ensemble, all three sleeves gated by unemployment",5573.955689514862
+2012-01-01,"ensemble, all three sleeves gated by unemployment",6232.729789499602
+2012-02-01,"ensemble, all three sleeves gated by unemployment",6880.710155959088
+2012-03-01,"ensemble, all three sleeves gated by unemployment",7369.379933954286
+2012-04-01,"ensemble, all three sleeves gated by unemployment",7352.108938968626
+2012-05-01,"ensemble, all three sleeves gated by unemployment",6759.8056458741
+2012-06-01,"ensemble, all three sleeves gated by unemployment",6553.878889534941
+2012-07-01,"ensemble, all three sleeves gated by unemployment",7048.081798297803
+2012-08-01,"ensemble, all three sleeves gated by unemployment",7667.246749714887
+2012-09-01,"ensemble, all three sleeves gated by unemployment",8264.1135290171
+2012-10-01,"ensemble, all three sleeves gated by unemployment",8210.472987386494
+2012-11-01,"ensemble, all three sleeves gated by unemployment",7609.652427278444
+2012-12-01,"ensemble, all three sleeves gated by unemployment",8026.372580429723
+2013-01-01,"ensemble, all three sleeves gated by unemployment",8907.406605227456
+2013-02-01,"ensemble, all three sleeves gated by unemployment",9435.485372294203
+2013-03-01,"ensemble, all three sleeves gated by unemployment",10079.190464100793
+2013-04-01,"ensemble, all three sleeves gated by unemployment",10440.031361385125
+2013-05-01,"ensemble, all three sleeves gated by unemployment",11628.474090150237
+2013-06-01,"ensemble, all three sleeves gated by unemployment",11278.57659365413
+2013-07-01,"ensemble, all three sleeves gated by unemployment",12187.571900315803
+2013-08-01,"ensemble, all three sleeves gated by unemployment",12237.733363697313
+2013-09-01,"ensemble, all three sleeves gated by unemployment",12566.48629948664
+2013-10-01,"ensemble, all three sleeves gated by unemployment",13183.237869819559
+2013-11-01,"ensemble, all three sleeves gated by unemployment",14371.309825425207
+2013-12-01,"ensemble, all three sleeves gated by unemployment",14864.341389217814
+2014-01-01,"ensemble, all three sleeves gated by unemployment",15173.557990059368
+2014-02-01,"ensemble, all three sleeves gated by unemployment",15098.517532694896
+2014-03-01,"ensemble, all three sleeves gated by unemployment",16032.980441818247
+2014-04-01,"ensemble, all three sleeves gated by unemployment",16078.871559721381
+2014-05-01,"ensemble, all three sleeves gated by unemployment",16632.69058972885
+2014-06-01,"ensemble, all three sleeves gated by unemployment",17853.652698767026
+2014-07-01,"ensemble, all three sleeves gated by unemployment",18451.60718193702
+2014-08-01,"ensemble, all three sleeves gated by unemployment",18238.22969872566
+2014-09-01,"ensemble, all three sleeves gated by unemployment",18968.71327929895
+2014-10-01,"ensemble, all three sleeves gated by unemployment",17752.78652623368
+2014-11-01,"ensemble, all three sleeves gated by unemployment",20101.79592016361
+2014-12-01,"ensemble, all three sleeves gated by unemployment",20376.99925579897
+2015-01-01,"ensemble, all three sleeves gated by unemployment",19822.102154798602
+2015-02-01,"ensemble, all three sleeves gated by unemployment",21122.100305675078
+2015-03-01,"ensemble, all three sleeves gated by unemployment",21125.299174156742
+2015-04-01,"ensemble, all three sleeves gated by unemployment",21543.472265924192
+2015-05-01,"ensemble, all three sleeves gated by unemployment",22010.605637807745
+2015-06-01,"ensemble, all three sleeves gated by unemployment",21747.44603647177
+2015-07-01,"ensemble, all three sleeves gated by unemployment",21675.747988222753
+2015-08-01,"ensemble, all three sleeves gated by unemployment",20447.487177198116
+2015-09-01,"ensemble, all three sleeves gated by unemployment",18298.00669408412
+2015-10-01,"ensemble, all three sleeves gated by unemployment",20108.82758988988
+2015-11-01,"ensemble, all three sleeves gated by unemployment",21448.581168748722
+2015-12-01,"ensemble, all three sleeves gated by unemployment",20869.69645438841
+2016-01-01,"ensemble, all three sleeves gated by unemployment",17791.918263660882
+2016-02-01,"ensemble, all three sleeves gated by unemployment",17553.215243689374
+2016-03-01,"ensemble, all three sleeves gated by unemployment",20121.5818135792
+2016-04-01,"ensemble, all three sleeves gated by unemployment",21452.480723259374
+2016-05-01,"ensemble, all three sleeves gated by unemployment",21278.083264570498
+2016-06-01,"ensemble, all three sleeves gated by unemployment",21797.738226349098
+2016-07-01,"ensemble, all three sleeves gated by unemployment",23468.595436481744
+2016-08-01,"ensemble, all three sleeves gated by unemployment",24117.865426739958
+2016-09-01,"ensemble, all three sleeves gated by unemployment",23844.883651328364
+2016-10-01,"ensemble, all three sleeves gated by unemployment",23531.848306397576
+2016-11-01,"ensemble, all three sleeves gated by unemployment",24170.775093013777
+2016-12-01,"ensemble, all three sleeves gated by unemployment",26362.742188417884
+2017-01-01,"ensemble, all three sleeves gated by unemployment",27195.230148607556
+2017-02-01,"ensemble, all three sleeves gated by unemployment",28743.38878251356
+2017-03-01,"ensemble, all three sleeves gated by unemployment",29835.079110955776
+2017-04-01,"ensemble, all three sleeves gated by unemployment",29691.561604253
+2017-05-01,"ensemble, all three sleeves gated by unemployment",30784.41429474701
+2017-06-01,"ensemble, all three sleeves gated by unemployment",31991.98538427261
+2017-07-01,"ensemble, all three sleeves gated by unemployment",32663.286037303045
+2017-08-01,"ensemble, all three sleeves gated by unemployment",32804.468910529285
+2017-09-01,"ensemble, all three sleeves gated by unemployment",33974.305641317485
+2017-10-01,"ensemble, all three sleeves gated by unemployment",36002.41344560884
+2017-11-01,"ensemble, all three sleeves gated by unemployment",37227.72844965106
+2017-12-01,"ensemble, all three sleeves gated by unemployment",39554.506744017395
+2018-01-01,"ensemble, all three sleeves gated by unemployment",43750.522507044734
+2018-02-01,"ensemble, all three sleeves gated by unemployment",40892.47721320465
+2018-03-01,"ensemble, all three sleeves gated by unemployment",40876.19498661017
+2018-04-01,"ensemble, all three sleeves gated by unemployment",39356.652756789365
+2018-05-01,"ensemble, all three sleeves gated by unemployment",40927.56940683501
+2018-06-01,"ensemble, all three sleeves gated by unemployment",42686.032710559506
+2018-07-01,"ensemble, all three sleeves gated by unemployment",44024.64661882566
+2018-08-01,"ensemble, all three sleeves gated by unemployment",46202.73449116263
+2018-09-01,"ensemble, all three sleeves gated by unemployment",47728.86647148906
+2018-10-01,"ensemble, all three sleeves gated by unemployment",43824.039874508824
+2018-11-01,"ensemble, all three sleeves gated by unemployment",41871.219070182895
+2018-12-01,"ensemble, all three sleeves gated by unemployment",37018.2401376082
+2019-01-01,"ensemble, all three sleeves gated by unemployment",38284.348803853216
+2019-02-01,"ensemble, all three sleeves gated by unemployment",42823.742753755694
+2019-03-01,"ensemble, all three sleeves gated by unemployment",43052.63803239862
+2019-04-01,"ensemble, all three sleeves gated by unemployment",46436.54602352563
+2019-05-01,"ensemble, all three sleeves gated by unemployment",44838.02972807594
+2019-06-01,"ensemble, all three sleeves gated by unemployment",46166.222357056766
+2019-07-01,"ensemble, all three sleeves gated by unemployment",50051.349455957614
+2019-08-01,"ensemble, all three sleeves gated by unemployment",46415.672114931454
+2019-09-01,"ensemble, all three sleeves gated by unemployment",49741.41200866769
+2019-10-01,"ensemble, all three sleeves gated by unemployment",49714.746573242526
+2019-11-01,"ensemble, all three sleeves gated by unemployment",54772.896363643595
+2019-12-01,"ensemble, all three sleeves gated by unemployment",57836.919038513355
+2020-01-01,"ensemble, all three sleeves gated by unemployment",62247.66697759175
+2020-02-01,"ensemble, all three sleeves gated by unemployment",62390.171383650784
+2020-03-01,"ensemble, all three sleeves gated by unemployment",35222.09247047806
+2020-04-01,"ensemble, all three sleeves gated by unemployment",38770.44005437978
+2020-05-01,"ensemble, all three sleeves gated by unemployment",44728.397719125416
+2020-06-01,"ensemble, all three sleeves gated by unemployment",44514.53108377095
+2020-07-01,"ensemble, all three sleeves gated by unemployment",45472.69422709768
+2020-08-01,"ensemble, all three sleeves gated by unemployment",51645.88434990677
+2020-09-01,"ensemble, all three sleeves gated by unemployment",50870.564918952245
+2020-10-01,"ensemble, all three sleeves gated by unemployment",52869.84625455505
+2020-11-01,"ensemble, all three sleeves gated by unemployment",57903.12969030112
+2020-12-01,"ensemble, all three sleeves gated by unemployment",63794.64478184339
+2021-01-01,"ensemble, all three sleeves gated by unemployment",67995.93962569264
+2021-02-01,"ensemble, all three sleeves gated by unemployment",71939.6454144376
+2021-03-01,"ensemble, all three sleeves gated by unemployment",73269.85417534239
+2021-04-01,"ensemble, all three sleeves gated by unemployment",83432.30875254107
+2021-05-01,"ensemble, all three sleeves gated by unemployment",84837.43815004794
+2021-06-01,"ensemble, all three sleeves gated by unemployment",88314.74264954425
+2021-07-01,"ensemble, all three sleeves gated by unemployment",94446.62464247616
+2021-08-01,"ensemble, all three sleeves gated by unemployment",99103.17690878458
+2021-09-01,"ensemble, all three sleeves gated by unemployment",98860.75840139916
+2021-10-01,"ensemble, all three sleeves gated by unemployment",99822.3504586523
+2021-11-01,"ensemble, all three sleeves gated by unemployment",110617.26637573134
+2021-12-01,"ensemble, all three sleeves gated by unemployment",111224.65581354694
+2022-01-01,"ensemble, all three sleeves gated by unemployment",105955.31063901173
+2022-02-01,"ensemble, all three sleeves gated by unemployment",98804.84871137206
+2022-03-01,"ensemble, all three sleeves gated by unemployment",96697.7408795132
+2022-04-01,"ensemble, all three sleeves gated by unemployment",96780.30018871251
+2022-05-01,"ensemble, all three sleeves gated by unemployment",79678.60524523897
+2022-06-01,"ensemble, all three sleeves gated by unemployment",73747.0449745503
+2022-07-01,"ensemble, all three sleeves gated by unemployment",74322.75379777957
+2022-08-01,"ensemble, all three sleeves gated by unemployment",85811.93069124786
+2022-09-01,"ensemble, all three sleeves gated by unemployment",69939.56191033524
+2022-10-01,"ensemble, all three sleeves gated by unemployment",64960.77156993891
+2022-11-01,"ensemble, all three sleeves gated by unemployment",73187.87186349592
+2022-12-01,"ensemble, all three sleeves gated by unemployment",72964.58092265148
+2023-01-01,"ensemble, all three sleeves gated by unemployment",74914.37436679618
+2023-02-01,"ensemble, all three sleeves gated by unemployment",79854.70625522124
+2023-03-01,"ensemble, all three sleeves gated by unemployment",75098.76427354098
+2023-04-01,"ensemble, all three sleeves gated by unemployment",81354.94473448153
+2023-05-01,"ensemble, all three sleeves gated by unemployment",82463.67937122616
+2023-06-01,"ensemble, all three sleeves gated by unemployment",91377.55876467584
+2023-07-01,"ensemble, all three sleeves gated by unemployment",98939.86085887009
+2023-08-01,"ensemble, all three sleeves gated by unemployment",96458.27059701482
+2023-09-01,"ensemble, all three sleeves gated by unemployment",94132.14514586622
+2023-10-01,"ensemble, all three sleeves gated by unemployment",87696.05408175213
+2023-11-01,"ensemble, all three sleeves gated by unemployment",95973.40037322187
+2023-12-01,"ensemble, all three sleeves gated by unemployment",105938.75501892313
+2024-01-01,"ensemble, all three sleeves gated by unemployment",112116.52711805826
+2024-02-01,"ensemble, all three sleeves gated by unemployment",121889.89246139114
+2024-03-01,"ensemble, all three sleeves gated by unemployment",130043.64024115515
+2024-04-01,"ensemble, all three sleeves gated by unemployment",126836.14774729518
+2024-05-01,"ensemble, all three sleeves gated by unemployment",133211.4526785272
+2024-06-01,"ensemble, all three sleeves gated by unemployment",142755.30689169004
+2024-07-01,"ensemble, all three sleeves gated by unemployment",149443.9815091793
+2024-08-01,"ensemble, all three sleeves gated by unemployment",146013.30283801496
+2024-09-01,"ensemble, all three sleeves gated by unemployment",153971.55760759965
+2024-10-01,"ensemble, all three sleeves gated by unemployment",163865.52619238492
+2024-11-01,"ensemble, all three sleeves gated by unemployment",172063.17057719576
+2024-12-01,"ensemble, all three sleeves gated by unemployment",176848.39775959004
+2025-01-01,"ensemble, all three sleeves gated by unemployment",174751.29262271084
+2025-02-01,"ensemble, all three sleeves gated by unemployment",178146.3324010047
+2025-03-01,"ensemble, all three sleeves gated by unemployment",156871.109925289
+2025-04-01,"ensemble, all three sleeves gated by unemployment",138685.52784037677
+2025-05-01,"ensemble, all three sleeves gated by unemployment",146509.2810106395
+2025-06-01,"ensemble, all three sleeves gated by unemployment",150213.89715458965
+2025-07-01,"ensemble, all three sleeves gated by unemployment",163704.7134265125
+2025-08-01,"ensemble, all three sleeves gated by unemployment",169585.1178830543
+2025-09-01,"ensemble, all three sleeves gated by unemployment",178982.44231182
+2025-10-01,"ensemble, all three sleeves gated by unemployment",187388.27192103473
+2025-11-01,"ensemble, all three sleeves gated by unemployment",187531.74080066188
+2025-12-01,"ensemble, all three sleeves gated by unemployment",194077.23393214913
+2026-01-01,"ensemble, all three sleeves gated by unemployment",198471.82957402148
+2026-02-01,"ensemble, all three sleeves gated by unemployment",196151.2601897812
+2026-03-01,"ensemble, all three sleeves gated by unemployment",181730.22389617682
+2026-04-01,"ensemble, all three sleeves gated by unemployment",198928.23099529452
+2026-05-01,"ensemble, all three sleeves gated by unemployment",225830.5673111985
+2026-06-01,"ensemble, all three sleeves gated by unemployment",227920.80900904635
+2026-07-01,"ensemble, all three sleeves gated by unemployment",229595.87100208038
+2026-08-01,"ensemble, all three sleeves gated by unemployment",243841.01842398205
+2026-09-01,"ensemble, all three sleeves gated by unemployment",240714.16688387137
+2026-10-01,"ensemble, all three sleeves gated by unemployment",243948.60561451525
+2026-11-01,"ensemble, all three sleeves gated by unemployment",236755.5534152463
 1957-01-01,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.9849342135012922
 1957-02-01,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.8917534585723647
 1957-03-01,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",0.893172832827259
@@ -5872,845 +6711,6 @@ date,strategy,growth_of_1
 2026-09-01,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",80041.26312583295
 2026-10-01,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",81499.17576989168
 2026-11-01,"trend-strength leverage {""w"": 1.0, ""lev"": 3.0}",77791.21687910715
-1957-01-01,"ensemble, trend and valuation sleeves gated by unemployment",0.9533890739306359
-1957-02-01,"ensemble, trend and valuation sleeves gated by unemployment",0.8603199834323356
-1957-03-01,"ensemble, trend and valuation sleeves gated by unemployment",0.8700672622803857
-1957-04-01,"ensemble, trend and valuation sleeves gated by unemployment",0.8844321525080885
-1957-05-01,"ensemble, trend and valuation sleeves gated by unemployment",0.9390351386705388
-1957-06-01,"ensemble, trend and valuation sleeves gated by unemployment",0.9572393681512107
-1957-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1.005863966402647
-1957-08-01,"ensemble, trend and valuation sleeves gated by unemployment",0.8819308502618558
-1957-09-01,"ensemble, trend and valuation sleeves gated by unemployment",0.8027653371539276
-1957-10-01,"ensemble, trend and valuation sleeves gated by unemployment",0.686514765640628
-1957-11-01,"ensemble, trend and valuation sleeves gated by unemployment",0.6978574193725301
-1957-12-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7196376123250563
-1958-01-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7261157660080303
-1958-02-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7293133040287635
-1958-03-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7337448635824225
-1958-04-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7394272946389299
-1958-05-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7368751394220437
-1958-06-01,"ensemble, trend and valuation sleeves gated by unemployment",0.7851513422930768
-1958-07-01,"ensemble, trend and valuation sleeves gated by unemployment",0.8436691105989343
-1958-08-01,"ensemble, trend and valuation sleeves gated by unemployment",0.9265062637453276
-1958-09-01,"ensemble, trend and valuation sleeves gated by unemployment",0.9905485458152997
-1958-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1.0917039553814394
-1958-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1.1746135101031805
-1958-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1.2308696422390684
-1959-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3496663605432815
-1959-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3055711528412806
-1959-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3858060353825523
-1959-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1.44254463696842
-1959-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4953909284056688
-1959-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4698782898688914
-1959-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1.6019297529635637
-1959-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1.5853174281859512
-1959-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4525453858452875
-1959-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1.453108503339481
-1959-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4690685312360106
-1959-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1.5730523175950777
-1960-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1.517734019324007
-1960-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1.395560537206327
-1960-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3596499972490332
-1960-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4016737065322098
-1960-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3754988510214494
-1960-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1.410980393631981
-1960-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3799666916005418
-1960-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4174997620370537
-1960-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1.417205982268599
-1960-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3547410321508888
-1960-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3556161810175922
-1960-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3621398552207913
-1961-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1.5241722167967862
-1961-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1.6688985698265144
-1961-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1.791643195733912
-1961-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1.9034588438155144
-1961-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1.9520590322169729
-1961-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1.8989003103934945
-1961-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1.8920262905159702
-1961-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2.045529410863285
-1961-09-01,"ensemble, trend and valuation sleeves gated by unemployment",2.01577461588105
-1961-10-01,"ensemble, trend and valuation sleeves gated by unemployment",2.067707018479877
-1961-11-01,"ensemble, trend and valuation sleeves gated by unemployment",2.270739935704988
-1961-12-01,"ensemble, trend and valuation sleeves gated by unemployment",2.319963053578286
-1962-01-01,"ensemble, trend and valuation sleeves gated by unemployment",2.144418119247398
-1962-02-01,"ensemble, trend and valuation sleeves gated by unemployment",2.223752813116566
-1962-03-01,"ensemble, trend and valuation sleeves gated by unemployment",2.2336413338957173
-1962-04-01,"ensemble, trend and valuation sleeves gated by unemployment",2.092913587688158
-1962-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1.7758222543925526
-1962-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3451638119518354
-1962-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1.3882741019959883
-1962-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4482415719998374
-1962-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1.4355864495383779
-1962-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1.38188462018022
-1962-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1.520273149828058
-1962-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1.6240177797781536
-1963-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1.7221538334975297
-1963-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1.7780122085666656
-1963-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1.7684923391040845
-1963-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1.9556218131229912
-1963-05-01,"ensemble, trend and valuation sleeves gated by unemployment",2.0474373799133527
-1963-06-01,"ensemble, trend and valuation sleeves gated by unemployment",2.05107362905462
-1963-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1.9902411612236859
-1963-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2.114176827619223
-1963-09-01,"ensemble, trend and valuation sleeves gated by unemployment",2.237857862692256
-1963-10-01,"ensemble, trend and valuation sleeves gated by unemployment",2.255185550597062
-1963-11-01,"ensemble, trend and valuation sleeves gated by unemployment",2.234053481281571
-1963-12-01,"ensemble, trend and valuation sleeves gated by unemployment",2.33929371123277
-1964-01-01,"ensemble, trend and valuation sleeves gated by unemployment",2.494303023835054
-1964-02-01,"ensemble, trend and valuation sleeves gated by unemployment",2.563959424208634
-1964-03-01,"ensemble, trend and valuation sleeves gated by unemployment",2.667413540317508
-1964-04-01,"ensemble, trend and valuation sleeves gated by unemployment",2.7536564119572895
-1964-05-01,"ensemble, trend and valuation sleeves gated by unemployment",2.8151929103156808
-1964-06-01,"ensemble, trend and valuation sleeves gated by unemployment",2.7870242604984057
-1964-07-01,"ensemble, trend and valuation sleeves gated by unemployment",3.0077474574206726
-1964-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2.9229471925404797
-1964-09-01,"ensemble, trend and valuation sleeves gated by unemployment",3.032592736693995
-1964-10-01,"ensemble, trend and valuation sleeves gated by unemployment",3.146600854160018
-1964-11-01,"ensemble, trend and valuation sleeves gated by unemployment",3.1983063092764374
-1964-12-01,"ensemble, trend and valuation sleeves gated by unemployment",3.0926155513667015
-1965-01-01,"ensemble, trend and valuation sleeves gated by unemployment",3.2625887594933816
-1965-02-01,"ensemble, trend and valuation sleeves gated by unemployment",3.3186893577879544
-1965-03-01,"ensemble, trend and valuation sleeves gated by unemployment",3.3322432176649395
-1965-04-01,"ensemble, trend and valuation sleeves gated by unemployment",3.4293101515525
-1965-05-01,"ensemble, trend and valuation sleeves gated by unemployment",3.541219618689446
-1965-06-01,"ensemble, trend and valuation sleeves gated by unemployment",3.2063549219351795
-1965-07-01,"ensemble, trend and valuation sleeves gated by unemployment",3.204253698741449
-1965-08-01,"ensemble, trend and valuation sleeves gated by unemployment",3.334641363403958
-1965-09-01,"ensemble, trend and valuation sleeves gated by unemployment",3.570343061309843
-1965-10-01,"ensemble, trend and valuation sleeves gated by unemployment",3.7422706217115507
-1965-11-01,"ensemble, trend and valuation sleeves gated by unemployment",3.8132598389774595
-1965-12-01,"ensemble, trend and valuation sleeves gated by unemployment",3.7851366110678066
-1966-01-01,"ensemble, trend and valuation sleeves gated by unemployment",3.924108621119988
-1966-02-01,"ensemble, trend and valuation sleeves gated by unemployment",3.8773614896130097
-1966-03-01,"ensemble, trend and valuation sleeves gated by unemployment",3.561581281066809
-1966-04-01,"ensemble, trend and valuation sleeves gated by unemployment",3.7868604030841353
-1966-05-01,"ensemble, trend and valuation sleeves gated by unemployment",3.399989255843776
-1966-06-01,"ensemble, trend and valuation sleeves gated by unemployment",3.3514790418231297
-1966-07-01,"ensemble, trend and valuation sleeves gated by unemployment",3.341709310436084
-1966-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2.9455462460535435
-1966-09-01,"ensemble, trend and valuation sleeves gated by unemployment",2.7459306114748436
-1966-10-01,"ensemble, trend and valuation sleeves gated by unemployment",2.7494899233698273
-1966-11-01,"ensemble, trend and valuation sleeves gated by unemployment",2.915719509273719
-1966-12-01,"ensemble, trend and valuation sleeves gated by unemployment",2.9907600764951843
-1967-01-01,"ensemble, trend and valuation sleeves gated by unemployment",3.194134207959657
-1967-02-01,"ensemble, trend and valuation sleeves gated by unemployment",3.3428437360557544
-1967-03-01,"ensemble, trend and valuation sleeves gated by unemployment",3.5148359666212574
-1967-04-01,"ensemble, trend and valuation sleeves gated by unemployment",3.6505491305705218
-1967-05-01,"ensemble, trend and valuation sleeves gated by unemployment",3.797968637609552
-1967-06-01,"ensemble, trend and valuation sleeves gated by unemployment",3.7025603657846906
-1967-07-01,"ensemble, trend and valuation sleeves gated by unemployment",3.8421817061872674
-1967-08-01,"ensemble, trend and valuation sleeves gated by unemployment",3.9741177018667475
-1967-09-01,"ensemble, trend and valuation sleeves gated by unemployment",4.092418846373318
-1967-10-01,"ensemble, trend and valuation sleeves gated by unemployment",4.085158793066207
-1967-11-01,"ensemble, trend and valuation sleeves gated by unemployment",3.837104490353429
-1967-12-01,"ensemble, trend and valuation sleeves gated by unemployment",4.055336527761373
-1968-01-01,"ensemble, trend and valuation sleeves gated by unemployment",4.039993232531497
-1968-02-01,"ensemble, trend and valuation sleeves gated by unemployment",3.6932997918869397
-1968-03-01,"ensemble, trend and valuation sleeves gated by unemployment",3.567472581172022
-1968-04-01,"ensemble, trend and valuation sleeves gated by unemployment",4.084950626989678
-1968-05-01,"ensemble, trend and valuation sleeves gated by unemployment",4.269718084792327
-1968-06-01,"ensemble, trend and valuation sleeves gated by unemployment",4.4968194638886745
-1968-07-01,"ensemble, trend and valuation sleeves gated by unemployment",4.48557918489511
-1968-08-01,"ensemble, trend and valuation sleeves gated by unemployment",4.3030993459809235
-1968-09-01,"ensemble, trend and valuation sleeves gated by unemployment",4.583874583112889
-1968-10-01,"ensemble, trend and valuation sleeves gated by unemployment",4.816668310425842
-1968-11-01,"ensemble, trend and valuation sleeves gated by unemployment",4.971332135887318
-1968-12-01,"ensemble, trend and valuation sleeves gated by unemployment",5.077385849948852
-1969-01-01,"ensemble, trend and valuation sleeves gated by unemployment",4.660408309837669
-1969-02-01,"ensemble, trend and valuation sleeves gated by unemployment",4.62067858853586
-1969-03-01,"ensemble, trend and valuation sleeves gated by unemployment",4.432024445943402
-1969-04-01,"ensemble, trend and valuation sleeves gated by unemployment",4.60857463918468
-1969-05-01,"ensemble, trend and valuation sleeves gated by unemployment",4.897787632321499
-1969-06-01,"ensemble, trend and valuation sleeves gated by unemployment",4.4096018853296925
-1969-07-01,"ensemble, trend and valuation sleeves gated by unemployment",4.036957278557221
-1969-08-01,"ensemble, trend and valuation sleeves gated by unemployment",3.9884648765441413
-1969-09-01,"ensemble, trend and valuation sleeves gated by unemployment",3.9216827395083538
-1969-10-01,"ensemble, trend and valuation sleeves gated by unemployment",3.954189776349963
-1969-11-01,"ensemble, trend and valuation sleeves gated by unemployment",3.9683517203355256
-1969-12-01,"ensemble, trend and valuation sleeves gated by unemployment",3.898029104870451
-1970-01-01,"ensemble, trend and valuation sleeves gated by unemployment",3.896329420056511
-1970-02-01,"ensemble, trend and valuation sleeves gated by unemployment",4.019008980250782
-1970-03-01,"ensemble, trend and valuation sleeves gated by unemployment",4.073238406255965
-1970-04-01,"ensemble, trend and valuation sleeves gated by unemployment",4.035331373253845
-1970-05-01,"ensemble, trend and valuation sleeves gated by unemployment",3.963906758221142
-1970-06-01,"ensemble, trend and valuation sleeves gated by unemployment",4.0006179868248335
-1970-07-01,"ensemble, trend and valuation sleeves gated by unemployment",4.094546041191537
-1970-08-01,"ensemble, trend and valuation sleeves gated by unemployment",4.104930105725678
-1970-09-01,"ensemble, trend and valuation sleeves gated by unemployment",4.155159330778727
-1970-10-01,"ensemble, trend and valuation sleeves gated by unemployment",4.177637557773956
-1970-11-01,"ensemble, trend and valuation sleeves gated by unemployment",4.169906891719434
-1970-12-01,"ensemble, trend and valuation sleeves gated by unemployment",4.862282741151266
-1971-01-01,"ensemble, trend and valuation sleeves gated by unemployment",5.3441858286193105
-1971-02-01,"ensemble, trend and valuation sleeves gated by unemployment",5.828558660610347
-1971-03-01,"ensemble, trend and valuation sleeves gated by unemployment",6.185445608186357
-1971-04-01,"ensemble, trend and valuation sleeves gated by unemployment",6.685441232022384
-1971-05-01,"ensemble, trend and valuation sleeves gated by unemployment",6.470084451426287
-1971-06-01,"ensemble, trend and valuation sleeves gated by unemployment",6.189493262735192
-1971-07-01,"ensemble, trend and valuation sleeves gated by unemployment",6.086550099484129
-1971-08-01,"ensemble, trend and valuation sleeves gated by unemployment",5.848206792527931
-1971-09-01,"ensemble, trend and valuation sleeves gated by unemployment",6.133105791722798
-1971-10-01,"ensemble, trend and valuation sleeves gated by unemployment",5.856274212280179
-1971-11-01,"ensemble, trend and valuation sleeves gated by unemployment",5.256387226553577
-1971-12-01,"ensemble, trend and valuation sleeves gated by unemployment",5.505613070409611
-1972-01-01,"ensemble, trend and valuation sleeves gated by unemployment",6.022081658405355
-1972-02-01,"ensemble, trend and valuation sleeves gated by unemployment",6.27247190394049
-1972-03-01,"ensemble, trend and valuation sleeves gated by unemployment",6.609180737094883
-1972-04-01,"ensemble, trend and valuation sleeves gated by unemployment",6.761000366106139
-1972-05-01,"ensemble, trend and valuation sleeves gated by unemployment",6.60728493307397
-1972-06-01,"ensemble, trend and valuation sleeves gated by unemployment",6.648510779337939
-1972-07-01,"ensemble, trend and valuation sleeves gated by unemployment",6.53420485630043
-1972-08-01,"ensemble, trend and valuation sleeves gated by unemployment",7.056550745929413
-1972-09-01,"ensemble, trend and valuation sleeves gated by unemployment",6.825647350648635
-1972-10-01,"ensemble, trend and valuation sleeves gated by unemployment",6.850777924763016
-1972-11-01,"ensemble, trend and valuation sleeves gated by unemployment",7.592891869356926
-1972-12-01,"ensemble, trend and valuation sleeves gated by unemployment",7.933507575929658
-1973-01-01,"ensemble, trend and valuation sleeves gated by unemployment",8.062968911674707
-1973-02-01,"ensemble, trend and valuation sleeves gated by unemployment",7.428310198186833
-1973-03-01,"ensemble, trend and valuation sleeves gated by unemployment",7.165953242742101
-1973-04-01,"ensemble, trend and valuation sleeves gated by unemployment",6.874432043794095
-1973-05-01,"ensemble, trend and valuation sleeves gated by unemployment",6.4530230142777345
-1973-06-01,"ensemble, trend and valuation sleeves gated by unemployment",6.1351262901965375
-1973-07-01,"ensemble, trend and valuation sleeves gated by unemployment",6.250039649159071
-1973-08-01,"ensemble, trend and valuation sleeves gated by unemployment",6.0014351508004955
-1973-09-01,"ensemble, trend and valuation sleeves gated by unemployment",6.212021892811261
-1973-10-01,"ensemble, trend and valuation sleeves gated by unemployment",6.670484766124865
-1973-11-01,"ensemble, trend and valuation sleeves gated by unemployment",5.9825078186315235
-1973-12-01,"ensemble, trend and valuation sleeves gated by unemployment",5.0236550734759655
-1974-01-01,"ensemble, trend and valuation sleeves gated by unemployment",5.089287855132791
-1974-02-01,"ensemble, trend and valuation sleeves gated by unemployment",4.866154465968195
-1974-03-01,"ensemble, trend and valuation sleeves gated by unemployment",4.835650535153665
-1974-04-01,"ensemble, trend and valuation sleeves gated by unemployment",4.796009141913843
-1974-05-01,"ensemble, trend and valuation sleeves gated by unemployment",4.808402208893118
-1974-06-01,"ensemble, trend and valuation sleeves gated by unemployment",4.845250438061346
-1974-07-01,"ensemble, trend and valuation sleeves gated by unemployment",4.814283823826748
-1974-08-01,"ensemble, trend and valuation sleeves gated by unemployment",4.793779478845766
-1974-09-01,"ensemble, trend and valuation sleeves gated by unemployment",4.823550306182989
-1974-10-01,"ensemble, trend and valuation sleeves gated by unemployment",4.8838819124464505
-1974-11-01,"ensemble, trend and valuation sleeves gated by unemployment",4.962459928383966
-1974-12-01,"ensemble, trend and valuation sleeves gated by unemployment",5.048806186750931
-1975-01-01,"ensemble, trend and valuation sleeves gated by unemployment",5.06146495369808
-1975-02-01,"ensemble, trend and valuation sleeves gated by unemployment",5.116287499802501
-1975-03-01,"ensemble, trend and valuation sleeves gated by unemployment",5.047748631743288
-1975-04-01,"ensemble, trend and valuation sleeves gated by unemployment",5.212308581015527
-1975-05-01,"ensemble, trend and valuation sleeves gated by unemployment",6.200831978186939
-1975-06-01,"ensemble, trend and valuation sleeves gated by unemployment",6.6686373786953625
-1975-07-01,"ensemble, trend and valuation sleeves gated by unemployment",6.67437211815544
-1975-08-01,"ensemble, trend and valuation sleeves gated by unemployment",5.360558717798286
-1975-09-01,"ensemble, trend and valuation sleeves gated by unemployment",5.181564560441235
-1975-10-01,"ensemble, trend and valuation sleeves gated by unemployment",5.892518239745748
-1975-11-01,"ensemble, trend and valuation sleeves gated by unemployment",6.184037390182843
-1975-12-01,"ensemble, trend and valuation sleeves gated by unemployment",5.89287086601745
-1976-01-01,"ensemble, trend and valuation sleeves gated by unemployment",7.514203322881513
-1976-02-01,"ensemble, trend and valuation sleeves gated by unemployment",8.368588915225306
-1976-03-01,"ensemble, trend and valuation sleeves gated by unemployment",8.469494696539904
-1976-04-01,"ensemble, trend and valuation sleeves gated by unemployment",8.640173398290992
-1976-05-01,"ensemble, trend and valuation sleeves gated by unemployment",8.469503500130699
-1976-06-01,"ensemble, trend and valuation sleeves gated by unemployment",8.592641414380896
-1976-07-01,"ensemble, trend and valuation sleeves gated by unemployment",9.12242554136705
-1976-08-01,"ensemble, trend and valuation sleeves gated by unemployment",8.90085385785314
-1976-09-01,"ensemble, trend and valuation sleeves gated by unemployment",9.398607207197514
-1976-10-01,"ensemble, trend and valuation sleeves gated by unemployment",8.537242946130922
-1976-11-01,"ensemble, trend and valuation sleeves gated by unemployment",8.380431475571179
-1976-12-01,"ensemble, trend and valuation sleeves gated by unemployment",9.15953602756577
-1977-01-01,"ensemble, trend and valuation sleeves gated by unemployment",8.950216887250837
-1977-02-01,"ensemble, trend and valuation sleeves gated by unemployment",8.306357282755046
-1977-03-01,"ensemble, trend and valuation sleeves gated by unemployment",8.220682553058902
-1977-04-01,"ensemble, trend and valuation sleeves gated by unemployment",7.8873069544767285
-1977-05-01,"ensemble, trend and valuation sleeves gated by unemployment",7.831109483218672
-1977-06-01,"ensemble, trend and valuation sleeves gated by unemployment",7.951701556115978
-1977-07-01,"ensemble, trend and valuation sleeves gated by unemployment",8.154558607255936
-1977-08-01,"ensemble, trend and valuation sleeves gated by unemployment",7.630911338529486
-1977-09-01,"ensemble, trend and valuation sleeves gated by unemployment",7.315182110836756
-1977-10-01,"ensemble, trend and valuation sleeves gated by unemployment",6.896881944425895
-1977-11-01,"ensemble, trend and valuation sleeves gated by unemployment",6.979260110678311
-1977-12-01,"ensemble, trend and valuation sleeves gated by unemployment",6.89779101656578
-1978-01-01,"ensemble, trend and valuation sleeves gated by unemployment",6.308863376136691
-1978-02-01,"ensemble, trend and valuation sleeves gated by unemployment",6.132700109575048
-1978-03-01,"ensemble, trend and valuation sleeves gated by unemployment",6.129971917736636
-1978-04-01,"ensemble, trend and valuation sleeves gated by unemployment",6.658422256026712
-1978-05-01,"ensemble, trend and valuation sleeves gated by unemployment",7.285568371988449
-1978-06-01,"ensemble, trend and valuation sleeves gated by unemployment",7.341550941466083
-1978-07-01,"ensemble, trend and valuation sleeves gated by unemployment",7.252066528274506
-1978-08-01,"ensemble, trend and valuation sleeves gated by unemployment",8.595216771853073
-1978-09-01,"ensemble, trend and valuation sleeves gated by unemployment",8.598923579727813
-1978-10-01,"ensemble, trend and valuation sleeves gated by unemployment",7.872009606959664
-1978-11-01,"ensemble, trend and valuation sleeves gated by unemployment",6.645436655583242
-1978-12-01,"ensemble, trend and valuation sleeves gated by unemployment",6.912513692018413
-1979-01-01,"ensemble, trend and valuation sleeves gated by unemployment",7.606933846073769
-1979-02-01,"ensemble, trend and valuation sleeves gated by unemployment",7.307685758066422
-1979-03-01,"ensemble, trend and valuation sleeves gated by unemployment",7.6822134770778145
-1979-04-01,"ensemble, trend and valuation sleeves gated by unemployment",8.093723235576395
-1979-05-01,"ensemble, trend and valuation sleeves gated by unemployment",7.593228296610759
-1979-06-01,"ensemble, trend and valuation sleeves gated by unemployment",8.000136034179677
-1979-07-01,"ensemble, trend and valuation sleeves gated by unemployment",8.215910729102138
-1979-08-01,"ensemble, trend and valuation sleeves gated by unemployment",9.223883310196538
-1979-09-01,"ensemble, trend and valuation sleeves gated by unemployment",9.497154690040333
-1979-10-01,"ensemble, trend and valuation sleeves gated by unemployment",8.526340165720665
-1979-11-01,"ensemble, trend and valuation sleeves gated by unemployment",8.339597881647862
-1979-12-01,"ensemble, trend and valuation sleeves gated by unemployment",9.21107122823085
-1980-01-01,"ensemble, trend and valuation sleeves gated by unemployment",9.900282844678802
-1980-02-01,"ensemble, trend and valuation sleeves gated by unemployment",10.904920890541726
-1980-03-01,"ensemble, trend and valuation sleeves gated by unemployment",8.174357165471024
-1980-04-01,"ensemble, trend and valuation sleeves gated by unemployment",7.819223158959481
-1980-05-01,"ensemble, trend and valuation sleeves gated by unemployment",8.71468911047289
-1980-06-01,"ensemble, trend and valuation sleeves gated by unemployment",9.116221041018763
-1980-07-01,"ensemble, trend and valuation sleeves gated by unemployment",10.207940526349587
-1980-08-01,"ensemble, trend and valuation sleeves gated by unemployment",11.01958247415872
-1980-09-01,"ensemble, trend and valuation sleeves gated by unemployment",11.692904120496284
-1980-10-01,"ensemble, trend and valuation sleeves gated by unemployment",12.555637731637585
-1980-11-01,"ensemble, trend and valuation sleeves gated by unemployment",13.89767875433582
-1980-12-01,"ensemble, trend and valuation sleeves gated by unemployment",13.208500454977685
-1981-01-01,"ensemble, trend and valuation sleeves gated by unemployment",13.00064452753598
-1981-02-01,"ensemble, trend and valuation sleeves gated by unemployment",11.71687975986215
-1981-03-01,"ensemble, trend and valuation sleeves gated by unemployment",12.809775778164932
-1981-04-01,"ensemble, trend and valuation sleeves gated by unemployment",13.0235584432954
-1981-05-01,"ensemble, trend and valuation sleeves gated by unemployment",12.263326563030278
-1981-06-01,"ensemble, trend and valuation sleeves gated by unemployment",12.33530167879933
-1981-07-01,"ensemble, trend and valuation sleeves gated by unemployment",11.550412947363942
-1981-08-01,"ensemble, trend and valuation sleeves gated by unemployment",11.560246130835042
-1981-09-01,"ensemble, trend and valuation sleeves gated by unemployment",10.944760947785758
-1981-10-01,"ensemble, trend and valuation sleeves gated by unemployment",11.185611244127042
-1981-11-01,"ensemble, trend and valuation sleeves gated by unemployment",12.02325706399595
-1981-12-01,"ensemble, trend and valuation sleeves gated by unemployment",12.009973826338145
-1982-01-01,"ensemble, trend and valuation sleeves gated by unemployment",11.783232731518892
-1982-02-01,"ensemble, trend and valuation sleeves gated by unemployment",11.983539252005743
-1982-03-01,"ensemble, trend and valuation sleeves gated by unemployment",12.359652892633193
-1982-04-01,"ensemble, trend and valuation sleeves gated by unemployment",12.49028318803419
-1982-05-01,"ensemble, trend and valuation sleeves gated by unemployment",12.737419853010925
-1982-06-01,"ensemble, trend and valuation sleeves gated by unemployment",12.575179778972506
-1982-07-01,"ensemble, trend and valuation sleeves gated by unemployment",12.870896847208321
-1982-08-01,"ensemble, trend and valuation sleeves gated by unemployment",13.427342976389383
-1982-09-01,"ensemble, trend and valuation sleeves gated by unemployment",13.925779151781462
-1982-10-01,"ensemble, trend and valuation sleeves gated by unemployment",14.801620006490664
-1982-11-01,"ensemble, trend and valuation sleeves gated by unemployment",16.381619479399834
-1982-12-01,"ensemble, trend and valuation sleeves gated by unemployment",16.756879361634283
-1983-01-01,"ensemble, trend and valuation sleeves gated by unemployment",18.291291952515575
-1983-02-01,"ensemble, trend and valuation sleeves gated by unemployment",19.083687705575084
-1983-03-01,"ensemble, trend and valuation sleeves gated by unemployment",20.79921402078594
-1983-04-01,"ensemble, trend and valuation sleeves gated by unemployment",22.85603659564847
-1983-05-01,"ensemble, trend and valuation sleeves gated by unemployment",25.255005343229566
-1983-06-01,"ensemble, trend and valuation sleeves gated by unemployment",26.090771557234486
-1983-07-01,"ensemble, trend and valuation sleeves gated by unemployment",26.20801278070642
-1983-08-01,"ensemble, trend and valuation sleeves gated by unemployment",24.131435360848585
-1983-09-01,"ensemble, trend and valuation sleeves gated by unemployment",25.907620282740854
-1983-10-01,"ensemble, trend and valuation sleeves gated by unemployment",25.977027499917796
-1983-11-01,"ensemble, trend and valuation sleeves gated by unemployment",24.801685978714595
-1983-12-01,"ensemble, trend and valuation sleeves gated by unemployment",24.344051469845006
-1984-01-01,"ensemble, trend and valuation sleeves gated by unemployment",25.000705111685093
-1984-02-01,"ensemble, trend and valuation sleeves gated by unemployment",21.327808406970707
-1984-03-01,"ensemble, trend and valuation sleeves gated by unemployment",21.251603073156588
-1984-04-01,"ensemble, trend and valuation sleeves gated by unemployment",21.200830997515112
-1984-05-01,"ensemble, trend and valuation sleeves gated by unemployment",20.73345630803754
-1984-06-01,"ensemble, trend and valuation sleeves gated by unemployment",19.440663635544727
-1984-07-01,"ensemble, trend and valuation sleeves gated by unemployment",19.144154673352446
-1984-08-01,"ensemble, trend and valuation sleeves gated by unemployment",22.475501753615664
-1984-09-01,"ensemble, trend and valuation sleeves gated by unemployment",23.007942560328566
-1984-10-01,"ensemble, trend and valuation sleeves gated by unemployment",22.449596444178276
-1984-11-01,"ensemble, trend and valuation sleeves gated by unemployment",22.877222005486843
-1984-12-01,"ensemble, trend and valuation sleeves gated by unemployment",22.152921635523803
-1985-01-01,"ensemble, trend and valuation sleeves gated by unemployment",24.571103825615147
-1985-02-01,"ensemble, trend and valuation sleeves gated by unemployment",27.984786590036546
-1985-03-01,"ensemble, trend and valuation sleeves gated by unemployment",27.20384701995053
-1985-04-01,"ensemble, trend and valuation sleeves gated by unemployment",27.547474908946153
-1985-05-01,"ensemble, trend and valuation sleeves gated by unemployment",29.088509763526712
-1985-06-01,"ensemble, trend and valuation sleeves gated by unemployment",30.606382238313657
-1985-07-01,"ensemble, trend and valuation sleeves gated by unemployment",32.01636399316993
-1985-08-01,"ensemble, trend and valuation sleeves gated by unemployment",30.026032678293895
-1985-09-01,"ensemble, trend and valuation sleeves gated by unemployment",28.155648227711424
-1985-10-01,"ensemble, trend and valuation sleeves gated by unemployment",28.897355916521825
-1985-11-01,"ensemble, trend and valuation sleeves gated by unemployment",33.3221180013847
-1985-12-01,"ensemble, trend and valuation sleeves gated by unemployment",37.50206521397883
-1986-01-01,"ensemble, trend and valuation sleeves gated by unemployment",37.82573294519749
-1986-02-01,"ensemble, trend and valuation sleeves gated by unemployment",43.113293811469454
-1986-03-01,"ensemble, trend and valuation sleeves gated by unemployment",49.706166166032105
-1986-04-01,"ensemble, trend and valuation sleeves gated by unemployment",52.90625981872765
-1986-05-01,"ensemble, trend and valuation sleeves gated by unemployment",53.10841038918656
-1986-06-01,"ensemble, trend and valuation sleeves gated by unemployment",57.04552130193067
-1986-07-01,"ensemble, trend and valuation sleeves gated by unemployment",53.8044738206384
-1986-08-01,"ensemble, trend and valuation sleeves gated by unemployment",56.61809375915965
-1986-09-01,"ensemble, trend and valuation sleeves gated by unemployment",52.404651611094586
-1986-10-01,"ensemble, trend and valuation sleeves gated by unemployment",51.80891968280429
-1986-11-01,"ensemble, trend and valuation sleeves gated by unemployment",56.15181525832102
-1986-12-01,"ensemble, trend and valuation sleeves gated by unemployment",58.17883590843491
-1987-01-01,"ensemble, trend and valuation sleeves gated by unemployment",67.8198517889524
-1987-02-01,"ensemble, trend and valuation sleeves gated by unemployment",78.62799094974793
-1987-03-01,"ensemble, trend and valuation sleeves gated by unemployment",86.95458510579006
-1987-04-01,"ensemble, trend and valuation sleeves gated by unemployment",84.24217175597697
-1987-05-01,"ensemble, trend and valuation sleeves gated by unemployment",83.76380489274564
-1987-06-01,"ensemble, trend and valuation sleeves gated by unemployment",92.41338899358298
-1987-07-01,"ensemble, trend and valuation sleeves gated by unemployment",98.55265615244302
-1987-08-01,"ensemble, trend and valuation sleeves gated by unemployment",113.00258305505527
-1987-09-01,"ensemble, trend and valuation sleeves gated by unemployment",103.82721465985735
-1987-10-01,"ensemble, trend and valuation sleeves gated by unemployment",74.79153305724233
-1987-11-01,"ensemble, trend and valuation sleeves gated by unemployment",54.159841854791345
-1987-12-01,"ensemble, trend and valuation sleeves gated by unemployment",52.13703181278872
-1988-01-01,"ensemble, trend and valuation sleeves gated by unemployment",57.25998318429466
-1988-02-01,"ensemble, trend and valuation sleeves gated by unemployment",61.245673727974115
-1988-03-01,"ensemble, trend and valuation sleeves gated by unemployment",63.72270121126969
-1988-04-01,"ensemble, trend and valuation sleeves gated by unemployment",61.641496270472956
-1988-05-01,"ensemble, trend and valuation sleeves gated by unemployment",58.307369774614756
-1988-06-01,"ensemble, trend and valuation sleeves gated by unemployment",64.20744401560363
-1988-07-01,"ensemble, trend and valuation sleeves gated by unemployment",63.11453559342003
-1988-08-01,"ensemble, trend and valuation sleeves gated by unemployment",59.43576449866025
-1988-09-01,"ensemble, trend and valuation sleeves gated by unemployment",61.8236331145332
-1988-10-01,"ensemble, trend and valuation sleeves gated by unemployment",67.30087634375563
-1988-11-01,"ensemble, trend and valuation sleeves gated by unemployment",63.01621371561464
-1988-12-01,"ensemble, trend and valuation sleeves gated by unemployment",65.84954912961197
-1989-01-01,"ensemble, trend and valuation sleeves gated by unemployment",70.61784598830891
-1989-02-01,"ensemble, trend and valuation sleeves gated by unemployment",75.26486434977805
-1989-03-01,"ensemble, trend and valuation sleeves gated by unemployment",74.33553901686496
-1989-04-01,"ensemble, trend and valuation sleeves gated by unemployment",79.69888504448284
-1989-05-01,"ensemble, trend and valuation sleeves gated by unemployment",86.38118218526911
-1989-06-01,"ensemble, trend and valuation sleeves gated by unemployment",92.25344455208547
-1989-07-01,"ensemble, trend and valuation sleeves gated by unemployment",97.43241998739833
-1989-08-01,"ensemble, trend and valuation sleeves gated by unemployment",107.27114849238578
-1989-09-01,"ensemble, trend and valuation sleeves gated by unemployment",107.56337130562318
-1989-10-01,"ensemble, trend and valuation sleeves gated by unemployment",107.46378603324513
-1989-11-01,"ensemble, trend and valuation sleeves gated by unemployment",102.26694698679563
-1989-12-01,"ensemble, trend and valuation sleeves gated by unemployment",107.86888756896641
-1990-01-01,"ensemble, trend and valuation sleeves gated by unemployment",101.70291664239399
-1990-02-01,"ensemble, trend and valuation sleeves gated by unemployment",95.19778153632186
-1990-03-01,"ensemble, trend and valuation sleeves gated by unemployment",99.93367721348065
-1990-04-01,"ensemble, trend and valuation sleeves gated by unemployment",100.12750864646121
-1990-05-01,"ensemble, trend and valuation sleeves gated by unemployment",107.44415928616841
-1990-06-01,"ensemble, trend and valuation sleeves gated by unemployment",113.71942099789848
-1990-07-01,"ensemble, trend and valuation sleeves gated by unemployment",113.37252436250957
-1990-08-01,"ensemble, trend and valuation sleeves gated by unemployment",94.23696545098743
-1990-09-01,"ensemble, trend and valuation sleeves gated by unemployment",84.8221989646785
-1990-10-01,"ensemble, trend and valuation sleeves gated by unemployment",86.03336939206167
-1990-11-01,"ensemble, trend and valuation sleeves gated by unemployment",87.86511058840678
-1990-12-01,"ensemble, trend and valuation sleeves gated by unemployment",89.65134861558083
-1991-01-01,"ensemble, trend and valuation sleeves gated by unemployment",90.17104559284465
-1991-02-01,"ensemble, trend and valuation sleeves gated by unemployment",91.7103212763906
-1991-03-01,"ensemble, trend and valuation sleeves gated by unemployment",90.9434062937534
-1991-04-01,"ensemble, trend and valuation sleeves gated by unemployment",94.7678200372847
-1991-05-01,"ensemble, trend and valuation sleeves gated by unemployment",93.74218674571328
-1991-06-01,"ensemble, trend and valuation sleeves gated by unemployment",93.77404386684135
-1991-07-01,"ensemble, trend and valuation sleeves gated by unemployment",94.69335694031139
-1991-08-01,"ensemble, trend and valuation sleeves gated by unemployment",99.43448282546204
-1991-09-01,"ensemble, trend and valuation sleeves gated by unemployment",98.18301920643061
-1991-10-01,"ensemble, trend and valuation sleeves gated by unemployment",97.97792272561101
-1991-11-01,"ensemble, trend and valuation sleeves gated by unemployment",97.44545557983672
-1991-12-01,"ensemble, trend and valuation sleeves gated by unemployment",98.80059507780327
-1992-01-01,"ensemble, trend and valuation sleeves gated by unemployment",113.39373824732871
-1992-02-01,"ensemble, trend and valuation sleeves gated by unemployment",111.27989852461015
-1992-03-01,"ensemble, trend and valuation sleeves gated by unemployment",108.20162999282725
-1992-04-01,"ensemble, trend and valuation sleeves gated by unemployment",108.16597782426021
-1992-05-01,"ensemble, trend and valuation sleeves gated by unemployment",112.14861225759465
-1992-06-01,"ensemble, trend and valuation sleeves gated by unemployment",108.45739212602523
-1992-07-01,"ensemble, trend and valuation sleeves gated by unemployment",112.20010145937195
-1992-08-01,"ensemble, trend and valuation sleeves gated by unemployment",113.83725032992831
-1992-09-01,"ensemble, trend and valuation sleeves gated by unemployment",114.17601904678341
-1992-10-01,"ensemble, trend and valuation sleeves gated by unemployment",110.74015742756212
-1992-11-01,"ensemble, trend and valuation sleeves gated by unemployment",116.63496834272742
-1992-12-01,"ensemble, trend and valuation sleeves gated by unemployment",124.06861412940154
-1993-01-01,"ensemble, trend and valuation sleeves gated by unemployment",123.81418067970903
-1993-02-01,"ensemble, trend and valuation sleeves gated by unemployment",127.68968342436146
-1993-03-01,"ensemble, trend and valuation sleeves gated by unemployment",132.88731687995798
-1993-04-01,"ensemble, trend and valuation sleeves gated by unemployment",128.41758516062336
-1993-05-01,"ensemble, trend and valuation sleeves gated by unemployment",129.81127462971563
-1993-06-01,"ensemble, trend and valuation sleeves gated by unemployment",131.63826529458225
-1993-07-01,"ensemble, trend and valuation sleeves gated by unemployment",131.18640108364428
-1993-08-01,"ensemble, trend and valuation sleeves gated by unemployment",135.60771708517981
-1993-09-01,"ensemble, trend and valuation sleeves gated by unemployment",139.0431963333901
-1993-10-01,"ensemble, trend and valuation sleeves gated by unemployment",142.23380720639892
-1993-11-01,"ensemble, trend and valuation sleeves gated by unemployment",141.57294799766083
-1993-12-01,"ensemble, trend and valuation sleeves gated by unemployment",143.68039098047134
-1994-01-01,"ensemble, trend and valuation sleeves gated by unemployment",148.45918948191243
-1994-02-01,"ensemble, trend and valuation sleeves gated by unemployment",147.49133717472603
-1994-03-01,"ensemble, trend and valuation sleeves gated by unemployment",142.1111432076262
-1994-04-01,"ensemble, trend and valuation sleeves gated by unemployment",131.07904799112097
-1994-05-01,"ensemble, trend and valuation sleeves gated by unemployment",133.22805038802764
-1994-06-01,"ensemble, trend and valuation sleeves gated by unemployment",135.51537213912798
-1994-07-01,"ensemble, trend and valuation sleeves gated by unemployment",133.40573525933505
-1994-08-01,"ensemble, trend and valuation sleeves gated by unemployment",140.92328284109018
-1994-09-01,"ensemble, trend and valuation sleeves gated by unemployment",142.45388561839536
-1994-10-01,"ensemble, trend and valuation sleeves gated by unemployment",140.42517542477145
-1994-11-01,"ensemble, trend and valuation sleeves gated by unemployment",138.627289206482
-1994-12-01,"ensemble, trend and valuation sleeves gated by unemployment",135.10763609976672
-1995-01-01,"ensemble, trend and valuation sleeves gated by unemployment",140.75330455911566
-1995-02-01,"ensemble, trend and valuation sleeves gated by unemployment",150.41850176813347
-1995-03-01,"ensemble, trend and valuation sleeves gated by unemployment",157.15478386049824
-1995-04-01,"ensemble, trend and valuation sleeves gated by unemployment",166.31974651445535
-1995-05-01,"ensemble, trend and valuation sleeves gated by unemployment",176.67366400268256
-1995-06-01,"ensemble, trend and valuation sleeves gated by unemployment",187.23808659563502
-1995-07-01,"ensemble, trend and valuation sleeves gated by unemployment",200.1458690364252
-1995-08-01,"ensemble, trend and valuation sleeves gated by unemployment",201.29944302577292
-1995-09-01,"ensemble, trend and valuation sleeves gated by unemployment",216.15936326579964
-1995-10-01,"ensemble, trend and valuation sleeves gated by unemployment",219.27429438145728
-1995-11-01,"ensemble, trend and valuation sleeves gated by unemployment",229.13116151413467
-1995-12-01,"ensemble, trend and valuation sleeves gated by unemployment",244.48031495406192
-1996-01-01,"ensemble, trend and valuation sleeves gated by unemployment",244.27550414396933
-1996-02-01,"ensemble, trend and valuation sleeves gated by unemployment",273.71048692216056
-1996-03-01,"ensemble, trend and valuation sleeves gated by unemployment",271.22797515138143
-1996-04-01,"ensemble, trend and valuation sleeves gated by unemployment",270.97779314056095
-1996-05-01,"ensemble, trend and valuation sleeves gated by unemployment",282.53545075481156
-1996-06-01,"ensemble, trend and valuation sleeves gated by unemployment",288.3597076034623
-1996-07-01,"ensemble, trend and valuation sleeves gated by unemployment",267.2129941018955
-1996-08-01,"ensemble, trend and valuation sleeves gated by unemployment",282.0234286636495
-1996-09-01,"ensemble, trend and valuation sleeves gated by unemployment",291.8819164128823
-1996-10-01,"ensemble, trend and valuation sleeves gated by unemployment",314.0977848908736
-1996-11-01,"ensemble, trend and valuation sleeves gated by unemployment",343.5998381945755
-1996-12-01,"ensemble, trend and valuation sleeves gated by unemployment",350.2635487649277
-1997-01-01,"ensemble, trend and valuation sleeves gated by unemployment",371.5863414046841
-1997-02-01,"ensemble, trend and valuation sleeves gated by unemployment",402.3413816694477
-1997-03-01,"ensemble, trend and valuation sleeves gated by unemployment",395.4606919503512
-1997-04-01,"ensemble, trend and valuation sleeves gated by unemployment",366.60699626231843
-1997-05-01,"ensemble, trend and valuation sleeves gated by unemployment",431.0122755177086
-1997-06-01,"ensemble, trend and valuation sleeves gated by unemployment",473.2831826965272
-1997-07-01,"ensemble, trend and valuation sleeves gated by unemployment",523.4377153929029
-1997-08-01,"ensemble, trend and valuation sleeves gated by unemployment",524.7931448942622
-1997-09-01,"ensemble, trend and valuation sleeves gated by unemployment",534.8407927904225
-1997-10-01,"ensemble, trend and valuation sleeves gated by unemployment",549.7306969249032
-1997-11-01,"ensemble, trend and valuation sleeves gated by unemployment",535.281008816468
-1997-12-01,"ensemble, trend and valuation sleeves gated by unemployment",561.1275305304321
-1998-01-01,"ensemble, trend and valuation sleeves gated by unemployment",561.6944113611903
-1998-02-01,"ensemble, trend and valuation sleeves gated by unemployment",629.9260363814952
-1998-03-01,"ensemble, trend and valuation sleeves gated by unemployment",693.4226843402348
-1998-04-01,"ensemble, trend and valuation sleeves gated by unemployment",737.2553236470739
-1998-05-01,"ensemble, trend and valuation sleeves gated by unemployment",731.3401060593037
-1998-06-01,"ensemble, trend and valuation sleeves gated by unemployment",730.4001950180062
-1998-07-01,"ensemble, trend and valuation sleeves gated by unemployment",791.5927366322832
-1998-08-01,"ensemble, trend and valuation sleeves gated by unemployment",680.630412406153
-1998-09-01,"ensemble, trend and valuation sleeves gated by unemployment",612.9945987884465
-1998-10-01,"ensemble, trend and valuation sleeves gated by unemployment",626.7292139251649
-1998-11-01,"ensemble, trend and valuation sleeves gated by unemployment",761.7240276492097
-1998-12-01,"ensemble, trend and valuation sleeves gated by unemployment",782.2286267103303
-1999-01-01,"ensemble, trend and valuation sleeves gated by unemployment",858.1893688961976
-1999-02-01,"ensemble, trend and valuation sleeves gated by unemployment",854.147773182492
-1999-03-01,"ensemble, trend and valuation sleeves gated by unemployment",900.7508410901723
-1999-04-01,"ensemble, trend and valuation sleeves gated by unemployment",973.2345756717384
-1999-05-01,"ensemble, trend and valuation sleeves gated by unemployment",967.8076143732483
-1999-06-01,"ensemble, trend and valuation sleeves gated by unemployment",952.3126396209436
-1999-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1029.7868982646369
-1999-08-01,"ensemble, trend and valuation sleeves gated by unemployment",955.0031352895949
-1999-09-01,"ensemble, trend and valuation sleeves gated by unemployment",941.2768597532718
-1999-10-01,"ensemble, trend and valuation sleeves gated by unemployment",915.9797451105001
-1999-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1032.1119128484809
-1999-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1081.476340005654
-2000-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1074.870150559725
-2000-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1021.9196285242003
-2000-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1092.0239331676737
-2000-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1116.759879409029
-2000-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1054.417400892628
-2000-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1111.8339242315035
-2000-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1125.2542883381388
-2000-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1140.8523039887993
-2000-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1114.4542061941174
-2000-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1004.2473296830168
-2000-11-01,"ensemble, trend and valuation sleeves gated by unemployment",986.7288544702825
-2000-12-01,"ensemble, trend and valuation sleeves gated by unemployment",923.7603383863857
-2001-01-01,"ensemble, trend and valuation sleeves gated by unemployment",927.5552434922608
-2001-02-01,"ensemble, trend and valuation sleeves gated by unemployment",907.2776208495092
-2001-03-01,"ensemble, trend and valuation sleeves gated by unemployment",819.7603642718165
-2001-04-01,"ensemble, trend and valuation sleeves gated by unemployment",812.2811861446603
-2001-05-01,"ensemble, trend and valuation sleeves gated by unemployment",805.1578178072654
-2001-06-01,"ensemble, trend and valuation sleeves gated by unemployment",812.9012501253037
-2001-07-01,"ensemble, trend and valuation sleeves gated by unemployment",817.7646630872813
-2001-08-01,"ensemble, trend and valuation sleeves gated by unemployment",832.324620639506
-2001-09-01,"ensemble, trend and valuation sleeves gated by unemployment",845.7921601544783
-2001-10-01,"ensemble, trend and valuation sleeves gated by unemployment",855.8447690000971
-2001-11-01,"ensemble, trend and valuation sleeves gated by unemployment",855.1521950206562
-2001-12-01,"ensemble, trend and valuation sleeves gated by unemployment",838.8467473575735
-2002-01-01,"ensemble, trend and valuation sleeves gated by unemployment",844.1805118054147
-2002-02-01,"ensemble, trend and valuation sleeves gated by unemployment",853.0098759184617
-2002-03-01,"ensemble, trend and valuation sleeves gated by unemployment",840.1244777107099
-2002-04-01,"ensemble, trend and valuation sleeves gated by unemployment",843.9422356145838
-2002-05-01,"ensemble, trend and valuation sleeves gated by unemployment",782.8979304133928
-2002-06-01,"ensemble, trend and valuation sleeves gated by unemployment",795.192574045393
-2002-07-01,"ensemble, trend and valuation sleeves gated by unemployment",809.7316816606486
-2002-08-01,"ensemble, trend and valuation sleeves gated by unemployment",829.3102266365815
-2002-09-01,"ensemble, trend and valuation sleeves gated by unemployment",849.4213669291743
-2002-10-01,"ensemble, trend and valuation sleeves gated by unemployment",848.5804806821435
-2002-11-01,"ensemble, trend and valuation sleeves gated by unemployment",845.9825316681056
-2002-12-01,"ensemble, trend and valuation sleeves gated by unemployment",848.1530402337415
-2003-01-01,"ensemble, trend and valuation sleeves gated by unemployment",842.7542067969725
-2003-02-01,"ensemble, trend and valuation sleeves gated by unemployment",852.0731508121061
-2003-03-01,"ensemble, trend and valuation sleeves gated by unemployment",858.6409486308364
-2003-04-01,"ensemble, trend and valuation sleeves gated by unemployment",854.0447037511253
-2003-05-01,"ensemble, trend and valuation sleeves gated by unemployment",872.0275398867456
-2003-06-01,"ensemble, trend and valuation sleeves gated by unemployment",998.1317756029172
-2003-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1009.6595040661116
-2003-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1000.4199924909198
-2003-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1077.0255134091083
-2003-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1127.9911395464856
-2003-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1158.1588667262852
-2003-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1243.163907696402
-2004-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1391.8372847831429
-2004-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1423.5898379573493
-2004-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1371.8188305713938
-2004-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1396.1194842375157
-2004-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1312.5529458970457
-2004-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1387.317686064942
-2004-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1318.8620913777754
-2004-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1277.4535927852685
-2004-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1347.6516260233698
-2004-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1346.697111230945
-2004-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1479.7900514433306
-2004-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1561.3484531987083
-2005-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1511.573946544479
-2005-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1561.232822671999
-2005-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1547.5084752082394
-2005-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1462.0916886833948
-2005-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1498.9227951442197
-2005-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1564.3755889304507
-2005-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1620.2956822076583
-2005-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1626.0511730016099
-2005-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1630.8577599019268
-2005-10-01,"ensemble, trend and valuation sleeves gated by unemployment",1534.7703635159207
-2005-11-01,"ensemble, trend and valuation sleeves gated by unemployment",1659.9969420684583
-2005-12-01,"ensemble, trend and valuation sleeves gated by unemployment",1730.490407995709
-2006-01-01,"ensemble, trend and valuation sleeves gated by unemployment",1779.0255920773948
-2006-02-01,"ensemble, trend and valuation sleeves gated by unemployment",1772.45068722557
-2006-03-01,"ensemble, trend and valuation sleeves gated by unemployment",1822.1869680709992
-2006-04-01,"ensemble, trend and valuation sleeves gated by unemployment",1846.1273713176797
-2006-05-01,"ensemble, trend and valuation sleeves gated by unemployment",1808.83580424698
-2006-06-01,"ensemble, trend and valuation sleeves gated by unemployment",1700.695599451837
-2006-07-01,"ensemble, trend and valuation sleeves gated by unemployment",1719.6694690719987
-2006-08-01,"ensemble, trend and valuation sleeves gated by unemployment",1794.084717417062
-2006-09-01,"ensemble, trend and valuation sleeves gated by unemployment",1880.9054022196128
-2006-10-01,"ensemble, trend and valuation sleeves gated by unemployment",2015.7147437981503
-2006-11-01,"ensemble, trend and valuation sleeves gated by unemployment",2093.721112263876
-2006-12-01,"ensemble, trend and valuation sleeves gated by unemployment",2181.326597658212
-2007-01-01,"ensemble, trend and valuation sleeves gated by unemployment",2205.697761082631
-2007-02-01,"ensemble, trend and valuation sleeves gated by unemployment",2272.914031531801
-2007-03-01,"ensemble, trend and valuation sleeves gated by unemployment",2147.513501248441
-2007-04-01,"ensemble, trend and valuation sleeves gated by unemployment",2328.7560111324087
-2007-05-01,"ensemble, trend and valuation sleeves gated by unemployment",2487.2280798448887
-2007-06-01,"ensemble, trend and valuation sleeves gated by unemployment",2495.9429434996096
-2007-07-01,"ensemble, trend and valuation sleeves gated by unemployment",2516.6956163346563
-2007-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2294.7476638138805
-2007-09-01,"ensemble, trend and valuation sleeves gated by unemployment",2432.250084540209
-2007-10-01,"ensemble, trend and valuation sleeves gated by unemployment",2576.739555820197
-2007-11-01,"ensemble, trend and valuation sleeves gated by unemployment",2304.8990541324374
-2007-12-01,"ensemble, trend and valuation sleeves gated by unemployment",2355.3023327587216
-2008-01-01,"ensemble, trend and valuation sleeves gated by unemployment",2249.073333099294
-2008-02-01,"ensemble, trend and valuation sleeves gated by unemployment",2160.690913347478
-2008-03-01,"ensemble, trend and valuation sleeves gated by unemployment",2193.8988258797763
-2008-04-01,"ensemble, trend and valuation sleeves gated by unemployment",2178.9701613963757
-2008-05-01,"ensemble, trend and valuation sleeves gated by unemployment",2161.102475172178
-2008-06-01,"ensemble, trend and valuation sleeves gated by unemployment",2141.667599336938
-2008-07-01,"ensemble, trend and valuation sleeves gated by unemployment",2158.428132968851
-2008-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2178.7265472208437
-2008-09-01,"ensemble, trend and valuation sleeves gated by unemployment",2208.667267640921
-2008-10-01,"ensemble, trend and valuation sleeves gated by unemployment",2200.097633200164
-2008-11-01,"ensemble, trend and valuation sleeves gated by unemployment",2240.072298910728
-2008-12-01,"ensemble, trend and valuation sleeves gated by unemployment",2390.3860039293686
-2009-01-01,"ensemble, trend and valuation sleeves gated by unemployment",2380.3540273437916
-2009-02-01,"ensemble, trend and valuation sleeves gated by unemployment",2336.933056699476
-2009-03-01,"ensemble, trend and valuation sleeves gated by unemployment",2348.1922625530538
-2009-04-01,"ensemble, trend and valuation sleeves gated by unemployment",2338.054835217233
-2009-05-01,"ensemble, trend and valuation sleeves gated by unemployment",2295.844580928872
-2009-06-01,"ensemble, trend and valuation sleeves gated by unemployment",2247.25901759506
-2009-07-01,"ensemble, trend and valuation sleeves gated by unemployment",2264.964411172814
-2009-08-01,"ensemble, trend and valuation sleeves gated by unemployment",2793.16899972065
-2009-09-01,"ensemble, trend and valuation sleeves gated by unemployment",3083.8073602156674
-2009-10-01,"ensemble, trend and valuation sleeves gated by unemployment",3293.4786347207933
-2009-11-01,"ensemble, trend and valuation sleeves gated by unemployment",3486.8443957159816
-2009-12-01,"ensemble, trend and valuation sleeves gated by unemployment",3703.8787930415792
-2010-01-01,"ensemble, trend and valuation sleeves gated by unemployment",3834.6678307137245
-2010-02-01,"ensemble, trend and valuation sleeves gated by unemployment",3497.523328879565
-2010-03-01,"ensemble, trend and valuation sleeves gated by unemployment",4074.873828327107
-2010-04-01,"ensemble, trend and valuation sleeves gated by unemployment",4522.240037339102
-2010-05-01,"ensemble, trend and valuation sleeves gated by unemployment",3772.9398283001838
-2010-06-01,"ensemble, trend and valuation sleeves gated by unemployment",3398.3759640622716
-2010-07-01,"ensemble, trend and valuation sleeves gated by unemployment",3373.5954269597214
-2010-08-01,"ensemble, trend and valuation sleeves gated by unemployment",3445.642340618537
-2010-09-01,"ensemble, trend and valuation sleeves gated by unemployment",3759.774193788458
-2010-10-01,"ensemble, trend and valuation sleeves gated by unemployment",4238.007127004105
-2010-11-01,"ensemble, trend and valuation sleeves gated by unemployment",4522.349775199586
-2010-12-01,"ensemble, trend and valuation sleeves gated by unemployment",4974.201429022048
-2011-01-01,"ensemble, trend and valuation sleeves gated by unemployment",5383.3282078788925
-2011-02-01,"ensemble, trend and valuation sleeves gated by unemployment",5776.318522687779
-2011-03-01,"ensemble, trend and valuation sleeves gated by unemployment",5605.844862163401
-2011-04-01,"ensemble, trend and valuation sleeves gated by unemployment",5885.998187669907
-2011-05-01,"ensemble, trend and valuation sleeves gated by unemployment",5963.587332947688
-2011-06-01,"ensemble, trend and valuation sleeves gated by unemployment",5438.935600139267
-2011-07-01,"ensemble, trend and valuation sleeves gated by unemployment",5827.27382873364
-2011-08-01,"ensemble, trend and valuation sleeves gated by unemployment",4375.503922761277
-2011-09-01,"ensemble, trend and valuation sleeves gated by unemployment",4288.772372754438
-2011-10-01,"ensemble, trend and valuation sleeves gated by unemployment",4599.162405408171
-2011-11-01,"ensemble, trend and valuation sleeves gated by unemployment",4797.11325238987
-2011-12-01,"ensemble, trend and valuation sleeves gated by unemployment",4976.518580291682
-2012-01-01,"ensemble, trend and valuation sleeves gated by unemployment",5564.682844847278
-2012-02-01,"ensemble, trend and valuation sleeves gated by unemployment",6143.210288008656
-2012-03-01,"ensemble, trend and valuation sleeves gated by unemployment",6579.502638590971
-2012-04-01,"ensemble, trend and valuation sleeves gated by unemployment",6564.082812486516
-2012-05-01,"ensemble, trend and valuation sleeves gated by unemployment",6035.264768812866
-2012-06-01,"ensemble, trend and valuation sleeves gated by unemployment",5851.410000998912
-2012-07-01,"ensemble, trend and valuation sleeves gated by unemployment",6292.642421005222
-2012-08-01,"ensemble, trend and valuation sleeves gated by unemployment",6845.442991484945
-2012-09-01,"ensemble, trend and valuation sleeves gated by unemployment",7378.33539009941
-2012-10-01,"ensemble, trend and valuation sleeves gated by unemployment",7330.444239370716
-2012-11-01,"ensemble, trend and valuation sleeves gated by unemployment",6794.021840745727
-2012-12-01,"ensemble, trend and valuation sleeves gated by unemployment",7166.076392388536
-2013-01-01,"ensemble, trend and valuation sleeves gated by unemployment",7952.677944051874
-2013-02-01,"ensemble, trend and valuation sleeves gated by unemployment",8424.155283046279
-2013-03-01,"ensemble, trend and valuation sleeves gated by unemployment",8998.865691245213
-2013-04-01,"ensemble, trend and valuation sleeves gated by unemployment",9321.030331563854
-2013-05-01,"ensemble, trend and valuation sleeves gated by unemployment",10382.09138959083
-2013-06-01,"ensemble, trend and valuation sleeves gated by unemployment",10069.697196040652
-2013-07-01,"ensemble, trend and valuation sleeves gated by unemployment",10881.263036348484
-2013-08-01,"ensemble, trend and valuation sleeves gated by unemployment",10926.048009254222
-2013-09-01,"ensemble, trend and valuation sleeves gated by unemployment",11219.563994025786
-2013-10-01,"ensemble, trend and valuation sleeves gated by unemployment",11770.20985849856
-2013-11-01,"ensemble, trend and valuation sleeves gated by unemployment",12830.939884199497
-2013-12-01,"ensemble, trend and valuation sleeves gated by unemployment",13271.126508305531
-2014-01-01,"ensemble, trend and valuation sleeves gated by unemployment",13547.200134494793
-2014-02-01,"ensemble, trend and valuation sleeves gated by unemployment",13480.202789853114
-2014-03-01,"ensemble, trend and valuation sleeves gated by unemployment",14314.506521150002
-2014-04-01,"ensemble, trend and valuation sleeves gated by unemployment",14355.47885994073
-2014-05-01,"ensemble, trend and valuation sleeves gated by unemployment",14849.937525648415
-2014-06-01,"ensemble, trend and valuation sleeves gated by unemployment",15940.03241694624
-2014-07-01,"ensemble, trend and valuation sleeves gated by unemployment",16473.89593532006
-2014-08-01,"ensemble, trend and valuation sleeves gated by unemployment",16283.389036993849
-2014-09-01,"ensemble, trend and valuation sleeves gated by unemployment",16935.576695779735
-2014-10-01,"ensemble, trend and valuation sleeves gated by unemployment",15849.977452447803
-2014-11-01,"ensemble, trend and valuation sleeves gated by unemployment",17947.211364113406
-2014-12-01,"ensemble, trend and valuation sleeves gated by unemployment",18192.917392190357
-2015-01-01,"ensemble, trend and valuation sleeves gated by unemployment",17697.49620711117
-2015-02-01,"ensemble, trend and valuation sleeves gated by unemployment",18858.155766058022
-2015-03-01,"ensemble, trend and valuation sleeves gated by unemployment",18861.01176802891
-2015-04-01,"ensemble, trend and valuation sleeves gated by unemployment",19234.36352697335
-2015-05-01,"ensemble, trend and valuation sleeves gated by unemployment",19651.42782280652
-2015-06-01,"ensemble, trend and valuation sleeves gated by unemployment",19416.474637209056
-2015-07-01,"ensemble, trend and valuation sleeves gated by unemployment",19352.46144995802
-2015-08-01,"ensemble, trend and valuation sleeves gated by unemployment",18255.850158446257
-2015-09-01,"ensemble, trend and valuation sleeves gated by unemployment",16336.75891372878
-2015-10-01,"ensemble, trend and valuation sleeves gated by unemployment",17931.70700835043
-2015-11-01,"ensemble, trend and valuation sleeves gated by unemployment",18571.543839912356
-2015-12-01,"ensemble, trend and valuation sleeves gated by unemployment",18070.308687506942
-2016-01-01,"ensemble, trend and valuation sleeves gated by unemployment",15405.372851009512
-2016-02-01,"ensemble, trend and valuation sleeves gated by unemployment",15179.080358548503
-2016-03-01,"ensemble, trend and valuation sleeves gated by unemployment",16670.84821240805
-2016-04-01,"ensemble, trend and valuation sleeves gated by unemployment",17534.343463024332
-2016-05-01,"ensemble, trend and valuation sleeves gated by unemployment",17391.79841291207
-2016-06-01,"ensemble, trend and valuation sleeves gated by unemployment",17816.54223157037
-2016-07-01,"ensemble, trend and valuation sleeves gated by unemployment",19182.229705111433
-2016-08-01,"ensemble, trend and valuation sleeves gated by unemployment",19712.91532400485
-2016-09-01,"ensemble, trend and valuation sleeves gated by unemployment",19489.79165495415
-2016-10-01,"ensemble, trend and valuation sleeves gated by unemployment",19233.929905215737
-2016-11-01,"ensemble, trend and valuation sleeves gated by unemployment",19756.161430267668
-2016-12-01,"ensemble, trend and valuation sleeves gated by unemployment",21547.78191492292
-2017-01-01,"ensemble, trend and valuation sleeves gated by unemployment",22228.222093898195
-2017-02-01,"ensemble, trend and valuation sleeves gated by unemployment",23493.620980504445
-2017-03-01,"ensemble, trend and valuation sleeves gated by unemployment",24385.92212838117
-2017-04-01,"ensemble, trend and valuation sleeves gated by unemployment",24268.617034954146
-2017-05-01,"ensemble, trend and valuation sleeves gated by unemployment",25161.86824803347
-2017-06-01,"ensemble, trend and valuation sleeves gated by unemployment",26148.885391314383
-2017-07-01,"ensemble, trend and valuation sleeves gated by unemployment",26697.577935036184
-2017-08-01,"ensemble, trend and valuation sleeves gated by unemployment",26812.974798558895
-2017-09-01,"ensemble, trend and valuation sleeves gated by unemployment",27769.149485203026
-2017-10-01,"ensemble, trend and valuation sleeves gated by unemployment",29426.838368798104
-2017-11-01,"ensemble, trend and valuation sleeves gated by unemployment",30428.35863157958
-2017-12-01,"ensemble, trend and valuation sleeves gated by unemployment",32330.1680447676
-2018-01-01,"ensemble, trend and valuation sleeves gated by unemployment",35759.81250007827
-2018-02-01,"ensemble, trend and valuation sleeves gated by unemployment",33423.768083511684
-2018-03-01,"ensemble, trend and valuation sleeves gated by unemployment",33410.459685423215
-2018-04-01,"ensemble, trend and valuation sleeves gated by unemployment",32168.450627917828
-2018-05-01,"ensemble, trend and valuation sleeves gated by unemployment",33452.450946996025
-2018-06-01,"ensemble, trend and valuation sleeves gated by unemployment",34889.74390776765
-2018-07-01,"ensemble, trend and valuation sleeves gated by unemployment",35983.86986619219
-2018-08-01,"ensemble, trend and valuation sleeves gated by unemployment",37764.146065428955
-2018-09-01,"ensemble, trend and valuation sleeves gated by unemployment",39011.54130415002
-2018-10-01,"ensemble, trend and valuation sleeves gated by unemployment",35819.90246301737
-2018-11-01,"ensemble, trend and valuation sleeves gated by unemployment",34223.7499645483
-2018-12-01,"ensemble, trend and valuation sleeves gated by unemployment",30257.131813467764
-2019-01-01,"ensemble, trend and valuation sleeves gated by unemployment",31254.624077038454
-2019-02-01,"ensemble, trend and valuation sleeves gated by unemployment",33888.28836993102
-2019-03-01,"ensemble, trend and valuation sleeves gated by unemployment",34069.42314962019
-2019-04-01,"ensemble, trend and valuation sleeves gated by unemployment",36747.25657674559
-2019-05-01,"ensemble, trend and valuation sleeves gated by unemployment",35482.281175232325
-2019-06-01,"ensemble, trend and valuation sleeves gated by unemployment",36533.337713670255
-2019-07-01,"ensemble, trend and valuation sleeves gated by unemployment",39607.80759918344
-2019-08-01,"ensemble, trend and valuation sleeves gated by unemployment",36730.73814588552
-2019-09-01,"ensemble, trend and valuation sleeves gated by unemployment",39362.54063009116
-2019-10-01,"ensemble, trend and valuation sleeves gated by unemployment",39341.439112402855
-2019-11-01,"ensemble, trend and valuation sleeves gated by unemployment",43344.17282255678
-2019-12-01,"ensemble, trend and valuation sleeves gated by unemployment",45768.86709963249
-2020-01-01,"ensemble, trend and valuation sleeves gated by unemployment",49259.28359466102
-2020-02-01,"ensemble, trend and valuation sleeves gated by unemployment",49372.053523115974
-2020-03-01,"ensemble, trend and valuation sleeves gated by unemployment",27872.772202454325
-2020-04-01,"ensemble, trend and valuation sleeves gated by unemployment",30652.429569240634
-2020-05-01,"ensemble, trend and valuation sleeves gated by unemployment",33605.213403815185
-2020-06-01,"ensemble, trend and valuation sleeves gated by unemployment",33444.531727575086
-2020-07-01,"ensemble, trend and valuation sleeves gated by unemployment",34164.416153334365
-2020-08-01,"ensemble, trend and valuation sleeves gated by unemployment",38802.439915375355
-2020-09-01,"ensemble, trend and valuation sleeves gated by unemployment",38219.92911100977
-2020-10-01,"ensemble, trend and valuation sleeves gated by unemployment",39722.023515533205
-2020-11-01,"ensemble, trend and valuation sleeves gated by unemployment",43503.61580601246
-2020-12-01,"ensemble, trend and valuation sleeves gated by unemployment",47930.01227937459
-2021-01-01,"ensemble, trend and valuation sleeves gated by unemployment",51086.5172515957
-2021-02-01,"ensemble, trend and valuation sleeves gated by unemployment",54049.49114269862
-2021-03-01,"ensemble, trend and valuation sleeves gated by unemployment",55048.899830721355
-2021-04-01,"ensemble, trend and valuation sleeves gated by unemployment",62684.126491821116
-2021-05-01,"ensemble, trend and valuation sleeves gated by unemployment",63739.82434086349
-2021-06-01,"ensemble, trend and valuation sleeves gated by unemployment",66352.38293304517
-2021-07-01,"ensemble, trend and valuation sleeves gated by unemployment",70959.37118765412
-2021-08-01,"ensemble, trend and valuation sleeves gated by unemployment",74457.9188802848
-2021-09-01,"ensemble, trend and valuation sleeves gated by unemployment",74275.78569221761
-2021-10-01,"ensemble, trend and valuation sleeves gated by unemployment",74998.24631990041
-2021-11-01,"ensemble, trend and valuation sleeves gated by unemployment",83108.65204799488
-2021-12-01,"ensemble, trend and valuation sleeves gated by unemployment",83564.99416436559
-2022-01-01,"ensemble, trend and valuation sleeves gated by unemployment",79606.04463524121
-2022-02-01,"ensemble, trend and valuation sleeves gated by unemployment",74233.77978186731
-2022-03-01,"ensemble, trend and valuation sleeves gated by unemployment",72650.67347881748
-2022-04-01,"ensemble, trend and valuation sleeves gated by unemployment",72712.70170575143
-2022-05-01,"ensemble, trend and valuation sleeves gated by unemployment",59863.90457800105
-2022-06-01,"ensemble, trend and valuation sleeves gated by unemployment",55327.60293434439
-2022-07-01,"ensemble, trend and valuation sleeves gated by unemployment",56457.53061071464
-2022-08-01,"ensemble, trend and valuation sleeves gated by unemployment",61664.66521071635
-2022-09-01,"ensemble, trend and valuation sleeves gated by unemployment",52785.48905469782
-2022-10-01,"ensemble, trend and valuation sleeves gated by unemployment",48912.27056570622
-2022-11-01,"ensemble, trend and valuation sleeves gated by unemployment",52907.343115771684
-2022-12-01,"ensemble, trend and valuation sleeves gated by unemployment",53691.50422367623
-2023-01-01,"ensemble, trend and valuation sleeves gated by unemployment",55008.019923908774
-2023-02-01,"ensemble, trend and valuation sleeves gated by unemployment",56851.88036297884
-2023-03-01,"ensemble, trend and valuation sleeves gated by unemployment",53465.92783450058
-2023-04-01,"ensemble, trend and valuation sleeves gated by unemployment",57919.962415228154
-2023-05-01,"ensemble, trend and valuation sleeves gated by unemployment",58709.31662963145
-2023-06-01,"ensemble, trend and valuation sleeves gated by unemployment",65055.4774085184
-2023-07-01,"ensemble, trend and valuation sleeves gated by unemployment",70439.39420051994
-2023-08-01,"ensemble, trend and valuation sleeves gated by unemployment",68672.64707573537
-2023-09-01,"ensemble, trend and valuation sleeves gated by unemployment",67016.581803448
-2023-10-01,"ensemble, trend and valuation sleeves gated by unemployment",62434.4613957566
-2023-11-01,"ensemble, trend and valuation sleeves gated by unemployment",68327.44783517283
-2023-12-01,"ensemble, trend and valuation sleeves gated by unemployment",75422.19749565411
-2024-01-01,"ensemble, trend and valuation sleeves gated by unemployment",79820.4099086741
-2024-02-01,"ensemble, trend and valuation sleeves gated by unemployment",86778.47441481602
-2024-03-01,"ensemble, trend and valuation sleeves gated by unemployment",92583.4659428481
-2024-04-01,"ensemble, trend and valuation sleeves gated by unemployment",90299.91888497939
-2024-05-01,"ensemble, trend and valuation sleeves gated by unemployment",94838.76312127903
-2024-06-01,"ensemble, trend and valuation sleeves gated by unemployment",101633.42912623938
-2024-07-01,"ensemble, trend and valuation sleeves gated by unemployment",106395.37425098936
-2024-08-01,"ensemble, trend and valuation sleeves gated by unemployment",103952.93168844965
-2024-09-01,"ensemble, trend and valuation sleeves gated by unemployment",109618.74362710357
-2024-10-01,"ensemble, trend and valuation sleeves gated by unemployment",116662.6705873947
-2024-11-01,"ensemble, trend and valuation sleeves gated by unemployment",122498.91393082368
-2024-12-01,"ensemble, trend and valuation sleeves gated by unemployment",125905.71580939631
-2025-01-01,"ensemble, trend and valuation sleeves gated by unemployment",124412.69960607581
-2025-02-01,"ensemble, trend and valuation sleeves gated by unemployment",126829.7693613164
-2025-03-01,"ensemble, trend and valuation sleeves gated by unemployment",111683.05529014589
-2025-04-01,"ensemble, trend and valuation sleeves gated by unemployment",98735.98447232592
-2025-05-01,"ensemble, trend and valuation sleeves gated by unemployment",104306.03913890572
-2025-06-01,"ensemble, trend and valuation sleeves gated by unemployment",106943.50916019006
-2025-07-01,"ensemble, trend and valuation sleeves gated by unemployment",116548.18130360726
-2025-08-01,"ensemble, trend and valuation sleeves gated by unemployment",120734.68534734838
-2025-09-01,"ensemble, trend and valuation sleeves gated by unemployment",127425.03071595781
-2025-10-01,"ensemble, trend and valuation sleeves gated by unemployment",133409.48976295875
-2025-11-01,"ensemble, trend and valuation sleeves gated by unemployment",133511.63121413765
-2025-12-01,"ensemble, trend and valuation sleeves gated by unemployment",138171.63949516093
-2026-01-01,"ensemble, trend and valuation sleeves gated by unemployment",141300.33456388843
-2026-02-01,"ensemble, trend and valuation sleeves gated by unemployment",139648.22488628014
-2026-03-01,"ensemble, trend and valuation sleeves gated by unemployment",129381.29049353648
-2026-04-01,"ensemble, trend and valuation sleeves gated by unemployment",141625.26568212183
-2026-05-01,"ensemble, trend and valuation sleeves gated by unemployment",160778.15569248854
-2026-06-01,"ensemble, trend and valuation sleeves gated by unemployment",162266.28552864311
-2026-07-01,"ensemble, trend and valuation sleeves gated by unemployment",163458.83169773401
-2026-08-01,"ensemble, trend and valuation sleeves gated by unemployment",173600.54350110062
-2026-09-01,"ensemble, trend and valuation sleeves gated by unemployment",171374.40808582513
-2026-10-01,"ensemble, trend and valuation sleeves gated by unemployment",173677.1392882698
-2026-11-01,"ensemble, trend and valuation sleeves gated by unemployment",168556.10682500454
 1957-01-01,"60/40+SMA10 xL {""lev"": 4.0}",0.9992333333333333
 1957-02-01,"60/40+SMA10 xL {""lev"": 4.0}",0.8982676586453151
 1957-03-01,"60/40+SMA10 xL {""lev"": 4.0}",0.898260173081493
