@@ -916,3 +916,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 61 (2026-12-03): housing starts (Leamer 2007) instead of, or 50/50 with, unemployment as the
   trend sleeve's growth gate. Worst era 13.8% / 13.9% (tie), 1991-2026 21.4% / 21.9% vs 22.4%. Housing
   flags too many false slowdowns (46% of months). Rejected.
+* Exp 62 (2026-12-04): world trend breadth (fewer than half of 12 OECD markets above their 10-month
+  average) combined with the unemployment gate, AND / OR. Worst era 13.3% / 13.1% vs 13.9%; 1991-2026
+  21.9% vs 22.4%. Rejected.

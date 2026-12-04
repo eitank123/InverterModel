@@ -4,7 +4,7 @@
  "description": "Exp 36: 95% the champion, 5% in the IBIT Bitcoin ETF while Bitcoin is above its 200-day average. Real ETF prices. Weak evidence: only 2015-2026 exists.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": 4656.162861801357,
+ "cash": 4656.916716740888,
  "holdings": {
   "UPRO": 359.4755150372449,
   "SPY": 59.825809474753356
@@ -21,14 +21,14 @@
   "stocks": 1.9088109693431914,
   "bonds": 0.0
  },
- "last_date": "2026-12-02",
+ "last_date": "2026-12-03",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 6.0,
   "spread_slippage": 46.60763468713393,
   "regulatory": 0.21785796291094608
  },
- "fund_costs": 449.05713348720514,
+ "fund_costs": 471.7200702630981,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -117,6 +117,10 @@
   {
    "date": "2026-12-02",
    "equity": 94746.11
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 94783.98
   }
  ],
  "trades": [
@@ -206,25 +210,25 @@
   }
  ],
  "prices": {
-  "XLB": 51.56,
-  "XLC": 110.57,
-  "XLE": 63.64,
-  "XLF": 57.21,
-  "XLI": 170.88,
-  "XLK": 164.07,
-  "XLP": 91.67,
-  "XLRE": 43.79,
-  "XLU": 44.5,
-  "XLV": 183.84,
-  "XLY": 121.36,
-  "MTUM": 66.35,
-  "VTV": 225.14,
-  "IEF": 90.41,
-  "SPY": 738.86,
-  "UPRO": 127.65,
-  "EFA": 101.86,
-  "LQD": 102.91,
-  "GLD": 335.41,
-  "IBIT": 33.72
+  "XLB": 52.2,
+  "XLC": 108.63,
+  "XLE": 62.83,
+  "XLF": 56.6,
+  "XLI": 172.3,
+  "XLK": 167.09,
+  "XLP": 91.7,
+  "XLRE": 43.89,
+  "XLU": 44.65,
+  "XLV": 182.52,
+  "XLY": 120.77,
+  "MTUM": 67.9,
+  "VTV": 225.45,
+  "IEF": 90.39,
+  "SPY": 739.18,
+  "UPRO": 127.7,
+  "EFA": 102.01,
+  "LQD": 102.97,
+  "GLD": 342.82,
+  "IBIT": 29.67
  }
 }

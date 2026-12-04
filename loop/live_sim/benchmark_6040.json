@@ -4,7 +4,7 @@
  "description": "60% SPY, 40% IEF, rebalanced monthly.",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -36.177764127391896,
+ "cash": -36.18454028003798,
  "holdings": {
   "IEF": 421.05263157894734,
   "SPY": 78.70214909335124
@@ -21,14 +21,14 @@
   "stocks": 0.6,
   "bonds": 0.4
  },
- "last_date": "2026-12-02",
+ "last_date": "2026-12-03",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 2.0,
   "spread_slippage": 34.0,
   "regulatory": 0.0
  },
- "fund_costs": 12.39763481990487,
+ "fund_costs": 12.854494444768704,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -141,6 +141,10 @@
   {
    "date": "2026-12-02",
    "equity": 98306.94
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 98304.38
   }
  ],
  "trades": [
@@ -174,10 +178,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.039,
-  "SPY": 741.1068,
+  "IEF": 94.9863,
+  "SPY": 741.3565,
   "SSO": NaN,
-  "UPRO": 88.6296,
-  "UST": 44.7605
+  "UPRO": 88.6838,
+  "UST": 44.7013
  }
 }

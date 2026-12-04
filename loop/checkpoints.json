@@ -529,5 +529,16 @@
    "Leamer (2007) 'Housing IS the Business Cycle', NBER Working Paper 13428 / Jackson Hole symposium",
    "Green (2021) 'Is Housing Still the Business Cycle?', CityU GRU working paper 2021-024"
   ]
+ },
+ {
+  "checkpoint": 54,
+  "date": "2026-12-04",
+  "iteration": 26,
+  "finding": "Exp 62 (world trend breadth with the champion's unemployment gate; weak world = fewer than half of 12 non-US OECD share-price indices above their 10-month average, 1957+; 2 variants; all costs). Eras 1880-1929/1930-56/1957-90/1991-2026 at +0.5% financing: champion 15.4/15.0/13.9/22.4%; exit needs unemployment AND world downtrend 15.4/15.0/13.3/21.9%; exit on unemployment OR world downtrend 15.4/15.0/13.1/21.9%. At +1.5%: worst era 12.8 vs 12.1 vs 12.0%. World weak 31% of months, unemployment 37%, agreement 64%. Walk-forward over these 4 strategies 1957+: 17.9%.",
+  "decision": "Rejected: both lower the worst era (-0.6 / -0.8 points) and fail beats_everywhere. Fewer exits (AND) holds 3x through US-led bears; more exits (OR) adds whipsaw. The unemployment gate alone stays. Variants counted: 2.",
+  "sources": [
+   "Moskowitz, Ooi & Pedersen (2012) 'Time series momentum', JFE 104(2)",
+   "Faber (2007) 'A Quantitative Approach to Tactical Asset Allocation', Journal of Wealth Management"
+  ]
  }
 ]

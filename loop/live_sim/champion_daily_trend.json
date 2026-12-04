@@ -4,7 +4,7 @@
  "description": "Exp 58: equal thirds of the daily 200-day 3x trend rule (+-2% band), valuation-scaled leverage and recovery+. Best worst-era result on daily CRSP 1930-2026 (15.6%) and smaller drawdowns, but lower growth since 1991 (19.8% vs 21.2%) and untested before 1930. Added 2026-11-21.",
  "start": "2026-11-20",
  "start_equity": 100000.0,
- "cash": 388.5616269915575,
+ "cash": 388.6245369692609,
  "holdings": {
   "SPY": 143.88918327982898
  },
@@ -19,14 +19,14 @@
   "stocks": 1.0092747045717807,
   "bonds": 0.0
  },
- "last_date": "2026-12-02",
+ "last_date": "2026-12-03",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 29.8743,
   "regulatory": 0.0
  },
- "fund_costs": 2.756810833979972,
+ "fund_costs": 3.156835273041666,
  "equity_history": [
   {
    "date": "2026-11-20",
@@ -59,6 +59,10 @@
   {
    "date": "2026-12-02",
    "equity": 107025.82
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 107061.81
   }
  ],
  "trades": [
@@ -78,10 +82,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.039,
-  "SPY": 741.1068,
+  "IEF": 94.9863,
+  "SPY": 741.3565,
   "SSO": NaN,
-  "UPRO": 88.6296,
-  "UST": 44.7605
+  "UPRO": 88.6838,
+  "UST": 44.7013
  }
 }

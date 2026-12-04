@@ -820,9 +820,44 @@ def iteration_25():
     ]
 
 
+GLOBAL_CC = ["DE", "GB", "FR", "IT", "CA", "AU", "NL", "CH", "SE", "ES", "KR", "JP"]
+
+
+def world_trend_weak():
+    """Exp 62: global trend breadth (Moskowitz-Ooi-Pedersen 2012; Faber 2007's 10-month rule per
+    market): weak = fewer than half of the 12 non-US markets of Exp 20 (OECD share-price indices,
+    FRED SPASTT01<cc>M661N) above their own 10-month average. A month counts only once >= 6 markets
+    have data (1960s+); before that NaN (MacroGatedTrend's caller decides the fallback)."""
+    above = {}
+    for cc in GLOBAL_CC:
+        x = at.data.load_fred(f"SPASTT01{cc}M661N")
+        x.index = x.index.to_period("M").to_timestamp()
+        above[cc] = (x > x.rolling(10).mean()).where(x.rolling(10).count() == 10)
+    a = pd.DataFrame(above)
+    share = a.mean(axis=1)[a.count(axis=1) >= 6]
+    return share < 0.5
+
+
+def iteration_26():
+    """Checkpoint 54 (Exp 62): world trend breadth combined with the champion's unemployment gate.
+    AND = exit only if unemployment is rising and most of the world is in a downtrend too (fewer
+    false exits); OR = exit if either warns (faster exits). Before world data: unemployment alone.
+    2 variants."""
+    u = unemployment_rising()
+    w = world_trend_weak().reindex(u.index)
+    both = (u & w.fillna(True).astype(bool))
+    either = (u | w.fillna(False).astype(bool))
+    return [
+        Candidate("ensemble, trend exit needs rising unemployment AND a world downtrend", "ensemble",
+                  lambda: ensemble_trend_sleeve(MacroGatedTrend(both))),
+        Candidate("ensemble, trend exit on rising unemployment OR a world downtrend", "ensemble",
+                  lambda: ensemble_trend_sleeve(MacroGatedTrend(either))),
+    ]
+
+
 ITERATIONS = {1: iteration_1, 2: iteration_2, 3: iteration_3, 4: iteration_4, 5: iteration_5,
               6: iteration_6, 7: iteration_7, 8: iteration_8, 9: iteration_9, 10: iteration_10,
-              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25}
+              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26}
 
 
 def run(iters, financings=(0.005, 0.015)):

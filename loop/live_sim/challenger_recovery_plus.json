@@ -4,7 +4,7 @@
  "description": "2x S&P while above its 10-month average or up over 12 months, 3x after >15% falls; 2x Treasuries otherwise.",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -3.7496621581909753,
+ "cash": -3.750364475865049,
  "holdings": {
   "UPRO": 523.6002044643053,
   "SPY": 62.70204433983248
@@ -21,14 +21,14 @@
   "stocks": 2.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-02",
+ "last_date": "2026-12-03",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 41.68905355367772,
   "regulatory": 0.05990641834892912
  },
- "fund_costs": 504.034348648691,
+ "fund_costs": 523.2801174695369,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -141,6 +141,10 @@
   {
    "date": "2026-12-02",
    "equity": 92871.66
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 92915.66
   }
  ],
  "trades": [
@@ -202,10 +206,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.039,
-  "SPY": 741.1068,
+  "IEF": 94.9863,
+  "SPY": 741.3565,
   "SSO": NaN,
-  "UPRO": 88.6296,
-  "UST": 44.7605
+  "UPRO": 88.6838,
+  "UST": 44.7013
  }
 }
