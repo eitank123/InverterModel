@@ -931,3 +931,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
   Worst era 14.8% / 14.9% vs 13.9% (real-time vintages 15.0% / 15.2% vs 14.2%); both pass
   beats_everywhere at both financing levels. Abroad: growth about neutral, deeper drawdowns in 10 of
   11 markets; US worst year -39.5% vs -34.3%. PROMOTED (all three gated); new account champion_all_gated.
+* Exp 67 (2026-12-04): fixed 50/50 of the all-gated champion and the ungated ensemble. US worst era
+  14.1% vs 14.9% (not promoted); abroad the worst market grows 9.1% vs 5.9% and drawdowns are shallower
+  in 9 of 11. Watch list as the out-of-sample hedge.

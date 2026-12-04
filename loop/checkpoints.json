@@ -585,5 +585,15 @@
    "Philadelphia Fed Real-Time Data Set, RUC vintages",
    "Bouchaud et al. / Hurst, Ooi & Pedersen (2017) on trend exits in non-recession bear markets (whipsaw cost)"
   ]
+ },
+ {
+  "checkpoint": 59,
+  "date": "2026-12-04",
+  "iteration": 30,
+  "finding": "Exp 67 (fixed 50/50 of the new all-gated champion and the original ungated ensemble; DeMiguel, Garlappi & Uppal 2009 on 1/N under model uncertainty; 1 variant; all costs). US eras 1880-1929/1930-56/1957-90/1991-2026 at +0.5%: champion 15.4/15.9/14.9/23.7% (worst 14.9%); hedge 15.4/15.3/14.1/22.5% (14.1%); at +1.5% 13.6 vs 13.0%. 11 other markets (Exp 52 setup): median growth all-gated 11.2%, ungated 10.9%, hedge 10.9%; worst market's growth 5.9% (Korea) vs 8.8% vs 9.1%; the hedge has shallower drawdowns than all-gated in 9 of 11 (Germany -78% vs -89%, Netherlands -69% vs -87%, Japan -79% vs -86%). Walk-forward over the 3 US ensembles 1957+: 19.4%.",
+  "decision": "Not promoted: fails beats_everywhere in the US (-0.8 points worst era). Watch list as the out-of-sample hedge: it gives up about 0.3 points of median growth abroad but lifts the worst market from 5.9% to 9.1% and cuts most drawdowns. No new play-money account: it is the average of two running accounts (champion_all_gated and champion_ensemble), so its live record can be read off them. Champion unchanged. Variants counted: 1.",
+  "sources": [
+   "DeMiguel, Garlappi & Uppal (2009) 'Optimal Versus Naive Diversification: How Inefficient is the 1/N Portfolio Strategy?', Review of Financial Studies 22(5)"
+  ]
  }
 ]

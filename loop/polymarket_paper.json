@@ -634,17 +634,27 @@
    "shares": 645.1613,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7567634",
+   "question": "Temuco: Nicolas Kicker vs Matias Soto",
+   "end": "2026-12-11T19:30:00Z",
+   "placed": "2026-12-04T20:36:26.031639+00:00",
+   "price": 0.235,
+   "shares": 425.5319,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 54,
-  "open": 7,
+  "bets": 55,
+  "open": 8,
   "settled": 47,
   "won": 6,
   "staked_settled": 4700.0,
   "pnl": -2380.28,
   "return_per_bet": -0.5064,
   "avg_price_settled": 0.2288,
-  "updated": "2026-12-04T17:24:09.597058+00:00"
+  "updated": "2026-12-04T20:36:26.031639+00:00"
  }
 }
