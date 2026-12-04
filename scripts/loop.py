@@ -855,9 +855,17 @@ def iteration_26():
     ]
 
 
+def iteration_27():
+    """Checkpoint 56 (Exp 64): Sell in May on the current champion - half its leverage May-October
+    (Bouman & Jacobsen 2002; Jacobsen & Zhang 2018 'The Halloween Indicator: Everywhere and All the
+    Time', 300 years of UK data). A calendar rule known in advance. 1 variant."""
+    return [Candidate("champion, half leverage May-October", "ensemble",
+                      lambda: SeasonalLeverage(ensemble_unemployment(), 1.0, 0.5))]
+
+
 ITERATIONS = {1: iteration_1, 2: iteration_2, 3: iteration_3, 4: iteration_4, 5: iteration_5,
               6: iteration_6, 7: iteration_7, 8: iteration_8, 9: iteration_9, 10: iteration_10,
-              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26}
+              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27}
 
 
 def run(iters, financings=(0.005, 0.015)):

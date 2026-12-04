@@ -921,3 +921,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
   21.9% vs 22.4%. Rejected.
 * Exp 63 (2026-12-04): golden cross (50/200) and 12-month momentum checked daily as the daily trend
   sleeve's rule. Ensemble worst era 12.5% / 13.9% vs 15.6% for the 200-day band. Rejected.
+* Exp 64 (2026-12-04): Sell in May on the champion (half leverage May-October). Worst era 10.8% vs
+  13.9% (1880-1929), 1991-2026 18.4% vs 22.4%; drawdown -44% vs -53%. Summers are weaker but still
+  positive at 3x. Rejected.

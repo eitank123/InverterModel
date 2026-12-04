@@ -485,7 +485,9 @@
    "price": 0.195,
    "shares": 512.8205,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-04T08:36:32.564131+00:00"
   },
   {
    "id": "6440141",
@@ -495,7 +497,9 @@
    "price": 0.251,
    "shares": 398.4064,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-04T08:36:32.564131+00:00"
   },
   {
    "id": "7150681",
@@ -620,17 +624,27 @@
    "status": "won",
    "payout": 350.88,
    "settled": "2026-12-02T20:36:31.702347+00:00"
+  },
+  {
+   "id": "6364436",
+   "question": "Government shutdown by December 12?",
+   "end": "2026-12-13T04:59:00Z",
+   "placed": "2026-12-04T08:36:32.564131+00:00",
+   "price": 0.155,
+   "shares": 645.1613,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 53,
-  "open": 8,
-  "settled": 45,
+  "bets": 54,
+  "open": 7,
+  "settled": 47,
   "won": 6,
-  "staked_settled": 4500.0,
-  "pnl": -2180.28,
-  "return_per_bet": -0.4845,
-  "avg_price_settled": 0.229,
-  "updated": "2026-12-04T04:36:19.960964+00:00"
+  "staked_settled": 4700.0,
+  "pnl": -2380.28,
+  "return_per_bet": -0.5064,
+  "avg_price_settled": 0.2288,
+  "updated": "2026-12-04T08:36:32.564131+00:00"
  }
 }

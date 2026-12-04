@@ -551,5 +551,16 @@
    "Brock, Lakonishok & LeBaron (1992) 'Simple technical trading rules and the stochastic properties of stock returns', Journal of Finance 47(5)",
    "Moskowitz, Ooi & Pedersen (2012) 'Time series momentum', JFE 104(2)"
   ]
+ },
+ {
+  "checkpoint": 56,
+  "date": "2026-12-04",
+  "iteration": 27,
+  "finding": "Exp 64 (Sell in May on the current champion: half its leverage May-October; Bouman & Jacobsen 2002, Jacobsen & Zhang 2018; 1 variant; all costs). Eras 1880-1929/1930-56/1957-90/1991-2026 at +0.5% financing: champion 15.4/15.0/13.9/22.4% (worst 13.9%); Sell in May 10.8/14.1/14.4/18.4% (worst 10.8%). At +1.5%: 12.8% vs 10.2%. It cuts the drawdown since 1959 from -53% to -44% and the worst crash day from -47% to -28%, and adds 0.5 points in 1957-90. The champion's May-October months still average +1.32% a month (Nov-Apr +1.71%). Walk-forward over the 2, 1957+: 18.2%.",
+  "decision": "Rejected: the summer is weaker but still clearly positive at 3x, so halving its leverage loses 4.6 points in 1880-1929 and 4.0 in 1991-2026. The smaller drawdown is bought with growth, against the objective. The live seasonal_3x account keeps tracking the idea. Champion unchanged. Variants counted: 1.",
+  "sources": [
+   "Bouman & Jacobsen (2002) 'The Halloween Indicator, Sell in May and Go Away: Another Puzzle', American Economic Review 92(5)",
+   "Jacobsen & Zhang (2018) 'The Halloween Indicator: Everywhere and All the Time', SSRN 2154873"
+  ]
  }
 ]
