@@ -562,5 +562,16 @@
    "Bouman & Jacobsen (2002) 'The Halloween Indicator, Sell in May and Go Away: Another Puzzle', American Economic Review 92(5)",
    "Jacobsen & Zhang (2018) 'The Halloween Indicator: Everywhere and All the Time', SSRN 2154873"
   ]
+ },
+ {
+  "checkpoint": 57,
+  "date": "2026-12-04",
+  "iteration": 28,
+  "finding": "Exp 65 (a 4th, independent sleeve: trend-following Treasuries at 2x / 3x, equal quarters with the champion's gated trend, valuation and recovery+ sleeves; Hurst, Ooi & Pedersen 2017; 2 variants; all costs). Eras 1880-1929/1930-56/1957-90/1991-2026 at +0.5% financing: champion 15.4/15.0/13.9/22.4% (worst 13.9%); +bonds 2x 13.4/13.4/12.0/18.6% (12.0%); +bonds 3x 13.7/13.7/11.7/18.9% (11.7%). At +1.5%: 12.8 vs 11.0 vs 10.5%. Drawdown since 1959 -42% vs -53%. The bond-trend sleeve's monthly correlation with the champion is 0.03. Walk-forward over the 3, 1957+: 18.2%.",
+  "decision": "Rejected: the bond sleeve is nearly uncorrelated, but levered Treasuries earn far less than the stock sleeves after financing, so swapping a quarter of the money into it costs 2-4 points a year in every era. Diversification lowers the drawdown, but the objective is growth. Champion unchanged. Variants counted: 2.",
+  "sources": [
+   "Hurst, Ooi & Pedersen (2017) 'A Century of Evidence on Trend-Following Investing', Journal of Portfolio Management 44(1)",
+   "Moskowitz, Ooi & Pedersen (2012) 'Time series momentum', JFE 104(2)"
+  ]
  }
 ]

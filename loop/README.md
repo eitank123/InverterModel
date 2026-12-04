@@ -54,7 +54,7 @@ The strategy will trade data nobody has seen, so it must not be fitted to partic
 ## Directions explored so far
 Leverage on trend-filtered portfolios · stock/bond mixes · Gayed-Bilello levered S&P ·
 volatility targeting · trend-strength leverage · valuation-scaled Kelly · leveraged bonds ·
-≤2× deployable variants · drawdown brake · levered dual momentum · Sell-in-May seasonality (watch list; on the champion Exp 64: rejected, worst era 10.8%) ·
+≤2× deployable variants · drawdown brake · levered dual momentum · Sell-in-May seasonality (watch list; on the champion Exp 64: rejected, worst era 10.8%) · 4th sleeve of trend-following Treasuries 2x/3x (Exp 65: rejected, worst era 12.0%/11.7%; correlation 0.03 but low return) ·
 recovery leverage · exit signals (SMA10 / 12-month momentum / either / both) · bonds as the risk-off asset ·
 bond-trend gate · equal-weight ensembles · growth-trend timing (earnings) · multi-horizon (1/3/12-month) trend · daily 200-day exits (Exp 18, one era only; live account) · Japan out-of-sample test (Exp 19) · 12-market test (Exp 20) · global 13-market trend sleeve (Exp 21) · leverage frontier across 13 markets (Exp 22) · country momentum rotation (Exp 23) · risk-parity sleeve weights, 4th variance-managed sleeve (round 10) · synthetic no-trend world (Exp 24) · whipsaw monitor (weekly report) · tax-aware rebalancing bands (Exp 25) · 'either' signal on the trend sleeve (round 11).
 

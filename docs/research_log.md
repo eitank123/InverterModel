@@ -924,3 +924,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 64 (2026-12-04): Sell in May on the champion (half leverage May-October). Worst era 10.8% vs
   13.9% (1880-1929), 1991-2026 18.4% vs 22.4%; drawdown -44% vs -53%. Summers are weaker but still
   positive at 3x. Rejected.
+* Exp 65 (2026-12-04): a 4th equal sleeve of trend-following Treasuries at 2x / 3x. Uncorrelated
+  (0.03) and the drawdown falls (-42% vs -53%), but growth drops 2-4 points in every era (worst era
+  12.0% / 11.7% vs 13.9%). Rejected.

@@ -863,9 +863,32 @@ def iteration_27():
                       lambda: SeasonalLeverage(ensemble_unemployment(), 1.0, 0.5))]
 
 
+class BondTrend(at.PortfolioStrategy):
+    """Exp 65: Treasuries at ``lev`` while the bond total-return index is above its 10-month average,
+    cash otherwise - trend-following in bonds (Moskowitz, Ooi & Pedersen 2012; Hurst, Ooi & Pedersen
+    2017 'A Century of Evidence on Trend-Following Investing'). Financed at cash + spread like the rest."""
+
+    def __init__(self, lev):
+        self.lev = lev
+
+    def weights(self, prices):
+        on = SMA10.positions(prices["bonds"]).astype(bool)
+        return pd.DataFrame({"stocks": 0.0, "bonds": np.where(on, self.lev, 0.0)}, index=prices.index)
+
+
+def iteration_28():
+    """Checkpoint 57 (Exp 65): a 4th, independent sleeve - trend-following Treasuries - in equal
+    quarters with the champion's three sleeves. 2 variants (bond sleeve at 2x and 3x)."""
+    def four(lev):
+        return at.Blend({MacroGatedTrend(unemployment_rising()): 0.25, CappedValuationLeverage(1.0, 2.0, 0.5, 3.0): 0.25,
+                         at.RecoveryLeverage(2.0, 3.0, 0.15, signal="either", off_lev=2.0): 0.25, BondTrend(lev): 0.25})
+    return [Candidate("champion + 4th sleeve: trending Treasuries 2x", "ensemble", lambda: four(2.0)),
+            Candidate("champion + 4th sleeve: trending Treasuries 3x", "ensemble", lambda: four(3.0))]
+
+
 ITERATIONS = {1: iteration_1, 2: iteration_2, 3: iteration_3, 4: iteration_4, 5: iteration_5,
               6: iteration_6, 7: iteration_7, 8: iteration_8, 9: iteration_9, 10: iteration_10,
-              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27}
+              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27, 28: iteration_28}
 
 
 def run(iters, financings=(0.005, 0.015)):
