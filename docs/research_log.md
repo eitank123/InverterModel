@@ -938,3 +938,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
   previous champion (confirmed), but 2022 -43%. Hybrid with the daily 200-day trend sleeve and gated
   valuation/recovery: worst era 16.9%, drawdown -58% vs -67%, but 1991-2026 21.2% vs 22.1%; fails the
   strict rule like Exp 58. New account hybrid_daily_gated.
+* Exp 69 (2026-12-05): the all-gated champion with NBER unemployment gating every sleeve from 1930:
+  1930-47 5.0% vs 3.1%/yr for the trend-only gate, 1930-56 16.9%; worst year 1937 -57% vs -49%.
+  The promotion holds on independent pre-1948 data.

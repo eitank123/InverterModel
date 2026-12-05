@@ -606,5 +606,15 @@
    "Gayed & Bilello (2016) 'Leverage for the Long Run', Dow Award paper",
    "Philosophical Economics (2016) 'Growth and Trend'"
   ]
+ },
+ {
+  "checkpoint": 61,
+  "date": "2026-12-05",
+  "iteration": null,
+  "finding": "Exp 69 (check of the checkpoint-58 champion with the NBER unemployment series of Exp 48 gating every sleeve from 1930; 0 variants). Eras 1880-1929/1930-56/(1930-47)/1957-90/1991-2026: previous champion with the NBER trend gate 15.4/15.5/(3.1)/13.9/22.4%; champion with the gate from 1948 15.4/15.9/(1.9)/14.9/23.7%; champion with the NBER gate from 1930 15.4/16.9/(5.0)/14.9/23.7%, beats the NBER trend-only version everywhere. Max drawdown 1930-47 -85% for all (the 1929-32 crash). Worst year 1930-47: -57% (1937) vs -49% (1937) for trend-only.",
+  "decision": "The gate on every sleeve also helps over 1930-47 on independent (pre-FRED) unemployment data: +1.9 points a year vs gating the trend sleeve only. The cost is a deeper 1937 (-57% vs -49%): a recession that started while the gate still read 'healthy'. Champion unchanged (the live rule uses UNRATE, 1948+); evidence for it strengthened. Variants counted: 0.",
+  "sources": [
+   "NBER Macrohistory Database, series 08292 (unemployment 1929-1946)"
+  ]
  }
 ]
