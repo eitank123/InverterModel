@@ -4,7 +4,7 @@
  "description": "The original research rule: 60/40, each asset held only above its 10-month average.",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": 40157.38569549892,
+ "cash": 40163.88736746867,
  "holdings": {
   "SPY": 78.70214909335124
  },
@@ -18,14 +18,14 @@
   "stocks": 0.6,
   "bonds": 0.0
  },
- "last_date": "2026-12-03",
+ "last_date": "2026-12-04",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 18.0,
   "regulatory": 0.0
  },
- "fund_costs": 6.157868679275393,
+ "fund_costs": 6.373435403425103,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -142,6 +142,10 @@
   {
    "date": "2026-12-03",
    "equity": 98503.74
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 97648.35
   }
  ],
  "trades": [
@@ -161,10 +165,10 @@
   }
  ],
  "prices": {
-  "IEF": 94.9863,
-  "SPY": 741.3565,
+  "IEF": 94.9336,
+  "SPY": 730.4052,
   "SSO": NaN,
-  "UPRO": 88.6838,
-  "UST": 44.7013
+  "UPRO": 84.7166,
+  "UST": 44.6422
  }
 }

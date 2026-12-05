@@ -934,3 +934,7 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 67 (2026-12-04): fixed 50/50 of the all-gated champion and the ungated ensemble. US worst era
   14.1% vs 14.9% (not promoted); abroad the worst market grows 9.1% vs 5.9% and drawdowns are shallower
   in 9 of 11. Watch list as the out-of-sample hedge.
+* Exp 68 (2026-12-05): the new champion on daily CRSP 1930-2026: worst era 15.5% vs 14.2% for the
+  previous champion (confirmed), but 2022 -43%. Hybrid with the daily 200-day trend sleeve and gated
+  valuation/recovery: worst era 16.9%, drawdown -58% vs -67%, but 1991-2026 21.2% vs 22.1%; fails the
+  strict rule like Exp 58. New account hybrid_daily_gated.

@@ -4,7 +4,7 @@
  "description": "Exp 46 (checkpoint 38): the champion's three sleeves, but the 3x trend sleeve obeys its 10-month exit only while US unemployment is above its 12-month average (growth-trend timing, Philosophical Economics 2016). Worst era 13.9% vs 13.1%, passes beats_everywhere; 1880-1947 untested (no data). Added 2026-11-18.",
  "start": "2026-11-17",
  "start_equity": 100000.0,
- "cash": -42.04386067835047,
+ "cash": -42.05173556019181,
  "holdings": {
   "UPRO": 566.9795872140387,
   "SPY": 68.3420714220343
@@ -21,14 +21,14 @@
   "stocks": 2.0092747045717805,
   "bonds": 0.0
  },
- "last_date": "2026-12-03",
+ "last_date": "2026-12-04",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 2.0,
   "spread_slippage": 39.9581,
   "regulatory": 0.0
  },
- "fund_costs": 215.61582215671933,
+ "fund_costs": 235.53067015855456,
  "equity_history": [
   {
    "date": "2026-11-17",
@@ -77,6 +77,10 @@
   {
    "date": "2026-12-03",
    "equity": 100905.68
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 97907.91
   }
  ],
  "trades": [
@@ -110,10 +114,10 @@
   }
  ],
  "prices": {
-  "IEF": 94.9863,
-  "SPY": 741.3565,
+  "IEF": 94.9336,
+  "SPY": 730.4052,
   "SSO": NaN,
-  "UPRO": 88.6838,
-  "UST": 44.7013
+  "UPRO": 84.7166,
+  "UST": 44.6422
  }
 }

@@ -595,5 +595,16 @@
   "sources": [
    "DeMiguel, Garlappi & Uppal (2009) 'Optimal Versus Naive Diversification: How Inefficient is the 1/N Portfolio Strategy?', Review of Financial Studies 22(5)"
   ]
+ },
+ {
+  "checkpoint": 60,
+  "date": "2026-12-05",
+  "iteration": null,
+  "finding": "Exp 68 (the checkpoint-58 champion on DAILY CRSP 1930-2026 as in Exp 58 part 2, plus one hybrid: daily 200-day trend sleeve with the gated valuation and recovery+ sleeves; 1 variant; all costs). Eras 1930-56/1957-90/1991-2026 at +0.5%: previous champion 14.2/14.6/21.2% (DD since 1940 -67%, worst year -56%, 2022 -33%); daily-trend challenger 15.6/16.1/19.8% (-58%, -45%, -24%); NEW champion 15.5/16.3/22.1% (-67%, -56%, 2022 -43%); hybrid 16.9/18.1/21.2% (-58%, -45%, -32%). At +1.5% worst era 13.0/14.5/14.2/15.7%. Walk-forward over the 4, 1957+: 19.7%. Also: the November jobs report (4 Dec) put UNRATE at 4.0% vs a 12-month average of 4.23%, so the gate stays healthy.",
+  "decision": "The daily data confirm the new champion over the previous one (worst era 15.5% vs 14.2%), but it is the worst of the four in 2022 (-43%). The hybrid has the best worst era and the smallest drawdowns on daily data, but trails the champion in 1991-2026 (21.2% vs 22.1%) and cannot be tested before 1930, so it fails the strict rule like Exp 58. New play-money account hybrid_daily_gated (from 4 Dec); champion unchanged. Variants counted: 1.",
+  "sources": [
+   "Gayed & Bilello (2016) 'Leverage for the Long Run', Dow Award paper",
+   "Philosophical Economics (2016) 'Growth and Trend'"
+  ]
  }
 ]

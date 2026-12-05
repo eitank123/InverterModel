@@ -16,7 +16,7 @@ _Last updated: 2026-11-03 (Exp 26-31: sectors, news, neural nets, combinations)_
 > beats_everywhere at both financing levels. Caveats: no gate before 1948 (1880–1929 unchanged); worst year
 > −39.5% vs −34.3%; last 5 years on real ETFs $207.2k vs $212.9k; abroad growth about neutral with deeper
 > drawdowns in 10 of 11 markets (Germany −89%). Walk-forward over the 20 ensemble variants of iterations
-> 17–29: 18.8%/yr 1957–2026, 13.8% in 1957–1990. New play-money account `champion_all_gated`.
+> 17–29: 18.8%/yr 1957–2026, 13.8% in 1957–1990. New play-money account `champion_all_gated`. On daily CRSP 1930–2026 (Exp 68) it beats the previous champion (15.5% vs 14.2% worst era) but loses most in 2022 (−43%); a hybrid with the daily 200-day trend sleeve runs as `hybrid_daily_gated` (worst era 16.9% on daily data, fails only 1991–2026).
 >
 > **Previous champion (checkpoint 38, 2026-11-18):** the same three sleeves, but the 3× trend sleeve obeys its
 > 10-month exit only while US unemployment is above its 12-month average (growth-trend timing,

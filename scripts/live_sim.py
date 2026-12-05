@@ -158,6 +158,35 @@ DAILY["champion_daily_trend"] = ("Champion with a DAILY trend sleeve (200-day ru
 ACCOUNTS["champion_daily_trend"] = DAILY["champion_daily_trend"]
 
 
+def hybrid_daily_gated():
+    """Exp 68 (checkpoint 60): the daily 200-day 3x trend sleeve (+-2% band) with the valuation and
+    recovery+ sleeves gated by unemployment, as in the checkpoint-58 champion. Daily CRSP 1930-2026:
+    worst era 16.9% vs 15.5% (all-gated champion) and 15.6% (champion_daily_trend); max drawdown since
+    1940 -58% vs -67%; but 1991-2026 21.2% vs 22.1%, untested before 1930. Added 2026-12-05."""
+    trend = daily_band_200(3.0, 0.02)
+    u = L.unemployment_rising()
+    val, rec = L.GatedValuationLeverage(u), L.GatedRecovery(u)
+
+    def fn(d):
+        _, t_exp, t_why = trend(d)
+        me = completed_month_ends(closes[:d], asof=d)
+        monthly = splice_monthly(history, me)
+        wv, wr = val.weights(monthly).iloc[-1], rec.weights(monthly).iloc[-1]
+        st = (t_exp["stocks"] + float(wv.get("stocks", 0)) + float(wr.get("stocks", 0))) / 3
+        bd = (float(wv.get("bonds", 0)) + float(wr.get("bonds", 0))) / 3
+        return etf_weights(st, bd), {"stocks": st, "bonds": bd}, \
+            f"{t_why}; with gated monthly sleeves to {me.index[-1]:%Y-%m}: stocks {st:.2f}x, bonds {bd:.2f}x"
+    return fn
+
+
+DAILY["hybrid_daily_gated"] = ("Hybrid: DAILY trend sleeve + unemployment-gated valuation and recovery",
+                               "Exp 68: equal thirds of the daily 200-day 3x trend rule (+-2% band) and the "
+                               "valuation and recovery+ sleeves gated by unemployment. Best worst era on daily "
+                               "CRSP 1930-2026 (16.9%), drawdown -58% vs -67%, but 1991-2026 21.2% vs 22.1% "
+                               "for the champion and untested before 1930. Added 2026-12-05.",
+                               hybrid_daily_gated())
+ACCOUNTS["hybrid_daily_gated"] = DAILY["hybrid_daily_gated"]
+
 def news_tone_overlay(lev=2.0, low=1.0, z_cut=-1.0):
     """Exp 28: S&P at ``lev``, cut to ``low`` while the 5-day average tone of 'stock market' news
     (GDELT) is more than 1 standard deviation below its trailing 250-day mean (Tetlock 2007).

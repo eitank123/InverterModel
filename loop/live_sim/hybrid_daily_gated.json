@@ -1,0 +1,59 @@
+{
+ "key": "hybrid_daily_gated",
+ "name": "Hybrid: DAILY trend sleeve + unemployment-gated valuation and recovery",
+ "description": "Exp 68: equal thirds of the daily 200-day 3x trend rule (+-2% band) and the valuation and recovery+ sleeves gated by unemployment. Best worst era on daily CRSP 1930-2026 (16.9%), drawdown -58% vs -67%, but 1991-2026 21.2% vs 22.1% for the champion and untested before 1930. Added 2026-12-05.",
+ "start": "2026-12-04",
+ "start_equity": 100000.0,
+ "cash": 432.8391100000008,
+ "holdings": {
+  "SPY": 136.27545172556512
+ },
+ "basis": {
+  "SPY": 99567.16089
+ },
+ "targets": {
+  "UPRO": 0.004637,
+  "SPY": 0.995363
+ },
+ "exposure": {
+  "stocks": 1.0092747045717807,
+  "bonds": 0.0
+ },
+ "last_date": "2026-12-04",
+ "last_signal_month": "2026-12",
+ "fees": {
+  "commission": 1.0,
+  "spread_slippage": 29.86089,
+  "regulatory": 0.0
+ },
+ "fund_costs": 0.0,
+ "equity_history": [
+  {
+   "date": "2026-12-04",
+   "equity": 99969.14
+  }
+ ],
+ "trades": [
+  {
+   "date": "2026-12-04",
+   "symbol": "SPY",
+   "side": "buy",
+   "shares": 136.2755,
+   "price": 730.4052,
+   "amount": 99536.3,
+   "commission": 1.0,
+   "spread_slippage": 29.86,
+   "regulatory_fees": 0.0,
+   "realized_pl": 0.0,
+   "reason": "S&P -1.0% vs 200-day average: out; with gated monthly sleeves to 2026-11: stocks 1.01x, bonds 0.00x",
+   "qty": 136.2755
+  }
+ ],
+ "prices": {
+  "IEF": 94.9336,
+  "SPY": 730.4052,
+  "SSO": NaN,
+  "UPRO": 84.7166,
+  "UST": 44.6422
+ }
+}
