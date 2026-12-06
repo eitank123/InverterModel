@@ -666,17 +666,27 @@
    "shares": 641.0256,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "6684994",
+   "question": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+   "end": "2026-12-15T04:59:00Z",
+   "placed": "2026-12-06T12:38:20.224523+00:00",
+   "price": 0.164,
+   "shares": 609.7561,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 57,
-  "open": 9,
+  "bets": 58,
+  "open": 10,
   "settled": 48,
   "won": 7,
   "staked_settled": 4800.0,
   "pnl": -2054.75,
   "return_per_bet": -0.4281,
   "avg_price_settled": 0.2289,
-  "updated": "2026-12-06T08:35:51.921237+00:00"
+  "updated": "2026-12-06T12:38:20.224523+00:00"
  }
 }
