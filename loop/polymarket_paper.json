@@ -646,17 +646,37 @@
    "status": "won",
    "payout": 425.53,
    "settled": "2026-12-05T00:36:13.708491+00:00"
+  },
+  {
+   "id": "6684984",
+   "question": "Will FURIA Win the PGL Major Singapore 2026?",
+   "end": "2026-12-15T04:59:00Z",
+   "placed": "2026-12-06T08:35:51.921237+00:00",
+   "price": 0.275,
+   "shares": 363.6364,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "6684992",
+   "question": "Will FUT Win the PGL Major Singapore 2026?",
+   "end": "2026-12-15T04:59:00Z",
+   "placed": "2026-12-06T08:35:51.921237+00:00",
+   "price": 0.156,
+   "shares": 641.0256,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 55,
-  "open": 7,
+  "bets": 57,
+  "open": 9,
   "settled": 48,
   "won": 7,
   "staked_settled": 4800.0,
   "pnl": -2054.75,
   "return_per_bet": -0.4281,
   "avg_price_settled": 0.2289,
-  "updated": "2026-12-06T04:36:27.656569+00:00"
+  "updated": "2026-12-06T08:35:51.921237+00:00"
  }
 }
