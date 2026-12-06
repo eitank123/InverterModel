@@ -943,3 +943,6 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
   The promotion holds on independent pre-1948 data.
 * Exp 70 (2026-12-06): a payroll gate (PAYEMS below its 12-month average) 50/50 with the unemployment
   gate. Worst era 13.1% vs 14.9%, drawdown -63% vs -54%: payrolls turn down too late. Rejected.
+* Exp 71 (2026-12-06): a -30% deep-bear guard on the all-gated champion. Abroad median growth 10.8%
+  vs 11.2%, drawdowns no better (Japan -90%); in the US it fires 1% of months and changes nothing.
+  Rejected; the 50/50 hedge (Exp 67) remains the only drawdown fix abroad.

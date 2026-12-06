@@ -626,5 +626,15 @@
   "sources": [
    "Chen, Long et al. (2009) NBER Working Paper 15219 (labour-market variables and expected returns)"
   ]
+ },
+ {
+  "checkpoint": 63,
+  "date": "2026-12-06",
+  "iteration": null,
+  "finding": "Exp 71 (deep-bear guard on the all-gated champion: the gate also reads 'weak' while the market is >30% below its 12-month high; W49 idea; 1 variant; tested in 11 markets first, then the US). Abroad: median growth 10.8% vs 11.2% (gated) and 10.9% (ungated mix); worst market 6.0% vs 5.9% vs 8.8%; worst drawdown -90% vs -89% vs -89%; shallower drawdown than gated in 5 of 11, Japan worse (-90% vs -86%). US: fires in 1% of months since 1948; eras identical to the champion (15.4/15.9/14.9/23.7%, worst 14.9%).",
+  "decision": "Rejected: by the time a market is 30% down the damage is done, and re-arming the exit there adds whipsaw near the lows. The only rule that cut the gate's drawdowns abroad is the fixed 50/50 with the ungated ensemble (Exp 67, watch list). Champion unchanged. Variants counted: 1.",
+  "sources": [
+   "Exp 53 (-20% override, rejected); Exp 67 (50/50 hedge)"
+  ]
  }
 ]
