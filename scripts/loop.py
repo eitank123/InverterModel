@@ -928,9 +928,28 @@ def iteration_30():
                       lambda: at.Blend({ensemble_all_gated(): 0.5, ensemble(3.0): 0.5}))]
 
 
+def payrolls_falling():
+    """Exp 70: nonfarm payrolls (FRED PAYEMS, 1939+) below their 12-month average - the champion's
+    unemployment test applied to payrolls (Chen, Da & Priestley / Chen et al. NBER w15219: payroll growth
+    forecasts excess returns). Before the data: the unemployment gate."""
+    p = _monthly("PAYEMS")
+    w = (p < p.rolling(12).mean())[p.rolling(12).count() == 12]
+    u = unemployment_rising()
+    return w.combine_first(u).sort_index()
+
+
+def iteration_31():
+    """Checkpoint 62 (Exp 70): a second labour-market signal. Fixed 50/50 of the all-gated champion
+    with the unemployment gate and the same champion with a payroll gate. 1 variant."""
+    def gated(w):
+        return at.Blend({MacroGatedTrend(w): 1 / 3, GatedValuationLeverage(w): 1 / 3, GatedRecovery(w): 1 / 3})
+    return [Candidate("50/50 all-gated champion on unemployment and on payrolls", "ensemble",
+                      lambda: at.Blend({gated(unemployment_rising()): 0.5, gated(payrolls_falling()): 0.5}))]
+
+
 ITERATIONS = {1: iteration_1, 2: iteration_2, 3: iteration_3, 4: iteration_4, 5: iteration_5,
               6: iteration_6, 7: iteration_7, 8: iteration_8, 9: iteration_9, 10: iteration_10,
-              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27, 28: iteration_28, 29: iteration_29, 30: iteration_30}
+              11: iteration_11, 12: iteration_12, 13: iteration_13, 14: iteration_14, 15: iteration_15, 16: iteration_16, 17: iteration_17, 18: iteration_18, 19: iteration_19, 20: iteration_20, 21: iteration_21, 22: iteration_22, 23: iteration_23, 24: iteration_24, 25: iteration_25, 26: iteration_26, 27: iteration_27, 28: iteration_28, 29: iteration_29, 30: iteration_30, 31: iteration_31}
 
 
 def run(iters, financings=(0.005, 0.015)):

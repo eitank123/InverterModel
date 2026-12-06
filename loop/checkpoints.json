@@ -616,5 +616,15 @@
   "sources": [
    "NBER Macrohistory Database, series 08292 (unemployment 1929-1946)"
   ]
+ },
+ {
+  "checkpoint": 62,
+  "date": "2026-12-06",
+  "iteration": 31,
+  "finding": "Exp 70 (fixed 50/50 of the all-gated champion on the unemployment gate and on a payroll gate - PAYEMS below its 12-month average, 1940+; Chen et al. NBER w15219; 1 variant; all costs). Eras 1880-1929/1930-56/1957-90/1991-2026 at +0.5%: champion 15.4/15.9/14.9/23.7% (worst 14.9%); 50/50 15.4/17.9/13.1/24.1% (13.1%); at +1.5% 13.6 vs 11.7%. Drawdown since 1959 -63% vs -54%. Payrolls read 'weak' in 19% of months vs 37% for unemployment (agreement 80%). Walk-forward over the 2, 1957+: 18.2%.",
+  "decision": "Rejected: payrolls fall below their 12-month average only deep into recessions, so half the money stays levered through the start of bear markets (1957-90 -1.8 points, drawdown -63%). Champion unchanged. Variants counted: 1.",
+  "sources": [
+   "Chen, Long et al. (2009) NBER Working Paper 15219 (labour-market variables and expected returns)"
+  ]
  }
 ]

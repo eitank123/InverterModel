@@ -90,7 +90,7 @@ daily 200-day trend sleeve / crash guard (Exp 58: daily CRSP 1930-2026 worst era
 50/50 daily + monthly trend sleeve (Exp 59: worst era 15.1%, fails 1991-2026 by 0.6; no new account) ·
 golden cross 50/200 and daily-checked 12-month momentum instead of the 200-day band (Exp 63: rejected, ensemble worst era 12.5% / 13.9% vs 15.6%) ·
 daily 200-day trend sleeve + gated valuation/recovery (Exp 68: daily-data worst era 16.9% vs 15.5%, -58% vs -67% DD, but 1991-2026 21.2% vs 22.1%; new account hybrid_daily_gated) ·
-payroll growth (PAYEMS 1939+) 50/50 with the unemployment gate (Chen et al. NBER w15219; W49 idea) ·
+payroll gate (PAYEMS) 50/50 with the unemployment gate (Exp 70: rejected, worst era 13.1%, DD -63%; payrolls weaken too late) ·
 all-gated champion over 1930-47 with NBER unemployment on every sleeve (Exp 69: holds, 5.0% vs 3.1%/yr 1930-47; 1937 -57% vs -49%) ·
 deep-bear (-30%) guard for the all-gated champion, tested abroad first (W49) ·
 next: a pre-1930 daily index for the daily trend sleeve (Stooq Dow 1896+ blocked by the proxy here) ·

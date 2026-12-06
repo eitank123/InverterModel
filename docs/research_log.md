@@ -941,3 +941,5 @@ Setup: 1957–2026, full execution model, 25% capital-gains tax, sold at the end
 * Exp 69 (2026-12-05): the all-gated champion with NBER unemployment gating every sleeve from 1930:
   1930-47 5.0% vs 3.1%/yr for the trend-only gate, 1930-56 16.9%; worst year 1937 -57% vs -49%.
   The promotion holds on independent pre-1948 data.
+* Exp 70 (2026-12-06): a payroll gate (PAYEMS below its 12-month average) 50/50 with the unemployment
+  gate. Worst era 13.1% vs 14.9%, drawdown -63% vs -54%: payrolls turn down too late. Rejected.
