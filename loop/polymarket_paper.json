@@ -700,17 +700,27 @@
    "status": "won",
    "payout": 408.16,
    "settled": "2026-12-06T20:36:56.049004+00:00"
+  },
+  {
+   "id": "7634549",
+   "question": "Trnava 2: Nikolai Barsukov vs Dominik Recek",
+   "end": "2026-12-14T09:00:00Z",
+   "placed": "2026-12-07T12:36:21.551896+00:00",
+   "price": 0.185,
+   "shares": 540.5405,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 60,
-  "open": 10,
+  "bets": 61,
+  "open": 11,
   "settled": 50,
   "won": 8,
   "staked_settled": 5000.0,
   "pnl": -1846.59,
   "return_per_bet": -0.3693,
   "avg_price_settled": 0.2307,
-  "updated": "2026-12-07T08:36:14.963282+00:00"
+  "updated": "2026-12-07T12:36:21.551896+00:00"
  }
 }
