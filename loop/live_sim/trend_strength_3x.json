@@ -4,7 +4,7 @@
  "description": "Loop strategy 'trend-strength leverage' {\"w\": 1.0, \"lev\": 3.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -57.277988762899,
+ "cash": -57.28873975047236,
  "holdings": {
   "UPRO": 249.85572276819937,
   "SPY": 89.76198523604971
@@ -21,14 +21,14 @@
   "stocks": 1.5,
   "bonds": 0.0
  },
- "last_date": "2026-12-04",
+ "last_date": "2026-12-07",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 3.0,
   "spread_slippage": 103.26963797120925,
   "regulatory": 1.9761780698173932
  },
- "fund_costs": 987.700852255837,
+ "fund_costs": 996.4032951054552,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -149,6 +149,10 @@
   {
    "date": "2026-12-04",
    "equity": 86672.26
+  },
+  {
+   "date": "2026-12-07",
+   "equity": 85439.14
   }
  ],
  "trades": [
@@ -196,10 +200,10 @@
   }
  ],
  "prices": {
-  "IEF": 94.9336,
-  "SPY": 730.4052,
+  "IEF": 95.4503,
+  "SPY": 723.4748,
   "SSO": NaN,
-  "UPRO": 84.7166,
-  "UST": 44.6422
+  "UPRO": 82.2711,
+  "UST": 45.1186
  }
 }
