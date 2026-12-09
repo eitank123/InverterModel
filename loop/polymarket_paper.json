@@ -724,17 +724,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-07T20:36:00.661639+00:00"
+  },
+  {
+   "id": "5727013",
+   "question": "No change in Bank of England\u2019s interest rates after December 2026 meeting?",
+   "end": "2026-12-17T23:59:00Z",
+   "placed": "2026-12-09T00:35:52.495740+00:00",
+   "price": 0.165,
+   "shares": 606.0606,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 62,
-  "open": 10,
+  "bets": 63,
+  "open": 11,
   "settled": 52,
   "won": 9,
   "staked_settled": 5200.0,
   "pnl": -1506.05,
   "return_per_bet": -0.2896,
   "avg_price_settled": 0.2294,
-  "updated": "2026-12-08T20:35:56.551865+00:00"
+  "updated": "2026-12-09T00:35:52.495740+00:00"
  }
 }

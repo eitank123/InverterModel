@@ -4,7 +4,7 @@
  "description": "Exp 31 lead challenger: the champion's signals at 2/3 of its leverage, stock part split equally into industry momentum (top 3 sector SPDRs), stock momentum (MTUM) and value (VTV). Real ETF prices from Yahoo Finance; margin loan at the T-bill + 1.5%.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": -33008.519684995066,
+ "cash": -33016.06448949449,
  "holdings": {
   "XLE": 219.8330840331659,
   "MTUM": 644.7819251787729,
@@ -30,14 +30,14 @@
   "stocks": 1.3395164697145203,
   "bonds": 0.0
  },
- "last_date": "2026-12-07",
+ "last_date": "2026-12-08",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 7.0,
   "spread_slippage": 61.036983719419226,
   "regulatory": 0.4158006078362478
  },
- "fund_costs": 10.929432761662053,
+ "fund_costs": 11.382534040552175,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -138,6 +138,10 @@
   {
    "date": "2026-12-07",
    "equity": 93885.33
+  },
+  {
+   "date": "2026-12-08",
+   "equity": 94207.47
   }
  ],
  "trades": [
@@ -241,26 +245,26 @@
   }
  ],
  "prices": {
-  "XLB": 51.72,
-  "XLC": 109.91,
-  "XLE": 62.49,
-  "XLF": 56.25,
-  "XLI": 166.91,
-  "XLK": 157.23,
-  "XLP": 92.45,
-  "XLRE": 44.19,
-  "XLU": 44.16,
-  "XLV": 185.34,
-  "XLY": 117.33,
-  "MTUM": 65.56,
-  "VTV": 223.41,
-  "IEF": 90.97,
-  "SPY": 721.14,
-  "UPRO": 118.34,
-  "EFA": 101.52,
-  "LQD": 103.21,
-  "GLD": 346.38,
-  "IBIT": 26.96
+  "XLB": 51.13,
+  "XLC": 111.77,
+  "XLE": 62.66,
+  "XLF": 56.37,
+  "XLI": 166.77,
+  "XLK": 159.55,
+  "XLP": 91.98,
+  "XLRE": 44.07,
+  "XLU": 43.72,
+  "XLV": 185.1,
+  "XLY": 117.19,
+  "MTUM": 65.92,
+  "VTV": 223.54,
+  "IEF": 90.87,
+  "SPY": 724.36,
+  "UPRO": 119.93,
+  "EFA": 101.55,
+  "LQD": 103.23,
+  "GLD": 344.61,
+  "IBIT": 26.85
  },
  "corporate_actions": [
   {
