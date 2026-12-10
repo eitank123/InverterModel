@@ -673,7 +673,9 @@
    "price": 0.156,
    "shares": 641.0256,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-10T17:24:27.366653+00:00"
   },
   {
    "id": "6684994",
@@ -740,17 +742,27 @@
    "shares": 606.0606,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7712690",
+   "question": "M25 Punta Cana: Maximilian Figl vs Garrett Johns",
+   "end": "2026-12-17T14:00:00Z",
+   "placed": "2026-12-10T17:24:27.366653+00:00",
+   "price": 0.215,
+   "shares": 465.1163,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 63,
+  "bets": 64,
   "open": 8,
-  "settled": 55,
+  "settled": 56,
   "won": 10,
-  "staked_settled": 5500.0,
-  "pnl": -1478.18,
-  "return_per_bet": -0.2688,
-  "avg_price_settled": 0.2288,
-  "updated": "2026-12-10T16:36:02.440058+00:00"
+  "staked_settled": 5600.0,
+  "pnl": -1578.18,
+  "return_per_bet": -0.2818,
+  "avg_price_settled": 0.2275,
+  "updated": "2026-12-10T17:24:27.366653+00:00"
  }
 }
