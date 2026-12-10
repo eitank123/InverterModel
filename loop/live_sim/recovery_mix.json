@@ -4,7 +4,7 @@
  "description": "Loop strategy 'recovery mix' {\"w\": 0.8, \"base\": 2.0, \"boost\": 4.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -38.21633418543436,
+ "cash": -38.223552826336054,
  "holdings": {
   "SPY": 91.81917394224311,
   "UPRO": 300.0
@@ -21,14 +21,14 @@
   "stocks": 1.6,
   "bonds": 0.0
  },
- "last_date": "2026-12-08",
+ "last_date": "2026-12-09",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 2.0,
   "spread_slippage": 36.0,
   "regulatory": 0.0
  },
- "fund_costs": 348.7349800718376,
+ "fund_costs": 359.3466305869419,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -157,6 +157,10 @@
   {
    "date": "2026-12-08",
    "equity": 91642.21
+  },
+  {
+   "date": "2026-12-09",
+   "equity": 91759.19
   }
  ],
  "trades": [
@@ -190,10 +194,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.4687,
-  "SPY": 726.4661,
+  "IEF": 95.4871,
+  "SPY": 727.1186,
   "SSO": NaN,
-  "UPRO": 83.2564,
-  "UST": 45.1263
+  "UPRO": 83.4466,
+  "UST": 45.134
  }
 }
