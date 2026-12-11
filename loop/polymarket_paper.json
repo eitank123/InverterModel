@@ -695,7 +695,9 @@
    "price": 0.155,
    "shares": 645.1613,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-11T20:38:22.194222+00:00"
   },
   {
    "id": "7617684",
@@ -754,17 +756,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-10T20:38:15.858097+00:00"
+  },
+  {
+   "id": "7707699",
+   "question": "La Paz: Juan Pablo Ficovich vs Lucas Da Silva",
+   "end": "2026-12-17T16:00:00Z",
+   "placed": "2026-12-11T20:38:22.194222+00:00",
+   "price": 0.235,
+   "shares": 425.5319,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 64,
+  "bets": 65,
   "open": 7,
-  "settled": 57,
+  "settled": 58,
   "won": 10,
-  "staked_settled": 5700.0,
-  "pnl": -1678.18,
-  "return_per_bet": -0.2944,
-  "avg_price_settled": 0.2272,
-  "updated": "2026-12-11T17:25:26.833640+00:00"
+  "staked_settled": 5800.0,
+  "pnl": -1778.18,
+  "return_per_bet": -0.3066,
+  "avg_price_settled": 0.226,
+  "updated": "2026-12-11T20:38:22.194222+00:00"
  }
 }
