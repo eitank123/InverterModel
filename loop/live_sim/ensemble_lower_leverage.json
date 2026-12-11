@@ -4,7 +4,7 @@
  "description": "Exp 19: same three sleeves as the champion at lower leverage, after the Japan test (champion-like mix -87% there, this one about -61%). Added 2026-10-28.",
  "start": "2026-10-27",
  "start_equity": 100000.0,
- "cash": -5.361831755514192,
+ "cash": -5.3628445459569,
  "holdings": {
   "SPY": 107.42639350021052,
   "UPRO": 162.36774393357922
@@ -21,14 +21,14 @@
   "stocks": 1.342608037905114,
   "bonds": 0.0
  },
- "last_date": "2026-12-09",
+ "last_date": "2026-12-10",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 37.43494496315007,
   "regulatory": 0.11892907995089977
  },
- "fund_costs": 192.22742721040237,
+ "fund_costs": 197.61848100239217,
  "equity_history": [
   {
    "date": "2026-10-27",
@@ -153,6 +153,10 @@
   {
    "date": "2026-12-09",
    "equity": 91655.4
+  },
+  {
+   "date": "2026-12-10",
+   "equity": 88127.58
   }
  ],
  "trades": [
@@ -214,10 +218,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.4871,
-  "SPY": 727.1186,
+  "IEF": 96.1497,
+  "SPY": 705.5464,
   "SSO": NaN,
-  "UPRO": 83.4466,
-  "UST": 45.134
+  "UPRO": 75.9919,
+  "UST": 45.7507
  }
 }
