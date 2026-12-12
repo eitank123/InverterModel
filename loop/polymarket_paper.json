@@ -768,17 +768,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-12T00:37:49.778408+00:00"
+  },
+  {
+   "id": "7751491",
+   "question": "La Paz: Mateus Cardoso Alves vs Luis Carlos Alvarez",
+   "end": "2026-12-19T15:00:00Z",
+   "placed": "2026-12-12T20:39:28.716603+00:00",
+   "price": 0.305,
+   "shares": 327.8689,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 65,
-  "open": 6,
+  "bets": 66,
+  "open": 7,
   "settled": 59,
   "won": 10,
   "staked_settled": 5900.0,
   "pnl": -1878.18,
   "return_per_bet": -0.3183,
   "avg_price_settled": 0.2262,
-  "updated": "2026-12-12T18:41:01.820086+00:00"
+  "updated": "2026-12-12T20:39:28.716603+00:00"
  }
 }
