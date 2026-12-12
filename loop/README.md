@@ -59,6 +59,7 @@ recovery leverage · exit signals (SMA10 / 12-month momentum / either / both) ·
 bond-trend gate · equal-weight ensembles · growth-trend timing (earnings) · multi-horizon (1/3/12-month) trend · daily 200-day exits (Exp 18, one era only; live account) · Japan out-of-sample test (Exp 19) · 12-market test (Exp 20) · global 13-market trend sleeve (Exp 21) · leverage frontier across 13 markets (Exp 22) · country momentum rotation (Exp 23) · risk-parity sleeve weights, 4th variance-managed sleeve (round 10) · synthetic no-trend world (Exp 24) · whipsaw monitor (weekly report) · tax-aware rebalancing bands (Exp 25) · 'either' signal on the trend sleeve (round 11).
 
 ## Open directions (candidates for coming rounds)
+Diagnostic: forward S&P returns after "trend out, gate healthy" month-ends vs "trend out, gate weak" (1948-2026; the cost of the gate's bet) · intramonth 10% stop-loss on the 3x trend sleeve, daily CRSP (low prior: Clare et al. 2013 find stops add no value on the S&P) ·
 Live earnings data for the valuation sleeve ·
 deployable 2x global sleeve via country ETFs, momentum-ranked (Exp 23; needs ETF data) ·
 synthetic-market tests (does the ensemble earn on markets with no trend / no mean reversion?) ·
