@@ -224,3 +224,26 @@ No ZBL48V40A document was found in the BGR Drive.
   http://zl.smart-bms.com/productshow.asp?ArticleID=0&id=46&cid=001004. It uses the same "TC4" suffix, which supports
   the maker identification. The meaning of "TC4" is still unknown.
 - The site returned HTTP 503 (www and zl) and reset HTTPS connections on 2026-11-22, so its pages could not be read. Retry later.
+
+---
+
+## Update: UART protocol recovered from the maker's PC software (2026-12-14)
+
+Source: the user's copy of `PC_software.exe` (.NET, "UTOOL"), `config.ini` and `language.dat`. The program was
+decompiled statically with ilspycmd and never run. The maker's software is not committed to this repo.
+
+- config.ini: 9600 baud, 8N1, poll every 1000 ms. CID=`bms`. customerCode=`bat-zhili`.
+  "zhili" matches the `ZLYF` marking on the board.
+- Frame: ASCII `:` ADDR(2 hex) CMD(2) VER(2) LEN(4 hex, = 14 + len(DATA)) DATA CHK(2) `~`.
+  CHK = (sum of the ASCII bytes between `:` and CHK) & 0xFF, XOR 0xFF. A reply has CMD | 0x80.
+  Default address 1. The PC tool sends DATA = CID string.
+- Commands: 0x02 live info, 0x09 firmware version, 0x22 pack serial number, 0x01 read parameters.
+  0x05 writes parameters, 0x19 sends the password and 0x11 jumps to the bootloader; the reader does not use these.
+- Info reply (protocol v82 or v83), in order: run_time (v83, 8 hex; v82 skips 14 chars), pack mV (4), cell count (2),
+  cell mV x n (4 each), charge current and discharge current (4 each, 0.01 A), NTC count (2), temps (2 each, minus 40 = deg C),
+  vstate / cstate / tstate / alarm (4 each), FET state (2), OV / UV / high / low / balance per-cell flags
+  (8 hex each in v83, 4 in v82), discharge and charge cycles (4 each), SOC % (2), capacity now and full (4 each, 0.1 Ah),
+  then (v83 only) time to full and time to empty (4 each).
+- Status bit names are in `smart_bms_read.py` (from language.dat).
+- Reader: `docs/bms/smart_bms_read.py`. It is read-only and needs pyserial. `--selftest` checks the parser offline.
+  It has not been tested on the hardware yet.
