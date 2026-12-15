@@ -4,7 +4,7 @@
  "description": "Loop strategy 'S&P+SMA10 xL (Gayed-Bilello)' {\"lev\": 3.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -51.31939290602492,
+ "cash": -51.32908656912939,
  "holdings": {
   "UPRO": 1000.0
  },
@@ -18,14 +18,14 @@
   "stocks": 3.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-11",
+ "last_date": "2026-12-14",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 50.0,
   "regulatory": 0.0
  },
- "fund_costs": 1233.6318955736094,
+ "fund_costs": 1264.287596129456,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -166,6 +166,10 @@
   {
    "date": "2026-12-11",
    "equity": 76545.69
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 74016.14
   }
  ],
  "trades": [
@@ -185,10 +189,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.0959,
-  "SPY": 707.5042,
+  "IEF": 96.4743,
+  "SPY": 699.8156,
   "SSO": NaN,
-  "UPRO": 76.597,
-  "UST": 45.6897
+  "UPRO": 74.0675,
+  "UST": 46.0397
  }
 }
