@@ -808,17 +808,27 @@
    "shares": 645.1613,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7837690",
+   "question": "M25 Monastir: Alaa Trifi vs Diogo Marques",
+   "end": "2026-12-23T09:30:00Z",
+   "placed": "2026-12-16T12:37:50.569218+00:00",
+   "price": 0.215,
+   "shares": 465.1163,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 68,
-  "open": 4,
+  "bets": 69,
+  "open": 5,
   "settled": 64,
   "won": 11,
   "staked_settled": 6400.0,
   "pnl": -2014.54,
   "return_per_bet": -0.3148,
   "avg_price_settled": 0.2266,
-  "updated": "2026-12-16T08:37:46.299829+00:00"
+  "updated": "2026-12-16T12:37:50.569218+00:00"
  }
 }
