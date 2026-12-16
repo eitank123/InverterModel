@@ -829,7 +829,9 @@
    "price": 0.155,
    "shares": 645.1613,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-16T20:37:35.182327+00:00"
   },
   {
    "id": "7826722",
@@ -839,18 +841,30 @@
    "price": 0.165,
    "shares": 606.0606,
    "stake": 100.0,
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-16T20:37:35.182327+00:00"
+  },
+  {
+   "id": "7849705",
+   "question": "W50 Punta Cana: Ema Burgic vs Aurora Zantedeschi",
+   "end": "2026-12-23T17:30:00Z",
+   "placed": "2026-12-16T20:37:35.182327+00:00",
+   "price": 0.245,
+   "shares": 408.1633,
+   "stake": 100.0,
    "status": "open"
   }
  ],
  "summary": {
-  "bets": 71,
-  "open": 6,
-  "settled": 65,
+  "bets": 72,
+  "open": 5,
+  "settled": 67,
   "won": 11,
-  "staked_settled": 6500.0,
-  "pnl": -2114.54,
-  "return_per_bet": -0.3253,
-  "avg_price_settled": 0.2265,
-  "updated": "2026-12-16T17:25:25.202608+00:00"
+  "staked_settled": 6700.0,
+  "pnl": -2314.54,
+  "return_per_bet": -0.3455,
+  "avg_price_settled": 0.2245,
+  "updated": "2026-12-16T20:37:35.182327+00:00"
  }
 }
