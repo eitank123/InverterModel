@@ -4,7 +4,7 @@
  "description": "Exp 34: the live system reads the trend from month-end closes, which whipsawed out of the market in April 2025 and April 2026. Same three sleeves; a sleeve leaves only 2% below its 10-month average and re-enters 2% above it. CRSP 1927-2026 on month-end closes: worst era 14.0% vs 11.8%. Added 2026-11-03.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": -4.160914845546271,
+ "cash": -4.161704098441577,
  "holdings": {
   "UPRO": 530.890181093696,
   "SPY": 62.406677475883754
@@ -21,14 +21,14 @@
   "stocks": 2.0092747045717805,
   "bonds": 0.0
  },
- "last_date": "2026-12-14",
+ "last_date": "2026-12-15",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 42.03836535658357,
   "regulatory": 0.07360897843912885
  },
- "fund_costs": 526.6912348091358,
+ "fund_costs": 542.5433340751817,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -149,6 +149,10 @@
   {
    "date": "2026-12-14",
    "equity": 82990.7
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 80863.56
   }
  ],
  "trades": [
@@ -210,10 +214,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.4743,
-  "SPY": 699.8156,
+  "IEF": 96.637,
+  "SPY": 690.6746,
   "SSO": NaN,
-  "UPRO": 74.0675,
-  "UST": 46.0397
+  "UPRO": 71.1353,
+  "UST": 46.185
  }
 }
