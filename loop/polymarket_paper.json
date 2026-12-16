@@ -830,17 +830,27 @@
    "shares": 645.1613,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7826722",
+   "question": "La Paz 2: Andrey Chepelev vs Bruno Fernandez",
+   "end": "2026-12-23T15:00:00Z",
+   "placed": "2026-12-16T17:25:25.202608+00:00",
+   "price": 0.165,
+   "shares": 606.0606,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 70,
-  "open": 5,
+  "bets": 71,
+  "open": 6,
   "settled": 65,
   "won": 11,
   "staked_settled": 6500.0,
   "pnl": -2114.54,
   "return_per_bet": -0.3253,
   "avg_price_settled": 0.2265,
-  "updated": "2026-12-16T16:37:36.311398+00:00"
+  "updated": "2026-12-16T17:25:25.202608+00:00"
  }
 }
