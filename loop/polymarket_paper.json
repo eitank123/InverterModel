@@ -856,17 +856,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-17T00:37:49.777157+00:00"
+  },
+  {
+   "id": "7859583",
+   "question": "Guanzate: Juan Martin vs Alec Deckers",
+   "end": "2026-12-24T09:00:00Z",
+   "placed": "2026-12-17T12:38:56.058766+00:00",
+   "price": 0.215,
+   "shares": 465.1163,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 72,
-  "open": 4,
+  "bets": 73,
+  "open": 5,
   "settled": 68,
   "won": 11,
   "staked_settled": 6800.0,
   "pnl": -2414.54,
   "return_per_bet": -0.3551,
   "avg_price_settled": 0.2248,
-  "updated": "2026-12-17T08:37:32.445267+00:00"
+  "updated": "2026-12-17T12:38:56.058766+00:00"
  }
 }
