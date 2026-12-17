@@ -751,7 +751,9 @@
    "price": 0.165,
    "shares": 606.0606,
    "stake": 100.0,
-   "status": "open"
+   "status": "won",
+   "payout": 606.06,
+   "settled": "2026-12-17T16:37:50.666383+00:00"
   },
   {
    "id": "7712690",
@@ -865,18 +867,30 @@
    "price": 0.215,
    "shares": 465.1163,
    "stake": 100.0,
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-17T16:37:50.666383+00:00"
+  },
+  {
+   "id": "7866514",
+   "question": "Blumenau: Francisco Fontes vs Thiago Cigarran",
+   "end": "2026-12-24T13:00:00Z",
+   "placed": "2026-12-17T16:37:50.666383+00:00",
+   "price": 0.285,
+   "shares": 350.8772,
+   "stake": 100.0,
    "status": "open"
   }
  ],
  "summary": {
-  "bets": 73,
-  "open": 5,
-  "settled": 68,
-  "won": 11,
-  "staked_settled": 6800.0,
-  "pnl": -2414.54,
-  "return_per_bet": -0.3551,
-  "avg_price_settled": 0.2248,
-  "updated": "2026-12-17T12:38:56.058766+00:00"
+  "bets": 74,
+  "open": 4,
+  "settled": 70,
+  "won": 12,
+  "staked_settled": 7000.0,
+  "pnl": -2008.48,
+  "return_per_bet": -0.2869,
+  "avg_price_settled": 0.2238,
+  "updated": "2026-12-17T16:37:50.666383+00:00"
  }
 }
