@@ -4,7 +4,7 @@
  "description": "Exp 66 (checkpoint 58): the same unemployment gate on every sleeve - the 3x trend, valuation and recovery+ sleeves obey their trend exits only while US unemployment is above its 12-month average. Worst era 14.9% vs 13.9% (real-time vintages 15.2% vs 14.2%), passes beats_everywhere; abroad growth about neutral but deeper drawdowns in 10 of 11 markets. Added 2026-12-04.",
  "start": "2026-12-03",
  "start_equity": 100000.0,
- "cash": -42.1562885207889,
+ "cash": -42.16428483265911,
  "holdings": {
   "UPRO": 568.6809788950848,
   "SPY": 66.80479524252827
@@ -21,14 +21,14 @@
   "stocks": 2.0092747045717805,
   "bonds": 0.0
  },
- "last_date": "2026-12-15",
+ "last_date": "2026-12-16",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 2.0,
   "spread_slippage": 40.092740000000006,
   "regulatory": 0.0
  },
- "fund_costs": 149.82846944638686,
+ "fund_costs": 167.3427002880266,
  "equity_history": [
   {
    "date": "2026-12-03",
@@ -65,6 +65,10 @@
   {
    "date": "2026-12-15",
    "equity": 86551.49
+  },
+  {
+   "date": "2026-12-16",
+   "equity": 88325.71
   }
  ],
  "trades": [
@@ -98,10 +102,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.637,
-  "SPY": 690.6746,
+  "IEF": 96.7999,
+  "SPY": 698.0664,
   "SSO": NaN,
-  "UPRO": 71.1353,
-  "UST": 46.185
+  "UPRO": 73.3868,
+  "UST": 46.3308
  }
 }
