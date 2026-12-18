@@ -4,7 +4,7 @@
  "description": "100% SPY.",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -31.211870338168595,
+ "cash": -31.21779068500258,
  "holdings": {
   "SPY": 131.17024848891873
  },
@@ -18,14 +18,14 @@
   "stocks": 1.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-16",
+ "last_date": "2026-12-17",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 30.0,
   "regulatory": 0.0
  },
- "fund_costs": 13.415662778379358,
+ "fund_costs": 13.77062980115448,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -178,6 +178,10 @@
   {
    "date": "2026-12-16",
    "equity": 91534.34
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 94626.65
   }
  ],
  "trades": [
@@ -197,10 +201,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.7999,
-  "SPY": 698.0664,
+  "IEF": 96.3826,
+  "SPY": 721.6413,
   "SSO": NaN,
-  "UPRO": 73.3868,
-  "UST": 46.3308
+  "UPRO": 80.7987,
+  "UST": 45.9213
  }
 }

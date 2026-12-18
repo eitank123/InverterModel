@@ -4,7 +4,7 @@
  "description": "Loop strategy 'valuation-Kelly ungated' {\"f\": 1.0, \"cap\": 3.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -3.993183819169103,
+ "cash": -3.993941256417342,
  "holdings": {
   "SPY": 122.97839277911906,
   "UPRO": 63.3273423057526
@@ -21,14 +21,14 @@
   "stocks": 1.1161677153426202,
   "bonds": 0.0
  },
- "last_date": "2026-12-16",
+ "last_date": "2026-12-17",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 6.0,
   "spread_slippage": 47.62221705571321,
   "regulatory": 0.5084635992138221
  },
- "fund_costs": 107.0701526606224,
+ "fund_costs": 109.52884664049188,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -181,6 +181,10 @@
   {
    "date": "2026-12-16",
    "equity": 90490.49
+  },
+  {
+   "date": "2026-12-17",
+   "equity": 93859.07
   }
  ],
  "trades": [
@@ -270,10 +274,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.7999,
-  "SPY": 698.0664,
+  "IEF": 96.3826,
+  "SPY": 721.6413,
   "SSO": NaN,
-  "UPRO": 73.3868,
-  "UST": 46.3308
+  "UPRO": 80.7987,
+  "UST": 45.9213
  }
 }
