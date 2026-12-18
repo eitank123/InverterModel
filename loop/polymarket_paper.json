@@ -894,17 +894,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-17T20:37:27.010215+00:00"
+  },
+  {
+   "id": "7857095",
+   "question": "Nonthaburi 4: Robert Strombachs vs James Kent Trotter",
+   "end": "2026-12-25T04:00:00Z",
+   "placed": "2026-12-18T04:37:23.899437+00:00",
+   "price": 0.225,
+   "shares": 444.4444,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 75,
-  "open": 3,
+  "bets": 76,
+  "open": 4,
   "settled": 72,
   "won": 13,
   "staked_settled": 7200.0,
   "pnl": -1857.6,
   "return_per_bet": -0.258,
   "avg_price_settled": 0.2255,
-  "updated": "2026-12-18T00:38:03.982893+00:00"
+  "updated": "2026-12-18T04:37:23.899437+00:00"
  }
 }
