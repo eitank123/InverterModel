@@ -4,7 +4,7 @@
  "description": "Loop strategy 'seasonal leverage S&P+SMA10' {\"w_\": 3.0, \"s_\": 1.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -51.3583008043591,
+ "cash": -51.36804257728945,
  "holdings": {
   "UPRO": 1000.0
  },
@@ -18,14 +18,14 @@
   "stocks": 3.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-17",
+ "last_date": "2026-12-18",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 50.0,
   "regulatory": 0.0
  },
- "fund_costs": 1357.903024130437,
+ "fund_costs": 1392.513268886947,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -182,6 +182,10 @@
   {
    "date": "2026-12-17",
    "equity": 80747.36
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 83251.23
   }
  ],
  "trades": [
@@ -201,10 +205,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.3826,
-  "SPY": 721.6413,
+  "IEF": 96.4008,
+  "SPY": 729.1622,
   "SSO": NaN,
-  "UPRO": 80.7987,
-  "UST": 45.9213
+  "UPRO": 83.3026,
+  "UST": 45.9288
  }
 }

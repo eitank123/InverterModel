@@ -4,7 +4,7 @@
  "description": "Exp 35: half the champion, half risk parity with trend filters over SPY, EFA, IEF, LQD and GLD at 15% volatility (max 3x). Real ETF prices; margin at T-bill + 1.5%.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": 34626.21605262593,
+ "cash": 34631.904645263145,
  "holdings": {
   "UPRO": 178.9223092511536,
   "SPY": 53.4024729626189
@@ -21,14 +21,14 @@
   "stocks": 1.1492289461254375,
   "bonds": 0.0
  },
- "last_date": "2026-12-17",
+ "last_date": "2026-12-18",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 33.712890851409554,
   "regulatory": 0.4462911297235998
  },
- "fund_costs": 352.7184125998914,
+ "fund_costs": 363.59224578624446,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -161,6 +161,10 @@
   {
    "date": "2026-12-17",
    "equity": 93804.74
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 95156.35
   }
  ],
  "trades": [
@@ -222,25 +226,25 @@
   }
  ],
  "prices": {
-  "XLB": 48.47,
-  "XLC": 111.12,
-  "XLE": 58.69,
-  "XLF": 54.25,
-  "XLI": 163.64,
-  "XLK": 165.48,
-  "XLP": 88.02,
-  "XLRE": 44.21,
-  "XLU": 42.72,
-  "XLV": 177.8,
-  "XLY": 115.36,
-  "MTUM": 66.79,
-  "VTV": 217.88,
-  "IEF": 91.17,
-  "SPY": 719.14,
-  "UPRO": 116.11,
-  "EFA": 97.34,
-  "LQD": 103.45,
-  "GLD": 339.19,
-  "IBIT": 26.05
+  "XLB": 48.96,
+  "XLC": 113.99,
+  "XLE": 60.05,
+  "XLF": 54.91,
+  "XLI": 165.98,
+  "XLK": 168.27,
+  "XLP": 89.14,
+  "XLRE": 44.3,
+  "XLU": 42.97,
+  "XLV": 178.04,
+  "XLY": 117.67,
+  "MTUM": 67.26,
+  "VTV": 220.05,
+  "IEF": 90.95,
+  "SPY": 727.39,
+  "UPRO": 121.17,
+  "EFA": 97.66,
+  "LQD": 103.2,
+  "GLD": 333.99,
+  "IBIT": 25.82
  }
 }
