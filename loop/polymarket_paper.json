@@ -910,17 +910,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-18T08:37:20.804006+00:00"
+  },
+  {
+   "id": "3222415",
+   "question": "Will Gold (GC) dip to (LOW) $3,500 by end of December?",
+   "end": "2026-12-31T00:00:00Z",
+   "placed": "2026-12-22T00:36:01.451008+00:00",
+   "price": 0.195,
+   "shares": 512.8205,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 76,
-  "open": 1,
+  "bets": 77,
+  "open": 2,
   "settled": 75,
   "won": 13,
   "staked_settled": 7500.0,
   "pnl": -2157.6,
   "return_per_bet": -0.2877,
   "avg_price_settled": 0.2256,
-  "updated": "2026-12-21T20:36:05.311400+00:00"
+  "updated": "2026-12-22T00:37:24.203436+00:00"
  }
 }

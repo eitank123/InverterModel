@@ -4,7 +4,7 @@
  "description": "Same signals as the champion ensemble; a holding is traded only when it drifts more than 10% of the account from target (Exp 25: +0.4 points a year after a 25% tax over 1957-2026). Added 2026-10-29.",
  "start": "2026-10-28",
  "start_equity": 100000.0,
- "cash": -42.23760241857627,
+ "cash": -42.245647676179814,
  "holdings": {
   "SPY": 64.83099057021161,
   "UPRO": 475.5240691618683
@@ -21,14 +21,14 @@
   "stocks": 2.0092747045717805,
   "bonds": 0.0
  },
- "last_date": "2026-12-18",
+ "last_date": "2026-12-21",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 2.0,
   "spread_slippage": 39.957679999999996,
   "regulatory": 0.0
  },
- "fund_costs": 609.9579353733919,
+ "fund_costs": 627.0818631555236,
  "equity_history": [
   {
    "date": "2026-10-28",
@@ -177,6 +177,10 @@
   {
    "date": "2026-12-18",
    "equity": 86842.46
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 88272.32
   }
  ],
  "trades": [
@@ -210,10 +214,10 @@
   }
  ],
  "prices": {
-  "IEF": 96.4008,
-  "SPY": 729.1622,
+  "IEF": 95.8407,
+  "SPY": 735.5278,
   "SSO": NaN,
-  "UPRO": 83.3026,
-  "UST": 45.9288
+  "UPRO": 85.4417,
+  "UST": 45.3846
  }
 }
