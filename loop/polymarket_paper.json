@@ -920,17 +920,27 @@
    "shares": 512.8205,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7965403",
+   "question": "M15 Antalya: Mikhail Fufygin vs Matteo Caravelli",
+   "end": "2026-12-29T06:30:00Z",
+   "placed": "2026-12-22T08:35:54.346414+00:00",
+   "price": 0.205,
+   "shares": 487.8049,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 77,
-  "open": 2,
+  "bets": 78,
+  "open": 3,
   "settled": 75,
   "won": 13,
   "staked_settled": 7500.0,
   "pnl": -2157.6,
   "return_per_bet": -0.2877,
   "avg_price_settled": 0.2256,
-  "updated": "2026-12-22T04:35:58.440999+00:00"
+  "updated": "2026-12-22T08:35:54.346414+00:00"
  }
 }
