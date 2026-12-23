@@ -932,17 +932,37 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2026-12-22T12:36:06.349417+00:00"
+  },
+  {
+   "id": "690209",
+   "question": "Will the Fed\u2019s lower bound reach 0.5% or lower before 2027?",
+   "end": "2026-12-31T00:00:00Z",
+   "placed": "2026-12-23T00:36:25.545502+00:00",
+   "price": 0.264,
+   "shares": 378.7879,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7957378",
+   "question": "Will Bitcoin dip to $42,000 December 21-27?",
+   "end": "2026-12-28T05:00:00Z",
+   "placed": "2026-12-23T00:36:25.545502+00:00",
+   "price": 0.165,
+   "shares": 606.0606,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 78,
-  "open": 2,
+  "bets": 80,
+  "open": 4,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-22T20:36:13.267125+00:00"
+  "updated": "2026-12-23T00:36:25.545502+00:00"
  }
 }
