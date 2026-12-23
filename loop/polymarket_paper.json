@@ -952,17 +952,127 @@
    "shares": 606.0606,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "1295976",
+   "question": "Will OpenAI announce earbuds or headphones in 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.175,
+   "shares": 571.4286,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "1426259",
+   "question": "Will Export-control chip security become law this year?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.165,
+   "shares": 606.0606,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "2374258",
+   "question": "Will Ukraine re-enter Uspenivka by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.191,
+   "shares": 523.5602,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "2431413",
+   "question": "Will Anthropic have the best AI model at the end of December 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.175,
+   "shares": 571.4286,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "2467467",
+   "question": "Will Solana dip to $50 by December 31, 2026?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.195,
+   "shares": 512.8205,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "4412324",
+   "question": "AI labs announce 3 Millennium solutions in 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.168,
+   "shares": 595.2381,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7494928",
+   "question": "Will Solana dip to $50 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.205,
+   "shares": 487.8049,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7580708",
+   "question": "Will Bitcoin reach $52,500 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.255,
+   "shares": 392.1569,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7612069",
+   "question": "Will Bitcoin dip to $42,500 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.274,
+   "shares": 364.9635,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7612115",
+   "question": "Will Ethereum dip to $1,300 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.168,
+   "shares": 595.2381,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7971147",
+   "question": "Exact Score: Any Other Score?",
+   "end": "2026-12-29T20:15:00Z",
+   "placed": "2026-12-23T08:37:51.841088+00:00",
+   "price": 0.185,
+   "shares": 540.5405,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 80,
-  "open": 4,
+  "bets": 91,
+  "open": 15,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-23T04:36:30.406720+00:00"
+  "updated": "2026-12-23T08:37:51.841088+00:00"
  }
 }
