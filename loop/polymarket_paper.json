@@ -1072,17 +1072,47 @@
    "shares": 337.8378,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "2431412",
+   "question": "Will Google have the best AI model at the end of December 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T16:36:27.023721+00:00",
+   "price": 0.17,
+   "shares": 588.2353,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7276619",
+   "question": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T16:36:27.023721+00:00",
+   "price": 0.235,
+   "shares": 425.5319,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7494893",
+   "question": "Will Bitcoin dip to $40,000 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-23T16:36:27.023721+00:00",
+   "price": 0.156,
+   "shares": 641.0256,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 92,
-  "open": 16,
+  "bets": 95,
+  "open": 19,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-23T12:36:29.469560+00:00"
+  "updated": "2026-12-23T16:36:27.023721+00:00"
  }
 }
