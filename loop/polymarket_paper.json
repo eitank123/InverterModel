@@ -1062,17 +1062,27 @@
    "shares": 540.5405,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "690683",
+   "question": "Will Variational launch a token by December 31, 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-23T12:36:29.469560+00:00",
+   "price": 0.296,
+   "shares": 337.8378,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 91,
-  "open": 15,
+  "bets": 92,
+  "open": 16,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-23T08:37:51.841088+00:00"
+  "updated": "2026-12-23T12:36:29.469560+00:00"
  }
 }
