@@ -1122,17 +1122,47 @@
    "shares": 338.9831,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "7494903",
+   "question": "Will Ethereum reach $1,800 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-24T16:36:36.267940+00:00",
+   "price": 0.165,
+   "shares": 606.0606,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7561663",
+   "question": "Will Bitcoin reach $55,000 in December?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-24T16:36:36.267940+00:00",
+   "price": 0.225,
+   "shares": 444.4444,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7704664",
+   "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-24T16:36:36.267940+00:00",
+   "price": 0.229,
+   "shares": 436.6812,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 97,
-  "open": 21,
+  "bets": 100,
+  "open": 24,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-24T12:37:24.611737+00:00"
+  "updated": "2026-12-24T16:36:36.267940+00:00"
  }
 }
