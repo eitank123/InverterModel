@@ -1102,17 +1102,37 @@
    "shares": 641.0256,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "6999517",
+   "question": "Will 5 Jensen Huang affairs be reported by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-24T00:37:27.803497+00:00",
+   "price": 0.266,
+   "shares": 375.9398,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7277467",
+   "question": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-24T00:37:27.803497+00:00",
+   "price": 0.295,
+   "shares": 338.9831,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 95,
-  "open": 19,
+  "bets": 97,
+  "open": 21,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-23T20:36:32.274702+00:00"
+  "updated": "2026-12-24T00:37:27.803497+00:00"
  }
 }

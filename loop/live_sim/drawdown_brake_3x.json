@@ -4,7 +4,7 @@
  "description": "Loop strategy 'S&P+SMA10 xL + drawdown brake' {\"lev\": 3.0, \"dd\": 0.35}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -51.387694771213596,
+ "cash": -51.39756447132045,
  "holdings": {
   "UPRO": 1000.0
  },
@@ -18,14 +18,14 @@
   "stocks": 3.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-22",
+ "last_date": "2026-12-23",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 50.0,
   "regulatory": 0.0
  },
- "fund_costs": 1463.7314341713095,
+ "fund_costs": 1500.0985233978633,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -194,6 +194,10 @@
   {
    "date": "2026-12-22",
    "equity": 84623.39
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 86487.85
   }
  ],
  "trades": [
@@ -213,10 +217,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.5717,
-  "SPY": 733.4408,
+  "IEF": 95.5902,
+  "SPY": 738.9316,
   "SSO": NaN,
-  "UPRO": 84.6748,
-  "UST": 45.1199
+  "UPRO": 86.5392,
+  "UST": 45.1275
  }
 }

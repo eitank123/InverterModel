@@ -4,7 +4,7 @@
  "description": "Loop strategy '60/40+SMA10 vol-target' {\"tv\": 0.12, \"cap\": 4.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -3.6110799416764485,
+ "cash": -3.6117734983001677,
  "holdings": {
   "SPY": 115.34863167724993,
   "UPRO": 118.47980991921541
@@ -21,14 +21,14 @@
   "stocks": 1.2190604757268253,
   "bonds": 0.0
  },
- "last_date": "2026-12-22",
+ "last_date": "2026-12-23",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 6.0,
   "spread_slippage": 35.6379261295969,
   "regulatory": 0.11815705578495367
  },
- "fund_costs": 201.99398745749232,
+ "fund_costs": 206.62238356553533,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -197,6 +197,10 @@
   {
    "date": "2026-12-22",
    "equity": 94630.04
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 95484.29
   }
  ],
  "trades": [
@@ -286,10 +290,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.5717,
-  "SPY": 733.4408,
+  "IEF": 95.5902,
+  "SPY": 738.9316,
   "SSO": NaN,
-  "UPRO": 84.6748,
-  "UST": 45.1199
+  "UPRO": 86.5392,
+  "UST": 45.1275
  }
 }

@@ -4,7 +4,7 @@
  "description": "Gayed-Bilello daily rule with a 2% band (Exp 18): UPRO while the S&P is above its 200-day average, T-bills otherwise; checked every day.",
  "start": "2026-10-26",
  "start_equity": 100000.0,
- "cash": 80538.67582491858,
+ "cash": 80552.09893755606,
  "holdings": {},
  "basis": {},
  "targets": {},
@@ -12,7 +12,7 @@
   "stocks": 0.0,
   "bonds": 0.0
  },
- "last_date": "2026-12-22",
+ "last_date": "2026-12-23",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 2.0,
@@ -184,6 +184,10 @@
   {
    "date": "2026-12-22",
    "equity": 80538.68
+  },
+  {
+   "date": "2026-12-23",
+   "equity": 80552.1
   }
  ],
  "trades": [
@@ -217,10 +221,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.5717,
-  "SPY": 733.4408,
+  "IEF": 95.5902,
+  "SPY": 738.9316,
   "SSO": NaN,
-  "UPRO": 84.6748,
-  "UST": 45.1199
+  "UPRO": 86.5392,
+  "UST": 45.1275
  }
 }
