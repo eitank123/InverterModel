@@ -1152,17 +1152,27 @@
    "shares": 436.6812,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "1068762",
+   "question": "Will USDC hit 50% of USDT market cap by December 31, 2026?",
+   "end": "2027-01-01T05:00:00Z",
+   "placed": "2026-12-25T00:36:33.973068+00:00",
+   "price": 0.188,
+   "shares": 531.9149,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 100,
-  "open": 24,
+  "bets": 101,
+  "open": 25,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-24T20:37:37.021218+00:00"
+  "updated": "2026-12-25T00:36:33.973068+00:00"
  }
 }
