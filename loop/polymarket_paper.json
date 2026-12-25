@@ -1182,17 +1182,27 @@
    "shares": 398.4064,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "8028435",
+   "question": "M15 Monastir: Kylian Collignon vs Pyotr Nesterov",
+   "end": "2027-01-01T10:00:00Z",
+   "placed": "2026-12-25T12:36:43.066793+00:00",
+   "price": 0.294,
+   "shares": 340.1361,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 103,
-  "open": 27,
+  "bets": 104,
+  "open": 28,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-25T08:36:51.689192+00:00"
+  "updated": "2026-12-25T12:36:43.066793+00:00"
  }
 }
