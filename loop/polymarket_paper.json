@@ -1191,18 +1191,30 @@
    "price": 0.294,
    "shares": 340.1361,
    "stake": 100.0,
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2026-12-25T16:37:21.961976+00:00"
+  },
+  {
+   "id": "7506658",
+   "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-25T16:37:21.961976+00:00",
+   "price": 0.225,
+   "shares": 444.4444,
+   "stake": 100.0,
    "status": "open"
   }
  ],
  "summary": {
-  "bets": 104,
+  "bets": 105,
   "open": 28,
-  "settled": 76,
+  "settled": 77,
   "won": 13,
-  "staked_settled": 7600.0,
-  "pnl": -2257.6,
-  "return_per_bet": -0.2971,
-  "avg_price_settled": 0.2253,
-  "updated": "2026-12-25T12:36:43.066793+00:00"
+  "staked_settled": 7700.0,
+  "pnl": -2357.6,
+  "return_per_bet": -0.3062,
+  "avg_price_settled": 0.2262,
+  "updated": "2026-12-25T16:37:21.961976+00:00"
  }
 }
