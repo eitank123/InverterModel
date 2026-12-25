@@ -1162,17 +1162,37 @@
    "shares": 531.9149,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "6018065",
+   "question": "Houthis capture Taiz city by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-25T04:36:21.984282+00:00",
+   "price": 0.174,
+   "shares": 574.7126,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "7362309",
+   "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-25T04:36:21.984282+00:00",
+   "price": 0.251,
+   "shares": 398.4064,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 101,
-  "open": 25,
+  "bets": 103,
+  "open": 27,
   "settled": 76,
   "won": 13,
   "staked_settled": 7600.0,
   "pnl": -2257.6,
   "return_per_bet": -0.2971,
   "avg_price_settled": 0.2253,
-  "updated": "2026-12-25T00:36:33.973068+00:00"
+  "updated": "2026-12-25T04:36:21.984282+00:00"
  }
 }
