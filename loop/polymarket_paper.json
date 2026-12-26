@@ -1204,17 +1204,57 @@
    "shares": 444.4444,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "678778",
+   "question": "Will the US strike 9 countries in 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-26T00:36:40.394329+00:00",
+   "price": 0.188,
+   "shares": 531.9149,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "1075291",
+   "question": "Will there be exactly 1 confirmed VEI 4 or higher volcanic eruption worldwide in 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-26T00:36:40.394329+00:00",
+   "price": 0.305,
+   "shares": 327.8689,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "1107582",
+   "question": "US strike on Cuba by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-26T00:36:40.394329+00:00",
+   "price": 0.29,
+   "shares": 344.8276,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "1439093",
+   "question": "US x Cuba military clash in 2026?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-26T00:36:40.394329+00:00",
+   "price": 0.162,
+   "shares": 617.284,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 105,
-  "open": 28,
+  "bets": 109,
+  "open": 32,
   "settled": 77,
   "won": 13,
   "staked_settled": 7700.0,
   "pnl": -2357.6,
   "return_per_bet": -0.3062,
   "avg_price_settled": 0.2262,
-  "updated": "2026-12-25T20:36:24.134593+00:00"
+  "updated": "2026-12-26T00:36:40.394329+00:00"
  }
 }
