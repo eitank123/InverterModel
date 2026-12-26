@@ -1244,17 +1244,37 @@
    "shares": 617.284,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "1117222",
+   "question": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-26T04:36:22.288603+00:00",
+   "price": 0.164,
+   "shares": 609.7561,
+   "stake": 100.0,
+   "status": "open"
+  },
+  {
+   "id": "2749430",
+   "question": "Miguel D\u00edaz-Canel out as President of Cuba by December 31?",
+   "end": "2027-01-01T04:59:00Z",
+   "placed": "2026-12-26T04:36:22.288603+00:00",
+   "price": 0.163,
+   "shares": 613.4969,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 109,
-  "open": 32,
+  "bets": 111,
+  "open": 34,
   "settled": 77,
   "won": 13,
   "staked_settled": 7700.0,
   "pnl": -2357.6,
   "return_per_bet": -0.3062,
   "avg_price_settled": 0.2262,
-  "updated": "2026-12-26T00:36:40.394329+00:00"
+  "updated": "2026-12-26T04:36:22.288603+00:00"
  }
 }
