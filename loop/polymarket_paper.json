@@ -1264,17 +1264,27 @@
    "shares": 613.4969,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "6072056",
+   "question": "Will Anthropic's valuation hit (HIGH) $2.25T by December 31?",
+   "end": "2027-01-05T04:59:00Z",
+   "placed": "2026-12-27T12:36:34.624149+00:00",
+   "price": 0.285,
+   "shares": 350.8772,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 111,
-  "open": 34,
+  "bets": 112,
+  "open": 35,
   "settled": 77,
   "won": 13,
   "staked_settled": 7700.0,
   "pnl": -2357.6,
   "return_per_bet": -0.3062,
   "avg_price_settled": 0.2262,
-  "updated": "2026-12-27T08:36:33.902081+00:00"
+  "updated": "2026-12-27T12:36:34.624149+00:00"
  }
 }
