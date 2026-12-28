@@ -1235,7 +1235,9 @@
    "price": 0.29,
    "shares": 344.8276,
    "stake": 100.0,
-   "status": "open"
+   "status": "won",
+   "payout": 344.83,
+   "settled": "2026-12-28T12:36:38.849841+00:00"
   },
   {
    "id": "1439093",
@@ -1245,7 +1247,9 @@
    "price": 0.162,
    "shares": 617.284,
    "stake": 100.0,
-   "status": "open"
+   "status": "won",
+   "payout": 617.28,
+   "settled": "2026-12-28T12:36:38.849841+00:00"
   },
   {
    "id": "1117222",
@@ -1276,17 +1280,27 @@
    "shares": 350.8772,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "8034273",
+   "question": "Shandong Hi-Speed Kirin vs. Liaoning Flying Leopards",
+   "end": "2027-01-04T11:35:00Z",
+   "placed": "2026-12-28T12:36:38.849841+00:00",
+   "price": 0.255,
+   "shares": 392.1569,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 112,
-  "open": 34,
-  "settled": 78,
-  "won": 13,
-  "staked_settled": 7800.0,
-  "pnl": -2457.6,
-  "return_per_bet": -0.3151,
-  "avg_price_settled": 0.2254,
-  "updated": "2026-12-28T08:36:34.907537+00:00"
+  "bets": 113,
+  "open": 33,
+  "settled": 80,
+  "won": 15,
+  "staked_settled": 8000.0,
+  "pnl": -1695.49,
+  "return_per_bet": -0.2119,
+  "avg_price_settled": 0.2255,
+  "updated": "2026-12-28T12:36:38.849841+00:00"
  }
 }
