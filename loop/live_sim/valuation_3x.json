@@ -4,7 +4,7 @@
  "description": "Loop strategy 'valuation-scaled leverage <=3x' {\"w\": 1.0, \"k\": 2.0}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": 1248.7650493578583,
+ "cash": 1248.9731768660845,
  "holdings": {
   "SPY": 129.36667409759994
  },
@@ -19,14 +19,14 @@
   "stocks": 1.0278241137153423,
   "bonds": 0.0
  },
- "last_date": "2026-12-24",
+ "last_date": "2026-12-28",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 4.0,
   "spread_slippage": 42.79642690111931,
   "regulatory": 0.3879375312225739
  },
- "fund_costs": 47.27952093924806,
+ "fund_costs": 47.639905313423114,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -203,6 +203,10 @@
   {
    "date": "2026-12-24",
    "equity": 97635.33
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 97351.47
   }
  ],
  "trades": [
@@ -264,10 +268,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.6086,
-  "SPY": 745.0648,
+  "IEF": 95.4839,
+  "SPY": 742.8691,
   "SSO": NaN,
-  "UPRO": 88.6587,
-  "UST": 45.1351
+  "UPRO": 87.8426,
+  "UST": 45.0075
  }
 }

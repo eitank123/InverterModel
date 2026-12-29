@@ -4,7 +4,7 @@
  "description": "Exp 37 round 4, chosen on 1972-1999 only: the banded champion plus a satellite of risk parity, time-series momentum and gold trend at 2x. Real ETF prices; margin at T-bill + 1.5%.",
  "start": "2026-11-02",
  "start_equity": 100000.0,
- "cash": 20275.989591734466,
+ "cash": 20279.368923333088,
  "holdings": {
   "UPRO": 253.7107995809724,
   "SPY": 54.88061797515632,
@@ -24,14 +24,14 @@
   "stocks": 1.4473472344716383,
   "bonds": 0.0
  },
- "last_date": "2026-12-24",
+ "last_date": "2026-12-28",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 5.0,
   "spread_slippage": 33.76847589497286,
   "regulatory": 0.13757643229321037
  },
- "fund_costs": 555.218197228346,
+ "fund_costs": 571.3952703170062,
  "equity_history": [
   {
    "date": "2026-11-02",
@@ -184,6 +184,10 @@
   {
    "date": "2026-12-24",
    "equity": 96244.99
+  },
+  {
+   "date": "2026-12-28",
+   "equity": 95957.16
   }
  ],
  "trades": [
@@ -259,25 +263,25 @@
   }
  ],
  "prices": {
-  "XLB": 49.73,
-  "XLC": 118.03,
-  "XLE": 62.08,
-  "XLF": 56.1,
+  "XLB": 49.87,
+  "XLC": 117.0,
+  "XLE": 62.3,
+  "XLF": 55.98,
   "XLI": 169.66,
-  "XLK": 167.56,
-  "XLP": 89.01,
-  "XLRE": 45.17,
-  "XLU": 43.69,
-  "XLV": 181.48,
-  "XLY": 119.01,
-  "MTUM": 67.46,
-  "VTV": 223.33,
-  "IEF": 90.73,
-  "SPY": 740.23,
-  "UPRO": 126.82,
-  "EFA": 100.62,
-  "LQD": 103.04,
-  "GLD": 332.44,
-  "IBIT": 28.1
+  "XLK": 167.34,
+  "XLP": 89.29,
+  "XLRE": 45.18,
+  "XLU": 43.63,
+  "XLV": 181.35,
+  "XLY": 118.51,
+  "MTUM": 67.49,
+  "VTV": 223.16,
+  "IEF": 90.72,
+  "SPY": 738.58,
+  "UPRO": 126.08,
+  "EFA": 100.21,
+  "LQD": 102.92,
+  "GLD": 329.02,
+  "IBIT": 27.52
  }
 }
