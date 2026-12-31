@@ -4,7 +4,7 @@
  "description": "Loop strategy 'ensemble: trend + value' {}, best of its family (parameters picked on 1957-1990).",
  "start": "2026-10-23",
  "start_equity": 100000.0,
- "cash": -4.023073523785787,
+ "cash": -4.023844612877846,
  "holdings": {
   "SPY": 95.27472789931544,
   "UPRO": 275.1313348123036
@@ -21,14 +21,14 @@
   "stocks": 1.5139120568576712,
   "bonds": 0.0
  },
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 6.0,
   "spread_slippage": 43.6915144975819,
   "regulatory": 0.2683789290570246
  },
- "fund_costs": 445.5964651186249,
+ "fund_costs": 455.6316553280657,
  "equity_history": [
   {
    "date": "2026-10-23",
@@ -213,6 +213,10 @@
   {
    "date": "2026-12-29",
    "equity": 94577.66
+  },
+  {
+   "date": "2026-12-30",
+   "equity": 93239.83
   }
  ],
  "trades": [
@@ -302,10 +306,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.5024,
-  "SPY": 741.0379,
+  "IEF": 95.3062,
+  "SPY": 734.132,
   "SSO": NaN,
-  "UPRO": 87.1566,
-  "UST": 45.0151
+  "UPRO": 84.6855,
+  "UST": 44.8204
  }
 }

@@ -4,7 +4,7 @@
  "description": "Exp 68: equal thirds of the daily 200-day 3x trend rule (+-2% band) and the valuation and recovery+ sleeves gated by unemployment. Best worst era on daily CRSP 1930-2026 (16.9%), drawdown -58% vs -67%, but 1991-2026 21.2% vs 22.1% for the champion and untested before 1930. Added 2026-12-05.",
  "start": "2026-12-04",
  "start_equity": 100000.0,
- "cash": 433.9813607994304,
+ "cash": 434.05351881140456,
  "holdings": {
   "SPY": 136.27545172556512
  },
@@ -18,14 +18,14 @@
   "stocks": 0.9946124317875281,
   "bonds": 0.0
  },
- "last_date": "2026-12-29",
+ "last_date": "2026-12-30",
  "last_signal_month": "2026-12",
  "fees": {
   "commission": 1.0,
   "spread_slippage": 29.86089,
   "regulatory": 0.0
  },
- "fund_costs": 5.910781929822862,
+ "fund_costs": 6.2859475699076,
  "equity_history": [
   {
    "date": "2026-12-04",
@@ -94,6 +94,10 @@
   {
    "date": "2026-12-29",
    "equity": 101419.26
+  },
+  {
+   "date": "2026-12-30",
+   "equity": 100478.22
   }
  ],
  "trades": [
@@ -113,10 +117,10 @@
   }
  ],
  "prices": {
-  "IEF": 95.5024,
-  "SPY": 741.0379,
+  "IEF": 95.3062,
+  "SPY": 734.132,
   "SSO": NaN,
-  "UPRO": 87.1566,
-  "UST": 45.0151
+  "UPRO": 84.6855,
+  "UST": 44.8204
  }
 }
