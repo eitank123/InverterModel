@@ -965,7 +965,9 @@
    "price": 0.175,
    "shares": 571.4286,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "1426259",
@@ -985,7 +987,9 @@
    "price": 0.191,
    "shares": 523.5602,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "2431413",
@@ -1007,7 +1011,9 @@
    "price": 0.195,
    "shares": 512.8205,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "4412324",
@@ -1027,7 +1033,9 @@
    "price": 0.205,
    "shares": 487.8049,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7580708",
@@ -1037,7 +1045,9 @@
    "price": 0.255,
    "shares": 392.1569,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7612069",
@@ -1047,7 +1057,9 @@
    "price": 0.274,
    "shares": 364.9635,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7612115",
@@ -1057,7 +1069,9 @@
    "price": 0.168,
    "shares": 595.2381,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7971147",
@@ -1079,7 +1093,9 @@
    "price": 0.296,
    "shares": 337.8378,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "2431412",
@@ -1111,7 +1127,9 @@
    "price": 0.156,
    "shares": 641.0256,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "6999517",
@@ -1121,7 +1139,9 @@
    "price": 0.266,
    "shares": 375.9398,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7277467",
@@ -1141,7 +1161,9 @@
    "price": 0.165,
    "shares": 606.0606,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7561663",
@@ -1151,7 +1173,9 @@
    "price": 0.225,
    "shares": 444.4444,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "7704664",
@@ -1161,7 +1185,9 @@
    "price": 0.229,
    "shares": 436.6812,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "1068762",
@@ -1227,7 +1253,9 @@
    "price": 0.188,
    "shares": 531.9149,
    "stake": 100.0,
-   "status": "open"
+   "status": "won",
+   "payout": 531.91,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "1075291",
@@ -1271,7 +1299,9 @@
    "price": 0.164,
    "shares": 609.7561,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "2749430",
@@ -1281,7 +1311,9 @@
    "price": 0.163,
    "shares": 613.4969,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T08:36:29.922470+00:00"
   },
   {
    "id": "6072056",
@@ -1316,17 +1348,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2027-01-01T00:36:36.928343+00:00"
+  },
+  {
+   "id": "1132795",
+   "question": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
+   "end": "2027-01-10T00:00:00Z",
+   "placed": "2027-01-01T08:36:29.922470+00:00",
+   "price": 0.295,
+   "shares": 338.9831,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 114,
-  "open": 26,
-  "settled": 88,
-  "won": 15,
-  "staked_settled": 8800.0,
-  "pnl": -2495.49,
-  "return_per_bet": -0.2836,
-  "avg_price_settled": 0.225,
-  "updated": "2027-01-01T04:36:19.965184+00:00"
+  "bets": 115,
+  "open": 11,
+  "settled": 104,
+  "won": 16,
+  "staked_settled": 10400.0,
+  "pnl": -3563.58,
+  "return_per_bet": -0.3427,
+  "avg_price_settled": 0.2223,
+  "updated": "2027-01-01T08:36:29.922470+00:00"
  }
 }
