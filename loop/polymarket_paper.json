@@ -977,7 +977,9 @@
    "price": 0.165,
    "shares": 606.0606,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-01T12:36:23.273271+00:00"
   },
   {
    "id": "2374258",
@@ -1358,17 +1360,27 @@
    "shares": 338.9831,
    "stake": 100.0,
    "status": "open"
+  },
+  {
+   "id": "8111067",
+   "question": "Shanghai Sharks vs. Beijing Ducks",
+   "end": "2027-01-08T11:35:00Z",
+   "placed": "2027-01-01T12:36:23.273271+00:00",
+   "price": 0.255,
+   "shares": 392.1569,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 115,
+  "bets": 116,
   "open": 11,
-  "settled": 104,
+  "settled": 105,
   "won": 16,
-  "staked_settled": 10400.0,
-  "pnl": -3563.58,
-  "return_per_bet": -0.3427,
-  "avg_price_settled": 0.2223,
-  "updated": "2027-01-01T08:36:29.922470+00:00"
+  "staked_settled": 10500.0,
+  "pnl": -3663.58,
+  "return_per_bet": -0.3489,
+  "avg_price_settled": 0.2217,
+  "updated": "2027-01-01T12:36:23.273271+00:00"
  }
 }
