@@ -1123,7 +1123,9 @@
    "price": 0.235,
    "shares": 425.5319,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-02T08:36:31.798017+00:00"
   },
   {
    "id": "7494893",
@@ -1157,7 +1159,9 @@
    "price": 0.295,
    "shares": 338.9831,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-02T08:36:31.798017+00:00"
   },
   {
    "id": "7494903",
@@ -1225,7 +1229,9 @@
    "price": 0.251,
    "shares": 398.4064,
    "stake": 100.0,
-   "status": "open"
+   "status": "lost",
+   "payout": 0.0,
+   "settled": "2027-01-02T08:36:31.798017+00:00"
   },
   {
    "id": "8028435",
@@ -1378,17 +1384,27 @@
    "status": "lost",
    "payout": 0.0,
    "settled": "2027-01-01T16:36:31.156753+00:00"
+  },
+  {
+   "id": "8179629",
+   "question": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+   "end": "2027-01-09T02:30:00Z",
+   "placed": "2027-01-02T08:36:31.798017+00:00",
+   "price": 0.202,
+   "shares": 495.0495,
+   "stake": 100.0,
+   "status": "open"
   }
  ],
  "summary": {
-  "bets": 116,
-  "open": 7,
-  "settled": 109,
+  "bets": 117,
+  "open": 5,
+  "settled": 112,
   "won": 16,
-  "staked_settled": 10900.0,
-  "pnl": -4063.58,
-  "return_per_bet": -0.3728,
-  "avg_price_settled": 0.2219,
-  "updated": "2027-01-02T04:36:49.659279+00:00"
+  "staked_settled": 11200.0,
+  "pnl": -4363.58,
+  "return_per_bet": -0.3896,
+  "avg_price_settled": 0.2229,
+  "updated": "2027-01-02T08:36:31.798017+00:00"
  }
 }
